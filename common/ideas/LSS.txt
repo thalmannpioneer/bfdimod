@@ -14,12 +14,12 @@ ideas = {
 				recon_factor = 0.4
 				required_garrison_factor = -0.85
 				army_fuel_capacity_factor = 1
-				army_strength_factor = 0.3
-				army_attack_factor = 0.25
-				army_defence_factor  = 0.65
+				army_strength_factor = 0.25
+				army_attack_factor = 0.2
+				army_defence_factor  = 0.5
 				army_attack_speed_factor = 0.15
 				ai_focus_aggressive_factor = 5
-				casualty_trickleback = 0.65
+				casualty_trickleback = 0.5
 				land_night_attack = 0.65
 			}
 		}
@@ -72,7 +72,7 @@ ideas = {
 				request_lease_tension = 100
 				lend_lease_tension = 100
 				join_faction_tension = 100
-				resistance_target = 0.2
+				resistance_target = 0.3
 				local_non_core_manpower = -0.75
 			}
 		}
@@ -87,8 +87,8 @@ ideas = {
 				join_faction_tension = 100
 				own_operative_detection_chance = 100
 				enemy_operative_detection_chance = 100
-				resistance_target = 0.2
-				local_non_core_manpower = -0.75
+				resistance_target = 0.3
+				local_non_core_manpower = -0.9
 			}
 		}
 		idea_LSS_military_assistancee = {

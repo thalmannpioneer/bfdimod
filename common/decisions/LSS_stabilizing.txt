@@ -11,12 +11,15 @@ decision_LSS_stabilizing_category = {
 		days_remove = 75
 
 		modifier = {
-			stability_factor = -0.1
-			monthly_population = -0.4
+			political_power_factor = -0.35
 		}
 
 		remove_effect = {
 			add_stability = 0.05
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
 			custom_effect_tooltip = l_LSS_lackof
 			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.75 }
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.05 }
@@ -27,7 +30,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -58,7 +61,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -89,7 +92,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -118,7 +121,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -148,7 +151,132 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
+		}
+	}
+
+	LSS_improve_hospital = { 
+		icon = GFX_decision_generic_construction
+      
+		visible = {
+			has_completed_focus = LSS_focus_create_emergency_services
+		}
+
+		fire_only_once = yes
+		cost = 50
+		days_remove = 120
+
+		remove_effect = {
+			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.1
+			}
+
+			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.25 }
+			custom_effect_tooltip = l_money_lose_500K
+			subtract_from_variable = { money_amount = 5 }
+
+			hidden_effect = {
+				LSS_lack_check = yes
+
+				13 = {
+					add_victory_points = {
+						province = 3429
+						value = 2
+					}
+				}
+			}			
+        }
+
+		ai_will_do = {
+			base = 50
+		}
+	}
+
+	LSS_improve_police_station = { 
+		icon = GFX_decision_generic_construction
+      
+		visible = {
+			has_completed_focus = LSS_focus_create_emergency_services
+		}
+
+		fire_only_once = yes
+		cost = 50
+		days_remove = 120
+
+		remove_effect = {
+			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.1
+			}
+
+			add_to_variable = { var_idea_LSS_lackof_industrial_capacity_factory = 0.05 }
+			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.05 }
+			add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.05 }
+
+			custom_effect_tooltip = l_money_lose_500K
+			subtract_from_variable = { money_amount = 5 }
+
+			hidden_effect = {
+				LSS_lack_check = yes
+
+				13 = {
+					add_victory_points = {
+						province = 10323
+						value = 2
+					}
+				}
+			}			
+        }
+
+		ai_will_do = {
+			base = 50
+		}
+	}
+
+	LSS_improve_fire_station = { 
+		icon = GFX_decision_generic_construction
+      
+		visible = {
+			has_completed_focus = LSS_focus_create_emergency_services
+		}
+
+		fire_only_once = yes
+		cost = 50
+		days_remove = 120
+
+		remove_effect = {
+			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.1
+			}
+
+			add_to_variable = { var_idea_LSS_lackof_production_factory_efficiency_gain_factor = 0.1 }
+			add_to_variable = { var_idea_LSS_lackof_production_factory_max_efficiency_factor = 0.05 }
+			
+			custom_effect_tooltip = l_money_lose_500K
+			subtract_from_variable = { money_amount = 5 }
+
+			hidden_effect = {
+				LSS_lack_check = yes
+
+				13 = {
+					add_victory_points = {
+						province = 2975
+						value = 2
+					}
+				}
+			}			
+        }
+
+		ai_will_do = {
+			base = 50
 		}
 	}
 
@@ -184,7 +312,7 @@ decision_LSS_stabilizing_category = {
 		ai_will_do = {
 			base = 0
 			modifier = {
-				add = 50
+				add = 100
 				has_political_power < 30
 			}
 		}
@@ -227,7 +355,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -260,7 +388,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -293,7 +421,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 
@@ -333,7 +461,43 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
+		}
+	}
+
+	LSS_robots_for_parts = { 
+		icon = GFX_decision_generic_wreckers
+      
+        available = {
+			custom_trigger_tooltip = {
+                tooltip = l_LSS_50_Robots
+                check_variable = { var_LSS_robots > 50 }
+            }
+        }
+
+		visible = {
+			has_completed_focus = LSS_focus_manufacture_tools
+		}
+
+		fire_only_once = no
+		cost = 10
+		days_remove = 45
+		days_re_enable = 100
+
+		complete_effect = {
+			custom_effect_tooltip = l_LSS_Robot_uses
+			subtract_from_variable = { var_LSS_robots = 50 }
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = l_LSS_lackof
+
+			add_to_variable = { var_idea_LSS_lackof_production_lack_of_resource_penalty_factor = -0.05 }
+			add_to_variable = { var_idea_LSS_lackof_factory_energy_consumption = -0.1 }
+        }
+
+		ai_will_do = {
+			base = 50
 		}
 	}
 
@@ -367,7 +531,7 @@ decision_LSS_stabilizing_category = {
         }
 
 		ai_will_do = {
-			base = 25
+			base = 50
 		}
 	}
 }

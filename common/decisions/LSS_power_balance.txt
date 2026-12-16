@@ -1,15 +1,23 @@
 decision_LSS_power_balance_category = {
-    LSS_placeholder_decision = {
-        cost = 0
-
+    LSS_decay_support = {
+        is_good = no
+        activation = {
+            has_completed_focus = LSS_focus_structure_the_government
+            NOT = {has_completed_focus = LSS_focus_crisis_stalemated}
+        }
         available = {
             always = no
         }
-
-        complete_effect = {
-
+        cancel_trigger = {
+            has_completed_focus = LSS_focus_crisis_stalemated
+		}
+        icon = GFX_decision_generic_civil_support  
+        days_mission_timeout = 5
+        timeout_effect = {
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = -0.02
+			}
         }
-
-        icon = GFX_decision_generic_USA_flag
-    }
+	}
 }

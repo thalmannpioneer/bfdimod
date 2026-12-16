@@ -685,6 +685,9 @@ decision_GPR_shenanigans_category = {
 		target_trigger = {
 			#Target is FROM
 			FROM = {
+				NOT = {original_tag = GOI}
+				NOT = {original_tag = EMP}
+				NOT = {original_tag = LSS}
 				has_war = yes
 			}
 		}
@@ -766,6 +769,7 @@ decision_GPR_shenanigans_category = {
 			FROM = {
 				NOT = {original_tag = GOI}
 				NOT = {original_tag = EMP}
+				NOT = {original_tag = LSS}
 				OR = {
 					has_war = yes
 					check_variable = {money_amount < 2}

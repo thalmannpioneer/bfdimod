@@ -4846,7 +4846,7 @@ focus_tree = {
         cost = 2
 
         completion_reward = {
-            add_political_power = 25
+            add_political_power = 75
             country_event = {
                 id = YFC_event.75
                 hours = 1

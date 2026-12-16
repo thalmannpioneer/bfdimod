@@ -471,6 +471,11 @@ country_event = {
         name = uncommon_event.5.a
 
         unlock_decision_category_tooltip = decision_LSS_stabilizing_category
+        custom_effect_tooltip = l_GOI_unlock_focus
+
+        set_politics = {
+			ruling_party = neutrality
+		}
 
         hidden_effect = {
             retire_country_leader = yes
@@ -484,8 +489,8 @@ country_event = {
             }
             country_event = {
 				id = uncommon_event.6
-                days = 7
-				hours = 12
+                days = 14
+				hours = 24
 				random_hours = 100
 			}
             country_event = {
@@ -495,21 +500,18 @@ country_event = {
 				random_hours = 100
 			}
 
-            set_power_balance = {
-                id = LSS_power_balance
-                set_value = 0.25
-            }
-
-            mark_focus_tree_layout_dirty = yes
-        }
-        set_politics = {
-			ruling_party = neutrality
-		}
         add_popularity = {
             ideology = neutrality
             popularity = 0.36
         }
-        add_political_power = 20
+
+            mark_focus_tree_layout_dirty = yes
+        }
+
+        set_power_balance = {
+            id = LSS_power_balance
+            set_value = -0.1
+        }
     }
 }
 
@@ -526,10 +528,35 @@ country_event = {
         add_threat = 15
         add_war_support = 0.05
         hidden_effect = {
+			13 = {
+				add_victory_points = {
+					province = 4713
+					value = 2
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = 4713
+				}
+			}
 			news_event = {
 				id = uncommon_event.7
-				days = 1
-				random_hours = 50
+				hours = 6
+				random_hours = 12
+			}
+            country_event = {
+				id = uncommon_event.15
+                days = 35
+				hours = 48
+                random_days = 100
+				random_hours = 100
+			}
+            country_event = {
+				id = uncommon_event.16
+                days = 14
+				hours = 48
+				random_hours = 100
 			}
         }
     }
@@ -585,7 +612,6 @@ country_event = {
     option = {
         name = uncommon_event.8.a
         181 = {add_manpower = -1}
-        hidden_effect = {add_manpower = -1}
     }
 }
 
@@ -601,15 +627,38 @@ country_event = {
         name = uncommon_event.9.a
         add_stability = 0.1
 
-        add_popularity = {
-            ideology = neutrality
-            popularity = 0.15
+		add_power_balance_value = {
+			id = LSS_power_balance
+			value = 0.05
+		}
+
+        hidden_effect = {
+			13 = {
+				add_victory_points = {
+			        province = 1443
+				    value = 1
+				}
+			}
         }
     }
     option = {
         name = uncommon_event.9.b
         add_stability = -0.1
+        add_power_balance_value = {
+			id = LSS_power_balance
+			value = -0.05
+		}
         add_ideas = LSS_Whataburger
+
+        hidden_effect = {
+			13 = {
+                set_province_name = { id = 1443 name = VICTORY_POINTS_1443_Other }
+				add_victory_points = {
+			        province = 1443
+				    value = 1
+				}
+			}
+        }
     }
 }
 
@@ -645,6 +694,8 @@ country_event = {
         activate_mission = LSS_Mobilization_56
         activate_mission = LSS_Mobilization_76
         activate_mission = LSS_Mobilization_1
+
+        add_ideas = idea_LSS_modern_ground_army
 
         hidden_effect = {
             set_country_flag = LSS_Unlock_Militray
@@ -685,6 +736,15 @@ country_event = {
         }
 
         activate_mission = LSS_Mobilization_Air
+
+        hidden_effect = {
+			13 = {
+					add_victory_points = {
+					province = 10380
+					value = 2
+				}
+			}
+        }
     }
 }
 
@@ -715,12 +775,88 @@ country_event = {
 
         custom_effect_tooltip = l_LSS_lackof
 
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.1
+			}
+
 		add_to_variable = { var_idea_LSS_lackof_monthly_population = 2.5 }
-		add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.05 }
+		add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.1 }
         add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.05 }
 
 		hidden_effect = {
 			LSS_lack_check = yes
 		}	
+    }
+}
+
+country_event = {
+    id = uncommon_event.15
+    title = uncommon_event.15.t
+    desc = uncommon_event.15.desc
+    picture = GFX_uncommon_event3
+
+    is_triggered_only = yes
+
+    option = {
+        name = uncommon_event.15.a
+
+        add_war_support = 0.05
+        add_manpower = -1
+    }
+}
+
+country_event = {
+    id = uncommon_event.16
+    title = uncommon_event.16.t
+    desc = uncommon_event.16.desc
+    picture = GFX_uncommon_event3
+
+    is_triggered_only = yes
+
+    option = {
+        name = uncommon_event.16.a
+
+        activate_mission = LSS_Recon_Goiky
+        custom_effect_tooltip = l_GOI_unlock_focus
+        hidden_effect = {complete_national_focus = LSS_focus_hello_world}
+        mark_focus_tree_layout_dirty = yes
+    }
+}
+
+country_event = {
+    id = uncommon_event.17
+    title = uncommon_event.17.t
+    desc = uncommon_event.17.desc
+    picture = GFX_uncommon_event3
+
+    is_triggered_only = yes
+
+    option = {
+        name = uncommon_event.17.a
+
+        custom_effect_tooltip = l_money_lose_400K
+		subtract_from_variable = { money_amount = 4 }
+        add_stability = 0.1
+        add_power_balance_value = {
+			id = LSS_power_balance
+			value = 0.05
+		}
+    }
+    option = {
+        name = uncommon_event.17.b
+
+        custom_effect_tooltip = l_money_lose_100K
+		subtract_from_variable = { money_amount = 1 }
+        add_stability = 0.05
+    }
+    option = {
+        name = uncommon_event.17.c
+
+        add_stability = -0.1
+        add_power_balance_value = {
+			id = LSS_power_balance
+			value = -0.05
+		}
     }
 }

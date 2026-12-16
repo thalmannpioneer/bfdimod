@@ -381,6 +381,7 @@ GTR_calculate_success_rate = {
 }
 
 LSS_lack_check = {
+    #Check vars
     IF = {
         limit = {check_variable = {var_idea_LSS_lackof_consumer_goods_factor < 0.35}}
         set_variable = {var_idea_LSS_lackof_consumer_goods_factor = 0.35}
@@ -398,8 +399,8 @@ LSS_lack_check = {
         set_variable = {var_idea_LSS_lackof_production_speed_buildings_factor = -0.25}
     }
     IF = {
-        limit = {check_variable = {var_idea_LSS_lackof_monthly_population > -1}}
-        set_variable = {var_idea_LSS_lackof_monthly_population = -1}
+        limit = {check_variable = {var_idea_LSS_lackof_monthly_population > -0.9}}
+        set_variable = {var_idea_LSS_lackof_monthly_population = -0.9}
     }
     IF = {
         limit = {check_variable = {var_idea_LSS_lackof_production_factory_efficiency_gain_factor > -0.15}}
@@ -417,6 +418,18 @@ LSS_lack_check = {
         limit = {check_variable = {var_idea_LSS_lackof_factory_energy_consumption < 0.5}}
         set_variable = {var_idea_LSS_lackof_factory_energy_consumption = 0.5}
     }
+
+    #Total var
+    set_variable = {var_idea_LSS_lackof_total = 0}
+    add_to_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_consumer_goods_factor}
+    subtract_from_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_stability_factor}
+    subtract_from_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_industrial_capacity_factory}
+    subtract_from_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_production_speed_buildings_factor}
+    subtract_from_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_monthly_population}
+    subtract_from_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_production_factory_efficiency_gain_factor}
+    subtract_from_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_production_factory_max_efficiency_factor}
+    add_to_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_production_lack_of_resource_penalty_factor}
+    add_to_variable = {var_idea_LSS_lackof_total = var_idea_LSS_lackof_factory_energy_consumption}
 }
 
 BFDI_money_diplay_update = {

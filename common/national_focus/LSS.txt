@@ -37,7 +37,24 @@ focus_tree = {
 		
 		select_effect = { country_event = uncommon_event.3 }
 
-		completion_reward = { country_event = uncommon_event.4 }
+		completion_reward = { 
+			country_event = uncommon_event.4 
+
+			hidden_effect = {
+				13 = {
+					add_victory_points = {
+						province = 4713
+						value = 3
+					}
+					add_building_construction = {
+						type = bunker
+						level = 2
+						instant_build = yes
+						province = 4713
+					}
+				}
+			}
+		}
 	}
 	
 	focus = {
@@ -56,12 +73,6 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			random_army_leader = {
-				add_trait = {
-					character = FROM
-					trait = scavenger 
-				}
-			}
 			add_equipment_to_stockpile = {
 				type = infantry_equipment_3
 				amount = 600
@@ -83,6 +94,15 @@ focus_tree = {
 			}
         	custom_effect_tooltip = l_money_gain_200K
 			add_to_variable = { money_amount = 2 }
+
+			hidden_effect = {
+				random_army_leader = {
+					add_trait = {
+						character = FROM
+						trait = scavenger 
+					}
+				}
+			}
 		}
 	}
 
@@ -103,7 +123,17 @@ focus_tree = {
 		
 		completion_reward = {
 			add_stability = 0.05
+			add_political_power = 25
 			country_event = uncommon_event.5
+
+			hidden_effect = {
+				13 = {
+					add_victory_points = {
+						province = 3429
+						value = 1
+					}
+				}
+			}
 		}
 	}
 
@@ -144,6 +174,16 @@ focus_tree = {
             }
 
 			country_event = uncommon_event.8
+
+			hidden_effect = {
+				country_event = {
+					id = uncommon_event.17
+					days = 90
+					hours = 48
+					random_days = 60
+					random_hours = 100
+				}
+			}
 		}
 	}
 
@@ -193,6 +233,12 @@ focus_tree = {
 		
 		completion_reward = {
 			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
+
 			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.5 }
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.05 }
 			add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.05 }
@@ -220,6 +266,12 @@ focus_tree = {
 		
 		completion_reward = {
 			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
+
 			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.5 }
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.05 }
 
@@ -305,7 +357,7 @@ focus_tree = {
 			unlock_decision_tooltip = LSS_robots_for_the_wealthy
 			country_event = uncommon_event.9
 			add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.1 }
-
+		
 			hidden_effect = {
 				LSS_lack_check = yes
 			}			
@@ -330,6 +382,7 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = l_LSS_lackof
 			unlock_decision_tooltip = LSS_robots_for_manufacturing
+			unlock_decision_tooltip = LSS_robots_for_parts
 			181 = {
                 add_extra_state_shared_building_slots = 2
                 add_building_construction = {
@@ -375,10 +428,11 @@ focus_tree = {
 			custom_effect_tooltip = l_LSS_lackof
 
 			add_stability = 0.1
-			add_popularity = {
-				ideology = neutrality
-				popularity = 0.1
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
 			}
+
 			181 = {add_extra_state_shared_building_slots = 4}
 			13 = {add_extra_state_shared_building_slots = 2}
 
@@ -529,9 +583,15 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = l_LSS_lackof
 
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
+
 			add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.25 }
 			add_to_variable = { var_idea_LSS_lackof_factory_energy_consumption = -0.25 }
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = -0.1 }
+			add_to_variable = { var_idea_LSS_lackof_production_factory_max_efficiency_factor = 0.05 }
 
 			hidden_effect = {
 				LSS_lack_check = yes
@@ -584,10 +644,16 @@ focus_tree = {
 		
 		completion_reward = {
 			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
+
 			custom_effect_tooltip = l_money_lose_500K
 			subtract_from_variable = { money_amount = 5 }
 			add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.05 }
-			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.25 }
+			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.1 }
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.05 }
 
 			hidden_effect = {
@@ -620,8 +686,14 @@ focus_tree = {
 			}
 
 			custom_effect_tooltip = l_LSS_lackof
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
+
 			add_to_variable = { var_idea_LSS_lackof_consumer_goods_factor = -0.05 }
-			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.25 }
+			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.1 }
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.1 }
 
 			IF = {
@@ -691,12 +763,36 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = l_LSS_lackof
 
+			unlock_decision_tooltip = LSS_improve_hospital
+			unlock_decision_tooltip = LSS_improve_police_station
+			unlock_decision_tooltip = LSS_improve_fire_station
+
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.05
+			}
+
 			add_to_variable = { var_idea_LSS_lackof_stability_factor = 0.1 }
 			add_to_variable = { var_idea_LSS_lackof_monthly_population = 0.25 }
 			add_to_variable = { var_idea_LSS_lackof_production_speed_buildings_factor = 0.05 }
+			add_to_variable = { var_idea_LSS_lackof_factory_energy_consumption = 0.1 }
 
 			hidden_effect = {
 				LSS_lack_check = yes
+				13 = {
+					add_victory_points = {
+						province = 3429
+						value = 2
+					}
+					add_victory_points = {
+						province = 10323
+						value = 3
+					}
+					add_victory_points = {
+						province = 2975
+						value = 3
+					}
+				}
 			}			
 		}
 	}
@@ -708,11 +804,16 @@ focus_tree = {
 		y = 1
 		icon = GFX_focus_RAJ_institutional_money_laundering
 		
-		prerequisite = { focus = LSS_focus_build_housing }
-		prerequisite = { focus = LSS_focus_create_emergency_services }
-		prerequisite = { focus = LSS_focus_first_harvest }
+		prerequisite = { focus = LSS_focus_build_housing focus = LSS_focus_create_emergency_services focus = LSS_focus_first_harvest }
 
 		cost = 5
+
+		available = {
+			custom_trigger_tooltip = {
+                tooltip = l_LSS_lackof_total
+				check_variable = {var_idea_LSS_lackof_total < 4.5}
+            }
+		}
 
 		ai_will_do = {
 			base = 5
@@ -722,11 +823,16 @@ focus_tree = {
 			add_stability = 0.25
 			add_political_power = 250
 
+			add_power_balance_value = {
+				id = LSS_power_balance
+				value = 0.25
+			}
+
 			hidden_effect = {
 				LSS_lack_check = yes
 				country_event = { #Remove One Day...
 					id = uncommon_event.999
-					hours = 6
+					hours = 24
 					random_hours = 6
 				}
 			}			
@@ -751,7 +857,115 @@ focus_tree = {
 		
 		completion_reward = {
 			add_political_power = 200
-			add_stability = 0.05
+
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}
+		}
+	}
+
+
+ ###### RECON PATH ######
+
+	focus = {
+		id = LSS_focus_hello_world
+		x = 12
+		y = 7
+		icon = GFX_focus_PHI_gunboat_diplomacy
+		
+		allow_branch = { has_completed_focus = LSS_focus_hello_world }
+		
+		cost = 3
+
+		ai_will_do = {
+			base = 5
+		}
+		
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = LSS_focus_send_more_helicopters
+		relative_position_id = LSS_focus_hello_world
+		x = -1
+		y = 1
+		icon = GFX_focus_generic_early_helicopter
+		
+		prerequisite = { focus = LSS_focus_hello_world }
+
+        bypass = {
+        	custom_trigger_tooltip = {
+                tooltip = l_LSS_done_recon_goiky
+				has_country_flag = LSS_done_recon_goiky
+            }
+        }
+
+		cost = 4
+
+		ai_will_do = {
+			base = 5
+		}
+		
+		completion_reward = {
+			add_days_mission_timeout = {mission = LSS_Recon_Goiky days = -65}
+		}
+	}
+
+	focus = {
+		id = LSS_focus_deploy_night_teams
+		relative_position_id = LSS_focus_hello_world
+		x = 1
+		y = 1
+		icon = GFX_focus_SIA_night_time_training
+		
+		prerequisite = { focus = LSS_focus_hello_world }
+
+        bypass = {
+        	custom_trigger_tooltip = {
+                tooltip = l_LSS_done_recon_goiky
+				has_country_flag = LSS_done_recon_goiky
+            }
+        }
+
+		cost = 4
+
+		ai_will_do = {
+			base = 5
+		}
+		
+		completion_reward = {
+			add_days_mission_timeout = {mission = LSS_Recon_Goiky days = -65}
+		}
+	}
+
+	focus = {
+		id = LSS_focus_the_report
+		relative_position_id = LSS_focus_deploy_night_teams
+		x = -1
+		y = 1
+		icon = GFX_focus_SIA_the_purge
+		
+		prerequisite = { focus = LSS_focus_send_more_helicopters }
+		prerequisite = { focus = LSS_focus_deploy_night_teams }
+
+		available = {
+			custom_trigger_tooltip = {
+                tooltip = l_LSS_done_recon_goiky
+				has_country_flag = LSS_done_recon_goiky
+            }
+		}
+
+		cost = 1
+
+		ai_will_do = {
+			base = 5
+		}
+		
+		completion_reward = {
+
 		}
 	}
 }
