@@ -96,7 +96,7 @@
  l_display_pop_profit_millions: "[?var_display_pop_profit|.2]M"
  l_display_pop_profit_billions: "[?var_display_pop_profit|.2]B"
  l_economic_profit_rate: "Income rate: §t[?combined_modifier|%]§!"
- l_economic_final_profit: "Final profits: §7$[FINAL_PROFIT]§!"
+ l_economic_final_profit: "Final income: §7$[FINAL_PROFIT]§!"
  l_display_final_profit_thousands: "[?var_display_final_profit|.2]K"
  l_display_final_profit_millions: "[?var_display_final_profit|.2]M"
  l_display_final_profit_billions: "[?var_display_final_profit|.2]B"

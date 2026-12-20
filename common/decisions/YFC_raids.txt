@@ -294,7 +294,9 @@ decision_YFC_raids_category = {
 			has_completed_focus = YFC_focus_pillage_our_neighbors
 
 			FROM = {
-				NOT = {is_puppet_of = YFC}
+				controller = {
+					NOT = {is_puppet_of = YFC}
+				}	
 			}
 		}
 
@@ -399,7 +401,9 @@ decision_YFC_raids_category = {
 			has_completed_focus = YFC_focus_pillage_our_neighbors
 
 			FROM = {
-				NOT = {is_puppet_of = YFC}
+				controller = {
+					NOT = {is_puppet_of = YFC}
+				}	
 			}
 		}
 

@@ -105,7 +105,7 @@
 	}
 
 	YFC_SRI_war_timer = { 
-		icon = GFX_decision_SWI_consolidate_council_power  
+		icon = GFX_decisions_YFC_BUN_Demand_Zone  
 		is_good = no
 		days_mission_timeout = 180
 		selectable_mission = no

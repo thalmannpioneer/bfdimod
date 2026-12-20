@@ -80,7 +80,7 @@
  l_display_pop_profit_millions: "[?var_display_pop_profit|.2+] млн"
  l_display_pop_profit_billions: "[?var_display_pop_profit|.2+] млрд"
  l_economic_profit_rate: "Модификатор: §t[?combined_modifier|%]§!" #Thal this was updated
- l_economic_final_profit: "Ожидаемая прибыль: §7$[FINAL_PROFIT]§!"
+ l_economic_final_profit: "Ожидаемая прибыль: §7$[FINAL_PROFIT]§!" #Thal this was updated
  l_diplay_final_profit_thousands: "[?var_display_final_profit|.2] тыс."
  l_diplay_final_profit_millions: "[?var_display_final_profit|.2] млн"
  l_diplay_final_profit_billions: "[?var_display_final_profit|.2] млрд"
