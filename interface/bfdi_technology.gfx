@@ -23,15 +23,90 @@ spriteTypes = {
 		name = "GFX_infantry_weapons_old1_medium"
 		texturefile = "gfx/interface/technologies/Inf_musket.dds"
 	}
+	
+	spriteType = {
+		name = "GFX_infantry_weapons_old2_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons.dds"
+	}
 
     spriteType = {
 		name = "GFX_infantry_weapons_old3_medium"
 		texturefile = "gfx/interface/technologies/Inf_muzzleloader.dds"
 	}
+	
+	spriteType = {
+		name = "GFX_infantry_weapons_middle1_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_improved_infantry_weapons_middle1_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_improved_infantry_weapons_2_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_advanced_infantry_weapons_middle2_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_advanced_infantry_weapons2_medium"
+		texturefile = "gfx/interface/technologies/infantry_weapons7.dds"
+	}
 
     spriteType = {
 		name = "GFX_advanced_infantry_weapons3_medium"
 		texturefile = "gfx/interface/technologies/Inf_modern.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_uniform_medium"
+		texturefile = "gfx/interface/technologies/early_uniform.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_uniform1_medium"
+		texturefile = "gfx/interface/technologies/advanced_uniform.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_uniform2_medium"
+		texturefile = "gfx/interface/technologies/camo_uniform.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_night_vision3_medium"
+		texturefile = "gfx/interface/technologies/night_vision3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_infantry_at3_medium"
+		texturefile = "gfx/interface/technologies/infantry_at3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_infantry_at4_medium"
+		texturefile = "gfx/interface/technologies/infantry_at4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_machine_gun_medium"
+		texturefile = "gfx/interface/technologies/machineguns.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_infantry_aa_medium"
+		texturefile = "gfx/interface/technologies/infantry_aa.dds"
 	}
 
     spriteType = {
