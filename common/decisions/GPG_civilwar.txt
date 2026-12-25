@@ -40,6 +40,7 @@ decision_GPG_civilwar_category = {
 			custom_effect_tooltip = l_GPG_cw_victory_effect
 			subtract_from_variable = { money_amount = 5 }
 			hidden_effect = {
+				casland_character_fates = yes
 				YFC = { set_variable = {tradeable^17 = 0}}
 
 				country_lock_all_division_template = no
@@ -85,13 +86,6 @@ decision_GPG_civilwar_category = {
 						news_event = {
 							id = bfdinews.16
 							days = 5
-						}
-						GPR = {
-							add_equipment_to_stockpile = {
-								type = infantry_equipment
-								amount = 10000
-								producer = GPG
-							}
 						}
 					}
 				}

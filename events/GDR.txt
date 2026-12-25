@@ -1,4 +1,5 @@
 add_namespace = GDR_event
+add_namespace = GDR_hidden_event
 
 country_event = {
 	id = GDR_event.1
@@ -335,4 +336,131 @@ country_event = {
 			}
 		}
 	}
+}
+
+country_event = { #Casland fails to find Book
+    id = GDR_event.15
+    title = GDR_event.15.t
+    desc = GDR_event.15.desc
+    picture = GFX_Temp_event #UPDATE LATER
+
+    is_triggered_only = yes
+
+    option = {
+        name = GDR_event.15.a
+
+		add_political_power = -5
+    }
+}
+
+country_event = { #Casland captures Book
+    id = GDR_event.16
+    title = GDR_event.16.t
+    desc = GDR_event.16.desc 
+    picture = GFX_Temp_event #UPDATE LATER
+
+    is_triggered_only = yes
+
+    option = {
+        name = GDR_event.16.a
+
+		add_political_power = 5
+    }
+}
+
+country_event = { #Casland kills Book
+    id = GDR_event.17
+    title = GDR_event.17.t
+    desc = GDR_event.17.desc 
+    picture = GFX_Temp_event #UPDATE LATER
+
+    is_triggered_only = yes
+
+    option = {
+        name = GDR_event.17.a
+
+		IF = {
+			limit = {
+				OR = {
+					has_government = communism
+					has_government = fascism
+					has_government = radical_thoughts
+				}
+			}
+			add_political_power = 5
+		}
+		ELSE = {
+			add_political_power = -5
+		}
+    }
+}
+
+country_event = { #Book goes to GPR (placeholder)
+    id = GDR_event.18
+    title = GDR_event.18.t
+    desc = GDR_event.18.desc 
+    picture = GFX_Temp_event #NOT NEEDED FOR NOW
+
+    is_triggered_only = yes
+
+    option = {
+        name = GDR_event.17.a
+
+		GDR = {
+            GDR_book = {
+                set_nationality = ROOT
+            }
+        }
+    }
+}
+
+country_event = { #Fate chance for Book
+    id = GDR_hidden_event.1
+
+    is_triggered_only = yes
+    hidden = yes
+
+    immediate = {
+		set_temp_variable = {temp_var_chance_escaped = 4}
+		set_temp_variable = {temp_var_chance_killed = 1}
+		set_temp_variable = {temp_var_chance_captured = 5}
+		IF = { #Radical check
+			limit = {
+				OR = {
+					tag = GSR
+					tag = GFG
+				}
+			}
+			set_temp_variable = {temp_var_chance_escaped = 2.5}
+			set_temp_variable = {temp_var_chance_killed = 2.5}
+		}
+		ELSE_IF = { #GPG_Convicted check
+			limit = {
+				tag = GPG
+				has_completed_focus = GPG_focus_no_more_factions
+			}
+			set_temp_variable = {temp_var_chance_escaped = 0.84}
+			set_temp_variable = {temp_var_chance_killed = 0.1}
+			set_temp_variable = {temp_var_chance_captured = 0.5}
+		}
+        random_list = {
+			temp_var_chance_escaped = { #Escaped
+				country_event = { id = GDR_event.15 days = 1 hours = 12 random_days = 2 random_hours = 100}
+				GPR = {country_event = { id = GDR_event.18 days = 3 hours = 2 random_hours = 24}}
+			}
+			temp_var_chance_killed = { #Killed
+				random_list = {
+					1 = { #Fake info
+						country_event = { id = GDR_event.15 days = 1 hours = 12 random_days = 5 random_hours = 100}
+					}
+					1 = { #True info
+						country_event = { id = GDR_event.17 days = 1 hours = 12 random_days = 5 random_hours = 100}
+					}
+				}
+			}
+			temp_var_chance_captured = { #Captured
+				country_event = { id = GDR_event.16 days = 1 hours = 12 random_days = 5 random_hours = 100}
+			}
+		}
+    }
 }

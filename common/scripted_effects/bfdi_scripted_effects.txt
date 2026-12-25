@@ -276,6 +276,40 @@ gpg_civil_war = {
     GFG = { activate_mission = GPG_mission_race_to_casland }
 }
 
+casland_character_fates = {
+    IF = { #Fuck you player (Also remove when GPR gets stuff)
+        limit = {
+            is_ai = no
+            NOT = {tag = GDR}
+            GPR = {is_ai = yes}
+        }
+        GPR = {
+            add_offsite_building = { type = arms_factory level = 1 }
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 3000
+            }
+            add_manpower = 10000
+            army_experience = 50
+        }
+    }
+
+    #GDR
+    IF = {
+        limit = {
+            NOT = {country_exists = GDR}
+            NOT = {tag = GDR}
+        }
+        country_event = { #Book
+            id = GDR_hidden_event.1
+            days = 30
+            hours = 12
+            random_days = 30
+            random_hours = 100
+        }
+    }
+}
+
 #:skull:
 GPG_on_lawnland_progressbar_change = {
     if = {

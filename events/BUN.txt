@@ -2,6 +2,28 @@ add_namespace = BUN_event
 add_namespace = BUN_YFC
 add_namespace = BUN_borderwars
 
+
+country_event = { #Tennis Ball goes to YFC
+	id = BUN_event.1
+	title = BUN_event.1.t
+    desc = BUN_event.1.desc
+	picture = GFX_Temp_event #UPDATE LATER
+	
+	is_triggered_only = yes
+    
+    option = {
+		name = BUN_event.1.a
+
+		BUN = {
+			GTR_tennis_ball = {
+				set_nationality = YFC
+			}
+		}
+	}
+}
+
+### BUN_YFC ###
+
 country_event = {
 	id = BUN_YFC.1
 	title = BUN_YFC.1.t

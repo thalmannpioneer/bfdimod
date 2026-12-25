@@ -87,6 +87,19 @@ country_event = { #White peace event
     }
 }
 
+country_event = { #Generic exile event
+    id = common_event.5
+    title = common_event.5.t
+    desc = common_event.5.desc
+    picture = GFX_common_event4 #Update later
+
+    is_triggered_only = yes
+
+    option = {
+        name = common_event.5.a
+    }
+}
+
 # ???
 
 country_event = {

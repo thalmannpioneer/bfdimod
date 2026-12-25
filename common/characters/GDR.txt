@@ -20,8 +20,13 @@ characters = {
 			idea_token = idea_GDR_taco
 			traits = { popular_figurehead }
 			available = {
-				has_government = democratic
-				has_country_flag = cw_done
+				IF = {
+					limit = {
+						tag = GDRT
+					}
+					has_government = democratic
+					has_country_flag = cw_done
+				}
 			}
 		}
 	}
@@ -39,8 +44,13 @@ characters = {
 			idea_token = idea_GDR_book
 			traits = { silent_workhorse }
 			available = {
-				has_government = democratic
-				has_country_flag = cw_done
+				IF = {
+					limit = {
+						tag = GDRT
+					}
+					has_government = democratic
+					has_country_flag = cw_done
+				}
 			}
 		}
 	}
@@ -58,8 +68,13 @@ characters = {
 			idea_token = idea_GDR_barf_bag
 			traits = { smooth_talking_charmer }
 			available = {
-				has_government = democratic
-				has_country_flag = cw_done
+				IF = {
+					limit = {
+						tag = GDRT
+					}
+					has_government = democratic
+					has_country_flag = cw_done
+				}
 			}
 		}
 	}

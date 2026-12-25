@@ -20,7 +20,7 @@ country_event = {
             country_event = {
                 id = GTR_event.7
                 days = 5
-                random_hours = 12
+                random_hours = 30
             }
         }
     }
@@ -129,6 +129,92 @@ country_event = {
         hidden_effect = {
             YFC = { set_variable = {tradeable^18 = 2}}
 
+            GTR_tennis_ball = { #Tennis Ball
+                remove_trait = {
+                    slot = political_advisor
+                    trait = second_hand
+                }
+                add_trait = {
+                    slot = political_advisor
+                    trait = PRC_professor
+                }
+                set_nationality = BUN
+                BUN = {
+                    country_event = {
+                        id = common_event.5 #One day when BUN get's content add an unique event informing them
+                        hours = 6
+                        random_hours = 12
+                    }
+                }
+            }
+
+            random = { #Cali
+                chance = 20
+
+                IF = {
+                    limit = {
+                        OR = {
+                            NOT = {country_exists = GPG}
+                            GPG = {has_war = yes}
+                            GPG = {has_country_flag = second_congress_badend}
+                        }
+                    }
+                    GPG = {save_event_target_as = event_target:TARGET_EXILE_TAG}
+                }
+                ELSE = {
+                    SRR = {save_event_target_as = event_target:TARGET_EXILE_TAG}
+                }
+
+                event_target:TARGET_EXILE_TAG = {
+                    country_event = {
+                        id = GTR_event.64
+                        days = 7
+                        hours = 6
+                        random_days = 7
+                        random_hours = 12
+                    }
+                }
+            }
+
+            random = { #Flask
+                chance = 50
+
+                set_temp_variable = {temp_var_GPG_died = 2}
+
+                IF = {
+                    limit = {
+                        OR = {
+                            NOT = {country_exists = GPG}
+                            GPG = {has_war = yes}
+                            GPG = {has_country_flag = second_congress_badend}
+                        }
+                    }
+                    set_temp_variable = {temp_var_GPG_died = 0}
+                }
+
+                random_list = {
+                    temp_var_GPG_died = {
+                        GPG = {save_event_target_as = event_target:TARGET_EXILE_TAG}
+                    }
+                    1 = { #GPR
+                        GPR = {save_event_target_as = event_target:TARGET_EXILE_TAG}
+                    }
+                    3 = { #SRR
+                        SRR = {save_event_target_as = event_target:TARGET_EXILE_TAG}
+                    }
+
+                    event_target:TARGET_EXILE_TAG = {
+                        country_event = {
+                            id = GTR_event.65
+                            days = 2
+                            hours = 6
+                            random_days = 2
+                            random_hours = 12
+                        }
+                    }
+                }
+            }
+
             89 = {
                 transfer_state_to = UGA
                 add_core_of = UGA
@@ -227,7 +313,10 @@ country_event = {
     is_triggered_only = yes
 	
 	immediate = {
-		hidden_effect = { play_song = "floating_cities_MMCT" }
+        IF = {
+            limit = {is_ai = no}
+            hidden_effect = { play_song = "floating_cities_MMCT" }
+        }
 	}
 
     option = {
@@ -1791,6 +1880,51 @@ country_event = {
     }
 }
 
+country_event = { #Cali goes to GPG
+    id = GTR_event.64
+    title = GTR_event.64.t
+    desc = GTR_event.64.desc #I should really add one for SRR but mehhhh
+    picture = GFX_Temp_event #UPDATE LATER
+
+    is_triggered_only = yes
+
+    option = {
+        name = GTR_event.64.a
+
+        GTR = {
+            GTR_calculator = {
+                add_timed_unit_leader_trait = {
+                    trait = wounded
+                    days = 180
+                }
+                set_nationality = ROOT
+            }
+        }
+    }
+}
+
+country_event = { #Flask goes to GPG/SRR/GPR
+    id = GTR_event.65
+    title = GTR_event.65.t
+    desc = GTR_event.65.desc #I should really add one for SRR/GPR but mehhhh
+    picture = GFX_Temp_event #UPDATE LATER
+
+    is_triggered_only = yes
+
+    option = {
+        name = GTR_event.65.a
+
+        GTR = {
+            GTR_test_tube = {
+                add_timed_unit_leader_trait = {
+                    trait = wounded
+                    days = 180
+                }
+                set_nationality = ROOT
+            }
+        }
+    }
+}
 
 country_event = {
     id = GTR_hidden_event.1

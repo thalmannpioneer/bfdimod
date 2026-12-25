@@ -17,13 +17,9 @@
  common_event.4.a: "Agree to White Peace"
  common_event.4.b: "We have a plan to win!"
 
- SEC_event.1.t: "We Won!" #Bullshit, remove later
- SEC_event.1.desc: "In the border war we won, yay!"
- SEC_event.1.a: ":D"
-
- SEC_event.2.t: "We Lost!" #Bullshit, remove later
- SEC_event.2.desc: "In the border war we lost, fuck!"
- SEC_event.2.a: "D:"
+ common_event.5.t: "An Object from [FROM.GetName] has fleed to us!" #Can't scope to character :sob: #Zdubbz
+ common_event.5.desc: "placeholder"
+ common_event.5.a: "welcome!"
 
  #GOIKY
  GOI_event.1.t: "Battle For Dream Island"
@@ -496,6 +492,22 @@
  GDR_event.14.t: "Unification"
  GDR_event.14.desc: "As a result of the Congress, a decision was made to join the Greeny Plains Republic. Although we failed to achieve a federation, at least democratic values were preserved."
  GDR_event.14.a: "Greenport is the new capital."
+
+ GDR_event.15.t: "Failed to capture Book" #ZDubbz, DOES NOT MEAN CHARACTER LIVES JUST THAT THEY FAILED TO FIND THEM. If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.15.desc: "idk we lost here placeholder"
+ GDR_event.15.a: "bro..."
+
+ GDR_event.16.t: "We captured Book" #ZDubbz, CHARACTER IS TAKEN ALIVE. If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.16.desc: "ladies and gentlemen we got them"
+ GDR_event.16.a: "cool!"
+
+ GDR_event.17.t: "We killed Book" #ZDubbz, THEY ACCIDENTALLY KILL THE CHARACTER (every side wants to capture rather then kill, exuctions come later and are more proper). If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.17.desc: "idk we lost here placeholder"
+ GDR_event.17.a: "oops..." #I might add options for different sides idk yet
+
+ GDR_event.18.t: "Book joins us" #ZDubbz, placeholder for GPR since GPR has no content
+ GDR_event.18.desc: ":wave:"
+ GDR_event.18.a: "Welcome!"
  
  #GSR
  GSR_event.1.t: "Liberation of the mines"
@@ -1686,6 +1698,12 @@
  YFC_sector.21.desc: "Chaos.\nThere has been nothing but chaos at headquarters today. Our economic analysts didn't want to believe it. Our financial advisors didn't want to believe it. [YFC_debt_event_text] But it is sadly true. The Yellow Face Corporation is not just losing money, it is in debt. Salaries can't be paid, projects can't be funded, the free market may even crumble under the weight of the company. We've already began filing for bankruptcy, but the filers themselves are scared to do it; they know that many of them will be laid off. Either the company needs to downsize, or we need to turn a profit, and fast." #YFC_debt_event_text is used if Sectors are still around or not
  YFC_sector.21.a: "An Unprecedented Disaster!"
 
+# BUN
+
+ BUN_event.1.t: "Tennis Ball joins us!" #ZDubbz, event to YFC about tennis ball joining them AFTER BUN is defeated
+ BUN_event.1.desc: "placeholder"
+ BUN_event.1.a: "Welcome!"
+
 # BUN_YFC
 
  BUN_YFC.1.t: "The Yellow Facer Ideology Crumbles." #if eraser is killed or working in the YFC's govt
@@ -2016,6 +2034,14 @@
  GTR_event.63.desc: "Unfortunately, the government in Casland has suffered a defeat. A completely unfriendly regime has taken hold in the heart of Goiky, and we cannot continue to cooperate. The Technocracy will once again be forced to act alone."
  GTR_event.63.a: "Well."
 
+ GTR_event.64.t: "Cali joins us!" #ZDubbz, event to GPG (for now) about cali joining them 
+ GTR_event.64.desc: "placeholder"
+ GTR_event.64.a: "Welcome!"
+
+ GTR_event.65.t: "Flask joins us!" #ZDubbz, event to GPG (for now) about flask joining them 
+ GTR_event.65.desc: "placeholder"
+ GTR_event.65.a: "Welcome!"
+
 #NEWS
  bfdinews.1.t: "Firey won Dream Island!"
  bfdinews.1.desc: "After two years of competition, Battle For Dream Island is coming to an end. According to the results of the final vote, the winner was ... Firey! Coiny collapsed as a result. This news has already excited the public and caused considerable resentment in Goiky's society. Leaks also report that Firey allowed everyone on the island except Leafy, his best friend. The reasons are not yet known, but we are monitoring developments.."
@@ -2331,3 +2357,11 @@
  DAV_lol_event.1.t: "Civil War Time"
  DAV_lol_event.1.desc: "Uh Oh! It seems that you were unable to fix the economy in three seconds and now the people are really MAD at you! (even though it would take months for this to happen) Anyways this group called Davidland Freedom Front took all the northern lands and now a civil war is here! Good luck :)"
  DAV_lol_event.1.a: "Wait... WHAT!?"
+
+ SEC_event.1.t: "We Won!" #Bullshit, remove later
+ SEC_event.1.desc: "In the border war we won, yay!"
+ SEC_event.1.a: ":D"
+
+ SEC_event.2.t: "We Lost!" #Bullshit, remove later
+ SEC_event.2.desc: "In the border war we lost, fuck!"
+ SEC_event.2.a: "D:"

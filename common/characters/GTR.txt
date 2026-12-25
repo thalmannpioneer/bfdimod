@@ -32,19 +32,37 @@ characters = {
             idea_token = idea_GTR_tennis_ball
             traits = { second_hand }
             on_add = {
-                add_power_balance_value = {
-                    id = GTR_power_balance
-                    value = -0.05
+                IF = {
+                    limit = {tag = GTR}
+                    add_power_balance_value = {
+                        id = GTR_power_balance
+                        value = -0.1
+                    }
                 }
             }
             on_remove = {
-                add_power_balance_value = {
-                    id = GTR_power_balance
-                    value = 0.05
+                IF = {
+                    limit = {tag = GTR}
+                    add_power_balance_value = {
+                        id = GTR_power_balance
+                        value = 0.1
+                    }
                 }
             }
-            available = { hidden_trigger = { has_country_flag = GTR_unlock_tb } }
-            visible = { has_country_flag = GTR_unlock_tb }
+            available = { 
+                hidden_trigger = { 
+                    OR = {
+                        NOT = {tag = GTR}
+                        has_country_flag = GTR_unlock_tb
+                    } 
+                } 
+            }
+            visible = { 
+                OR = {
+                    NOT = {tag = GTR}
+                    has_country_flag = GTR_unlock_tb
+                }  
+            }
         }
     }
     GTR_tennis_wall = {
@@ -62,6 +80,12 @@ characters = {
             slot = political_advisor
             idea_token = idea_GTR_test_tube
             traits = { technocrat }
+            available = { 
+                IF = {
+                    limit = {tag = GPG}
+                    has_country_flag = cw_done
+                } 
+            }
         }
     }
     GTR_calculator = {
