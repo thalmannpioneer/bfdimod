@@ -108,6 +108,61 @@ spriteTypes = {
 		name = "GFX_infantry_aa_medium"
 		texturefile = "gfx/interface/technologies/infantry_aa.dds"
 	}
+	
+	spriteType = {
+		name = "GFX_marines4_medium"
+		texturefile = "gfx/interface/technologies/marines4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_marines5_medium"
+		texturefile = "gfx/interface/technologies/marines5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_mountaineers4_medium"
+		texturefile = "gfx/interface/technologies/mountain4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_mountaineers5_medium"
+		texturefile = "gfx/interface/technologies/mountain5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_paratroopers4_medium"
+		texturefile = "gfx/interface/technologies/paratroopers4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_rangers_tech4_medium"
+		texturefile = "gfx/interface/technologies/rangers_tech4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_rangers_tech5_medium"
+		texturefile = "gfx/interface/technologies/rangers_tech5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_springy_shoes_medium"
+		texturefile = "gfx/interface/technologies/springy_shoes.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_flamethrower_medium"
+		texturefile = "gfx/interface/technologies/flamethrower.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_flamethrower2_medium"
+		texturefile = "gfx/interface/technologies/flamethrower2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_flamethrower3_medium"
+		texturefile = "gfx/interface/technologies/flamethrower3.dds"
+	}
 
     spriteType = {
 		name = "GFX_tech_support_medium"
