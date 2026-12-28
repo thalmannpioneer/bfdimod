@@ -1,0 +1,44 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_stateinfo_button"
+		texturefile = "gfx/interface/stateinfo/button.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "GFX_stateinfo_bg"
+		texturefile = "gfx/interface/stateinfo/bg.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "GFX_stateinfo_close"
+		texturefile = "gfx/interface/stateinfo/close.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "GFX_stateinfo_west_goiky"
+		texturefile = "gfx/interface/stateinfo/states/west_goiky.dds"
+	}
+	spriteType = {
+		name = "GFX_stateinfo_dream_island"
+		texturefile = "gfx/interface/stateinfo/states/dream_island.dds"
+	}
+	spriteType = {
+		name = "GFX_stateinfo_casland"
+		texturefile = "gfx/interface/stateinfo/states/casland.dds"
+	}
+	spriteType = {
+		name = "GFX_stateinfo_ridgeheart"
+		texturefile = "gfx/interface/stateinfo/states/ridgeheart.dds"
+	}
+	spriteType = {
+		name = "GFX_stateinfo_campus"
+		texturefile = "gfx/interface/stateinfo/states/campus.dds"
+	}
+	spriteType = {
+		name = "GFX_stateinfo_schneehorn"
+		texturefile = "gfx/interface/stateinfo/states/schneehorn.dds"
+	}
+}

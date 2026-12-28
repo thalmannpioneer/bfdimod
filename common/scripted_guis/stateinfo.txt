@@ -1,0 +1,54 @@
+scripted_gui = {
+	bfdi_stateinfo_button = {
+		window_name = stateinfoButtonContainer
+		context_type = selected_state_context
+		parent_window_token = selected_state_view
+		
+		visible = {
+			OR = {
+				state = 177 #Western Goiky
+				state = 13 #Dream Island
+				state = 181 #Dream Island
+				state = 206 #Casland
+				state = 89 #Campus
+				state = 201 #Ridgeheart
+				state = 15 #Schneehorn
+			}
+		}
+		
+		effects = {
+			button_click = {
+				if = {
+					limit = { ROOT = { has_country_flag = stateinfo_visible } }
+					ROOT = { clr_country_flag = stateinfo_visible }
+				}
+				else = {
+					set_variable = { ROOT.stateinfo_curr = THIS }
+					ROOT = {
+						set_country_flag = stateinfo_visible
+					}
+				}
+			}
+		}
+	}
+	
+	bfdi_stateinfo = {
+		window_name = stateinfoContainer
+		
+		visible = {
+			has_country_flag = stateinfo_visible
+		}
+		
+		effects = {
+			close_click = {
+				clr_country_flag = stateinfo_visible
+			}
+		}
+		
+		properties = {
+			img = {
+				image = [STATEINFO_IMG]
+			}
+		}
+	}
+}

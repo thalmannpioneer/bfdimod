@@ -1,0 +1,69 @@
+guiTypes = {
+	containerWindowType = {
+		name = "stateinfoButtonContainer"
+		position = { x = 100 y = -70 }
+		
+		buttonType = {
+			name = "button"
+			position = { x = 0 y = 0 }
+			spriteType = GFX_stateinfo_button
+			pdx_tooltip_delayed = l_stateinfo_button_tt
+			scale = 0.8
+		}
+	}
+	
+	containerWindowType = {
+		name = "stateinfoContainer"
+		orientation = center
+		position = { x = -500 y = 200 }
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		animation_time = 200
+		show_position = { x = -500 y = -400 }
+		hide_position = { x = -500 y = 200 }
+		size = { width = 100%% height = 100%% }
+		moveable = yes
+		
+		background = {
+            name = "bg"
+            spriteType = GFX_stateinfo_bg
+        }
+		
+		buttonType = {
+			name = "close"
+			position = { x = 770 y = 80 }
+			spriteType = GFX_stateinfo_close
+			pdx_tooltip = l_interface_close
+		}
+		
+		instantTextBoxType = {
+			name = "title"
+			position = { x = 180 y = 210 }
+			text = [STATEINFO_TITLE]
+			format = center
+			font = vic_36_black
+		}
+		
+		instantTextBoxType = {
+			name = "desc"
+			position = { x = 80 y = 260 }
+			text = [STATEINFO_DESC]
+			maxWidth = 400
+			font = hoi4_typewriter22
+		}
+		
+		iconType = {
+			name = "img"
+			position = { x = 530 y = 220 }
+		}
+		
+		instantTextBoxType = {
+			name = "imgtext"
+			position = { x = 550 y = 560 }
+			text = [STATEINFO_IMGTEXT]
+			format = center
+			maxWidth = 400
+			font = hoi4_typewriter22
+		}
+	}
+}

@@ -1,0 +1,131 @@
+defined_text = {
+	name = STATEINFO_TITLE
+	text = {
+		trigger = { var:stateinfo_curr = { state = 177 } }
+		localization_key = l_stateinfo_west_goiky_title
+	}
+	text = {
+		trigger = {
+			OR = {
+				var:stateinfo_curr = { state = 13 }
+				var:stateinfo_curr = { state = 181 }
+			}
+		}
+		localization_key = l_stateinfo_dream_island_title
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 206 } }
+		localization_key = l_stateinfo_casland_title
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 89 } }
+		localization_key = l_stateinfo_campus_title
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 201 } }
+		localization_key = l_stateinfo_ridgeheart_title
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 15 } }
+		localization_key = l_stateinfo_schneehorn_title
+	}
+}
+
+defined_text = {
+	name = STATEINFO_DESC
+	text = {
+		trigger = { var:stateinfo_curr = { state = 177 } }
+		localization_key = l_stateinfo_west_goiky_desc
+	}
+	text = {
+		trigger = {
+			OR = {
+				var:stateinfo_curr = { state = 13 }
+				var:stateinfo_curr = { state = 181 }
+			}
+		}
+		localization_key = l_stateinfo_dream_island_desc
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 206 } }
+		localization_key = l_stateinfo_casland_desc
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 89 } }
+		localization_key = l_stateinfo_campus_desc
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 201 } }
+		localization_key = l_stateinfo_ridgeheart_desc
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 15 } }
+		localization_key = l_stateinfo_schneehorn_desc
+	}
+}
+
+defined_text = {
+	name = STATEINFO_IMG
+	text = {
+		trigger = { var:stateinfo_curr = { state = 177 } }
+		localization_key = GFX_stateinfo_west_goiky
+	}
+	text = {
+		trigger = {
+			OR = {
+				var:stateinfo_curr = { state = 13 }
+				var:stateinfo_curr = { state = 181 }
+			}
+		}
+		localization_key = GFX_stateinfo_dream_island
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 206 } }
+		localization_key = GFX_stateinfo_casland
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 89 } }
+		localization_key = GFX_stateinfo_campus
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 201 } }
+		localization_key = GFX_stateinfo_ridgeheart
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 15 } }
+		localization_key = GFX_stateinfo_schneehorn
+	}
+}
+
+defined_text = {
+	name = STATEINFO_IMGTEXT
+	text = {
+		trigger = { var:stateinfo_curr = { state = 177 } }
+		localization_key = l_stateinfo_west_goiky_imgtext
+	}
+	text = {
+		trigger = {
+			OR = {
+				var:stateinfo_curr = { state = 13 }
+				var:stateinfo_curr = { state = 181 }
+			}
+		}
+		localization_key = l_stateinfo_dream_island_imgtext
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 206 } }
+		localization_key = l_stateinfo_casland_imgtext
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 89 } }
+		localization_key = l_stateinfo_campus_imgtext
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 201 } }
+		localization_key = l_stateinfo_ridgeheart_imgtext
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 15 } }
+		localization_key = l_stateinfo_schneehorn_imgtext
+	}
+}
