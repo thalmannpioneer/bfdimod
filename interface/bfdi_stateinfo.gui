@@ -34,6 +34,7 @@ guiTypes = {
 			position = { x = 770 y = 80 }
 			spriteType = GFX_stateinfo_close
 			pdx_tooltip = l_interface_close
+			shortcut = "ESCAPE"
 		}
 		
 		instantTextBoxType = {

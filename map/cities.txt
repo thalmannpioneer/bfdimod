@@ -42,25 +42,25 @@ city_group = {
 	building = {
 		distance = 1 # distance to the edge of urban area (in map pixels)
 		mesh = {
-			"french_city_4_04_entity"
+			"yoylecity_02"
 		}
 	}
 	building = {
 		distance = 2
 		mesh = {
-			"french_city_4_03_entity"
+			"yoylecity_02"
 		}
 	}
 	building = {
 		distance = 3
 		mesh = {
-			"french_city_4_02_entity"
+			"yoylecity_02"
 		}
 	}
 	building = {
 		distance = 4
 		mesh = {
-			"french_city_4_01_entity"
+			"yoylecity_01"
 
 		}
 	}
@@ -74,25 +74,25 @@ city_group = {
 	building = {
 		distance = 1 # distance to the edge of urban area (in map pixels)
 		mesh = {
-			"westerngfx_house_1_1"
+			"yoylecity_02"
 		}
 	}
 	building = {
 		distance = 2
 		mesh = {
-			"westerngfx_house_1_2"
+			"yoylecity_01"
 		}
 	}
 	building = {
 		distance = 3
 		mesh = {
-			"westerngfx_house_1_3"
+			"yoylecity_01"
 		}
 	}
 	building = {
 		distance = 4
 		mesh = {
-			"westerngfx_house_1_4"
+			"yoylecity_01"
 
 		}
 	}

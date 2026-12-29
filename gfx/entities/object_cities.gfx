@@ -1,0 +1,11 @@
+objectTypes = {
+	pdxmesh = {
+		name = "yoylecity_01"
+		file = "gfx/models/buildings/yoylecity_01.mesh"
+	}
+	
+	pdxmesh = {
+		name = "yoylecity_02"
+		file = "gfx/models/buildings/yoylecity_02.mesh"
+	}
+}
