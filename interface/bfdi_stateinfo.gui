@@ -7,7 +7,7 @@ guiTypes = {
 			name = "button"
 			position = { x = 0 y = 0 }
 			spriteType = GFX_stateinfo_button
-			pdx_tooltip_delayed = l_stateinfo_button_tt
+			pdx_tooltip = l_stateinfo_button_tt
 			scale = 0.8
 		}
 	}

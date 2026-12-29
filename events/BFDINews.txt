@@ -156,6 +156,11 @@ news_event = {
 
     option = {
         name = bfdinews.9.a
+
+        trigger = {
+            tag = GGR
+        }
+
         if = {
             limit = { 
                 GGR = { is_ai = no } 
@@ -164,6 +169,28 @@ news_event = {
             set_variable = { var_demo_end = 3 }
             set_global_flag = demo_ended
             hidden_effect = { play_song = "demo_end" }
+        }
+    }
+
+    option = {
+        name = bfdinews.9.b
+        trigger = {
+            has_government = communism
+            NOT = {
+                tag = GGR
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.9.c
+        trigger = {
+            NOT = {
+                OR = {
+                    tag = GGR
+                    has_government = communism
+                }
+            }
         }
     }
 }

@@ -501,7 +501,7 @@
  GDR_event.16.desc: "ladies and gentlemen we got them"
  GDR_event.16.a: "cool!"
 
- GDR_event.17.t: "We killed Book" #ZDubbz, THEY ACCIDENTALLY KILL THE CHARACTER (every side wants to capture rather then kill, exuctions come later and are more proper). If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.17.t: "We killed Book" #ZDubbz, THEY ACCIDENTALLY KILL THE CHARACTER (every side wants to capture rather than kill, exuctions come later and are more proper). If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
  GDR_event.17.desc: "idk we lost here placeholder"
  GDR_event.17.a: "oops..." #I might add options for different sides idk yet
 
@@ -2078,7 +2078,9 @@
  
  bfdinews.9.t: "The anarchists of the Snowy Plateau are defeated!"
  bfdinews.9.desc: "Breaking news: The Reich's armed forces have recently completed clearing the Snowy Forest of anarchist forces, and although they still have combat-ready units, they are unlikely to ever be able to recover. Although the anarchist objects claim they will continue to resist for many years to come, they have been defeated for now."
- bfdinews.9.a: "Order was established in the Snowy Plateau."
+ bfdinews.9.a: "The Rock Thorn has been removed."
+ bfdinews.9.b: "Tragic defeat."
+ bfdinews.9.c: "Order has been established..."
  
  bfdinews.10.t: "Crisis in Casland"
  bfdinews.10.desc: "Important news came from the Provisional Government: The head of the transitional regime, Clock, was killed by a left-wing activist! This further aggravated the political crisis in the state and factionalism in Casland's life ceased to know boundaries. The cabinet will have to do a lot of work to maintain stability."

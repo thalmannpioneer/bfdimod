@@ -702,11 +702,15 @@ technologies = {
 			air_attack = 375
 		}
 		fire_support = {
-			air_attack = 1125
+			air_attack = 500
 		}
 		mot_fire_support = {
-			air_attack = 1125
+			air_attack = 600
 		}
+
+        on_research_complete = {
+           custom_effect_tooltip = l_GOI_tech_work_around
+        }
 
         research_cost = 2
         start_year = 2030

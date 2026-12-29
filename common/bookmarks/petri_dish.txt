@@ -8,8 +8,6 @@ bookmarks = {
         effect = {
             randomize_weather = 2763 # frfr
 
-            add_threat = 10
-
             #wipe out dream island
             set_victory_points = {
                 province = 3551
@@ -33,7 +31,7 @@ bookmarks = {
             }
 
             GOI = {
-                add_threat = 10
+                add_threat = 9.98
                 every_owned_state = {
                     set_demilitarized_zone = yes
                     remove_core_of = GOI
