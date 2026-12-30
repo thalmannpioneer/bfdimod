@@ -1,9 +1,15 @@
 decisions_BFDI_postdemo = {
 	allowed = {
-		NOT = { tag = EMP }
+		NOT = { 
+			tag = EMP 
+			tag = GOI
+		}
 	}
 	visible = {
-		has_global_flag = postdemo_open
+		OR = {
+			has_global_flag = postdemo_open
+			date > 2019.1.01
+		}
 	}
 	priority = 200
 	visible_when_empty = yes

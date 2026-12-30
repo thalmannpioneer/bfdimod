@@ -1,6 +1,31 @@
 decisions_BFDI_postdemo = {
+	postdemo_allow = {
+		icon = GFX_decision_generic_PLACEHOLDER #UPDATE LATER
+
+		visible = {
+			NOT = {has_global_flag = postdemo_open}
+		}
+
+		ai_will_do = {
+			base = 0
+		}
+
+		cost = 0
+		days_remove = 0
+		days_re_enable = 0
+
+		remove_effect = {
+			set_global_flag = postdemo_open
+		}
+	}
+
 	postdemo_manpower = {
 		icon = GFX_decision_postdemo_manpower
+
+		visible = {
+			has_global_flag = postdemo_open
+		}
+
 		ai_will_do = {
 			base = 10
 			modifier = {
@@ -15,10 +40,75 @@ decisions_BFDI_postdemo = {
 			weekly_manpower = 5000
 			war_support_weekly = 0.02
 		}
+
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+			IF = {
+				limit = {is_ai = yes}
+				add_manpower = 10000
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 1500
+				}
+			}
+		}
+	}
+
+	postdemo_tech = {
+		icon = GFX_decision_generic_research #UPDATE LATER
+
+		visible = {
+			has_global_flag = postdemo_open
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				check_variable = { money_amount > 35 }
+				has_political_power > 40
+				add = 100
+			}
+		}
+
+		custom_cost_trigger = {
+			check_variable = { money_amount > 25 }
+			has_political_power > 34
+		}
+		custom_cost_text = decisions_cost_money_2_5m_pp_35
+
+		days_remove = 180
+		fire_only_once = yes
+
+		complete_effect = {
+			subtract_from_variable = { money_amount = 25 }
+			hidden_effect = {add_political_power = -35}
+		}
+
+		remove_effect = {
+			add_research_slot = 2
+			add_tech_bonus = {
+				bonus = 1
+				uses = 5
+				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 3
+				category = infantry_weapons
+			}
+		}
 	}
 
 	postdemo_attack_country = {
 		icon = GFX_decision_postdemo_attack_country
+
+		visible = {
+			has_global_flag = postdemo_open
+		}
+
 		on_map_mode = map_and_decisions_view
 		available = {
 			custom_trigger_tooltip = {
@@ -53,6 +143,18 @@ decisions_BFDI_postdemo = {
 				has_manpower < 10000
 			}
 			modifier = {
+				add = -100
+				num_divisions < 3
+			}
+			modifier = {
+				add = -25
+				num_divisions < 8
+			}
+			modifier = {
+				add = -5
+				num_divisions < 15
+			}
+			modifier = {
 				add = -40
 				stockpile_ratio = {
 					archetype = infantry_equipment
@@ -81,6 +183,11 @@ decisions_BFDI_postdemo = {
 	
 	postdemo_integrate_state = {
 		icon = GFX_decision_postdemo_integrate_state
+
+		visible = {
+			has_global_flag = postdemo_open
+		}
+
 		state_target = yes
 		on_map_mode = map_and_decisions_view
 		target_array = owned_controlled_states
@@ -111,6 +218,11 @@ decisions_BFDI_postdemo = {
 	
 	postdemo_claim_wasteland = {
 		icon = GFX_decision_postdemo_claim_wasteland
+
+		visible = {
+			has_global_flag = postdemo_open
+		}
+
 		state_target = yes
 		on_map_mode = map_and_decisions_view
 		target_array = EMP.owned_states
@@ -145,7 +257,7 @@ decisions_BFDI_postdemo = {
 			}
 		}
 		cost = 50
-		days_remove = 30
+		days_remove = 75
 		cancel_trigger = {
 			FROM = { NOT = { is_owned_by = EMP } }
 		}
@@ -171,6 +283,11 @@ decisions_BFDI_postdemo = {
 	
 	postdemo_sail_across_the_sea = {
 		icon = GFX_decision_postdemo_sail_across_the_sea
+
+		visible = {
+			has_global_flag = postdemo_open
+		}
+
 		on_map_mode = map_and_decisions_view
 		allowed = {
 			tag = DAV
