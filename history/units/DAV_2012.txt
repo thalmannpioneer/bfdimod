@@ -27,17 +27,20 @@ division_template = {
     priority = 0
 }
 
-division_template = { #Might one day remove this but for now DAV may need this
+division_template = { 
     name = "Royal Division"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
     }
+    support = {
+        artillery = { x = 0 y = 0 }		
+    }
 }
 
 units = {
-    fleet = { #So later me understand why the 2011 fleet works fine but the 2012 does not
+    fleet = {
         name = "Royal David Navy"
         naval_base = 11899 # East Davidland 11861 as backup
         task_force = {
@@ -71,62 +74,86 @@ units = {
         location = 4111 # Apalla
         division_template = "Raised Levy"
         start_experience_factor = 0.01
-        start_equipment_factor = 0.05
+        start_equipment_factor = 0.2
+        force_equipment_variants = { infantry_equipment_old_0 = { owner = "DAV" } }
     }
     division= {
         name = "Compoño Levy"
         location = 10143 # Compoño
         division_template = "Raised Levy"
         start_experience_factor = 0.01
-        start_equipment_factor = 0.05
+        start_equipment_factor = 0.2
+        force_equipment_variants = { infantry_equipment_old_0 = { owner = "DAV" } }
     }
     division= {
         name = "Longbridge Levy"
         location = 4148 # Longbridge
         division_template = "Raised Levy"
         start_experience_factor = 0.01
-        start_equipment_factor = 0.05
+        start_equipment_factor = 0.2
+        force_equipment_variants = { infantry_equipment_old_0 = { owner = "DAV" } }
     }
     division= {
         name = "Erdinia Levy"
         location = 4852 # Erdinia
         division_template = "Raised Levy"
         start_experience_factor = 0.01
-        start_equipment_factor = 0.01
+        start_equipment_factor = 0.2
+        force_equipment_variants = { infantry_equipment_old_0 = { owner = "DAV" } }
     }
     division= {
         name = "Santiago de Davidia Levy"
         location = 9695 # Santiago de Davidia
         division_template = "Raised Levy"
         start_experience_factor = 0.01
-        start_equipment_factor = 0.05
+        start_equipment_factor = 0.2
+        force_equipment_variants = { infantry_equipment_old_0 = { owner = "DAV" } }
     }
     division= {
         name = "Pácala Levy"
         location = 9275 # Pácala
         division_template = "Raised Levy"
         start_experience_factor = 0.01
-        start_equipment_factor = 0.05
+        start_equipment_factor = 0.2
+        force_equipment_variants = { infantry_equipment_old_0 = { owner = "DAV" } }
     }
 }
 
 instant_effect = {
 	add_equipment_production = {
 		equipment = {
-			type = infantry_equipment_0
+			type = infantry_equipment_old_0
 			creator = DAV
 		}
-		requested_factories = 6
-		progress = 0.25
-		efficiency = 45
+		requested_factories = 2
+		progress = 0.91
+		efficiency = 30
+	}
+    add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_old_1
+			creator = DAV
+		}
+		requested_factories = 2
+		progress = 0.85
+		efficiency = 6
 	}
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
-			creator = CAN
+			creator = DAV
 		}
 		requested_factories = 1
 		progress = 0.53
-		efficiency = 25
+		efficiency = 12
+	}
+    add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_old_1
+			creator = DAV
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 7
 	}
 }

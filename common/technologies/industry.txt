@@ -1,27 +1,20 @@
 technologies = {
 
-	basic_machine_tools = {
+	machine_tools_1 = {
 	
-		production_factory_max_efficiency_factor = 0.1
-		equipment_conversion_speed = 0.2
+		production_factory_max_efficiency_factor = 0.03 #Was 0.1
 
-		
 		path = {
-			leads_to_tech = improved_machine_tools 
+			leads_to_tech = machine_tools_2 
 			research_cost_coeff = 1
 		}
 		
 		path = {
-			leads_to_tech = concentrated_industry 
+			leads_to_tech = industry_1 
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = dispersed_industry
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 1.5
+		research_cost = 1
 		start_year = 2012
 		folder = {
 			name = industry_folder
@@ -39,13 +32,13 @@ technologies = {
 	}
 
 	#Machine tools branch	
-	improved_machine_tools = {
+	machine_tools_2 = {
 	
-		production_factory_max_efficiency_factor = 0.1
-		equipment_conversion_speed = 0.2
+		production_factory_max_efficiency_factor = 0.05 #Was 0.1
+		equipment_conversion_speed = 0.05 #Was 0.2
 
 		path = {
-			leads_to_tech = advanced_machine_tools 
+			leads_to_tech = machine_tools_3 
 			research_cost_coeff = 1
 		}
 
@@ -77,13 +70,13 @@ technologies = {
 		}
 	}
 	
-	advanced_machine_tools = {
+	machine_tools_3 = {
 	
-		production_factory_max_efficiency_factor = 0.1
-		equipment_conversion_speed = 0.2
+		production_factory_max_efficiency_factor = 0.05 #Was 0.1
+		equipment_conversion_speed = 0.05 #Was 0.2
 		
 		path = {
-			leads_to_tech = assembly_line_production 
+			leads_to_tech = machine_tools_4 
 			research_cost_coeff = 1
 		}
 		
@@ -110,27 +103,16 @@ technologies = {
 		}
 	}
 	
-	assembly_line_production = {
+	machine_tools_4 = {
 	
-		production_factory_max_efficiency_factor = 0.1
-		equipment_conversion_speed = 0.2
-		
-		#path = {
-		#	leads_to_tech = improved_machine_tools 
-		#	research_cost_coeff = 1
-		#}
+		production_factory_max_efficiency_factor = 0.05 #Was 0.1
+		equipment_conversion_speed = 0.05 #Was 0.2
 		
 		path = {
-			leads_to_tech = flexible_line
+			leads_to_tech = machine_tools_5
 			research_cost_coeff = 1
 		}
-		
-		path = {
-			leads_to_tech = streamlined_line
-			research_cost_coeff = 1
-		}
-		
-		
+			
 		research_cost = 2
 		start_year = 2017
 		
@@ -154,21 +136,97 @@ technologies = {
 		}
 	}
 	
-	flexible_line = {
+	machine_tools_5 = {
+	
+		production_factory_max_efficiency_factor = 0.1
+		equipment_conversion_speed = 0.2
+		
+		path = {
+			leads_to_tech = machine_tools_6
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2019
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "2017.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	machine_tools_6 = {
+	
+		production_factory_max_efficiency_factor = 0.1
+		equipment_conversion_speed = 0.2
+		
+		path = {
+			leads_to_tech = flexible_line_1
+			research_cost_coeff = 1
+		}
+		
+		path = {
+			leads_to_tech = streamlined_line_1
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2021
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "2017.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	flexible_line_1 = {
 
 		production_factory_max_efficiency_factor = 0.1
 		line_change_production_efficiency_factor = 0.2
 		
 		research_cost = 2.5
-		start_year = 2019
+		start_year = 2023
 		
+		path = {
+			leads_to_tech = flexible_line_2
+			research_cost_coeff = 1
+		}
+
 		XOR = {
-			streamlined_line
+			streamlined_line_1
 		}
 		
 		folder = {
 			name = industry_folder
-			position = { x = -1 y = 10 }
+			position = { x = -1 y = 14 }
 		}
 		
 		ai_will_do = {
@@ -186,21 +244,92 @@ technologies = {
 		}
 	}
 	
-	streamlined_line = {
+	flexible_line_2 = {
+
+		production_factory_max_efficiency_factor = 0.1
+		line_change_production_efficiency_factor = 0.2
+		
+		research_cost = 2.5
+		start_year = 2025
+		
+		path = {
+			leads_to_tech = flexible_line_3
+			research_cost_coeff = 1
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = -1 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+						
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	flexible_line_3 = {
+
+		production_factory_max_efficiency_factor = 0.1
+		line_change_production_efficiency_factor = 0.2
+		
+		research_cost = 2.5
+		start_year = 2027
+		
+		path = {
+			leads_to_tech = machine_tools_7
+			research_cost_coeff = 1
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = -1 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+						
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	streamlined_line_1 = {
 
 		production_factory_max_efficiency_factor = 0.1
 		production_factory_efficiency_gain_factor = 0.1
 			
 		research_cost = 2.5
-		start_year = 2019
+		start_year = 2023
 		
 		XOR = {
-			flexible_line
+			flexible_line_1
 		}
 		
+		path = {
+			leads_to_tech = streamlined_line_2
+			research_cost_coeff = 1
+		}
+
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 10 }
+			position = { x = 1 y = 14 }
 		}
 		
 		ai_will_do = {
@@ -211,6 +340,104 @@ technologies = {
 				date > "2019.1.1"
 			}
 			
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	streamlined_line_2 = {
+
+		production_factory_max_efficiency_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.1
+			
+		research_cost = 2.5
+		start_year = 2025
+		
+		path = {
+			leads_to_tech = streamlined_line_3
+			research_cost_coeff = 1
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+			
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	streamlined_line_3 = {
+
+		production_factory_max_efficiency_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.1
+			
+		research_cost = 2.5
+		start_year = 2027
+		
+		path = {
+			leads_to_tech = machine_tools_7
+			research_cost_coeff = 1
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+			
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	machine_tools_7 = {
+	
+		production_factory_max_efficiency_factor = 0.2
+		production_factory_efficiency_gain_factor = 0.2
+		line_change_production_efficiency_factor = 0.4
+		equipment_conversion_speed = 0.3
+		
+		research_cost = 3
+		start_year = 2029
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 20 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "2017.1.1"
+			}			
 		}
 		
 		categories = {
@@ -266,12 +493,54 @@ technologies = {
 		
 		energy_gain_factor = 0.15
 
+		path = {
+			leads_to_tech = modern_equipment_conversion
+			research_cost_coeff = 1
+		}
+
 		research_cost = 2
-		start_year = 2015
+		start_year = 2017
 		
 		folder = {
 			name = industry_folder
-			position = { x = 2 y = 6 }
+			position = { x = 2 y = 8 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 5
+			
+				has_resources_in_country = {
+					resource = coal
+					amount > 0
+					only_imported = yes
+				}
+			}
+			
+			modifier = {
+				factor = 5
+				energy_ratio < 0.9
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	modern_equipment_conversion = { #modern my ass but I got nothing
+		
+		energy_gain_factor = 0.3
+
+		research_cost = 2.5
+		start_year = 2021
+		
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 12 }
 		}
 		
 		ai_will_do = {
@@ -300,11 +569,90 @@ technologies = {
 	}
 
 	###############
+
+	industry_1 = {
+
+		industrial_capacity_factory = 0.05
+		global_building_slots_factor = 0.05
+		
+		path = {
+			leads_to_tech = industry_2 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		
+		folder = {
+			name = industry_folder
+			position = { x = 5 y = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 25
+	
+			modifier = {
+				factor = 5
+				date > "2013.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			concentrated_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
+	industry_2 = {
+
+		industrial_capacity_factory = 0.05
+		global_building_slots_factor = 0.05
+		
+		path = {
+			leads_to_tech = concentrated_industry 
+			research_cost_coeff = 1
+		}
+		
+		path = {
+			leads_to_tech = dispersed_industry 
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2012
+		
+		folder = {
+			name = industry_folder
+			position = { x = 5 y = 4 }
+		}
+		
+		ai_will_do = {
+			factor = 25
+	
+			modifier = {
+				factor = 5
+				date > "2013.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			concentrated_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
 	concentrated_industry = {
 
-		industrial_capacity_factory = 0.15
-		industrial_capacity_dockyard = 0.1
-		global_building_slots_factor = 0.20
+		industrial_capacity_factory = 0.1 #Was 0.15
+		industrial_capacity_dockyard = 0.05 #Was 0.1
+		global_building_slots_factor = 0.1 #Was 0.2
 		
 		path = {
 			leads_to_tech = concentrated_industry2 
@@ -312,6 +660,7 @@ technologies = {
 		}
 		
 		research_cost = 2
+		start_year = 2015
 		
 		XOR = {
 			dispersed_industry
@@ -319,7 +668,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 2 }
+			position = { x = 4 y = 6 }
 		}
 		
 		ai_will_do = {
@@ -358,9 +707,9 @@ technologies = {
 	
 	concentrated_industry2 = {
 
-		industrial_capacity_factory = 0.15
-		industrial_capacity_dockyard = 0.1
-		global_building_slots_factor = 0.20
+		industrial_capacity_factory = 0.1 #Was 0.15
+		industrial_capacity_dockyard = 0.05 #Was 0.1
+		global_building_slots_factor = 0.1 #Was 0.2
 		
 		path = {
 			leads_to_tech = concentrated_industry3 
@@ -368,11 +717,11 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2013
+		start_year = 2017
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 4 }
+			position = { x = 4 y = 8 }
 		}
 		
 		ai_will_do = {
@@ -407,11 +756,11 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2015
+		start_year = 2019
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 6 }
+			position = { x = 4 y = 10 }
 		}
 		
 		ai_will_do = {
@@ -445,11 +794,11 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2017
+		start_year = 2021
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 8 }
+			position = { x = 4 y = 12 }
 		}
 		
 		ai_will_do = {
@@ -477,12 +826,17 @@ technologies = {
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
 		
+		path = {
+			leads_to_tech = concentrated_industry6
+			research_cost_coeff = 1
+		}
+
 		research_cost = 2
-		start_year = 2019
+		start_year = 2023
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 10 }
+			position = { x = 4 y = 14 }
 		}
 		
 		ai_will_do = {
@@ -509,14 +863,137 @@ technologies = {
 		}
 	}
 	
+	concentrated_industry6 = {
+
+		industrial_capacity_factory = 0.15
+		industrial_capacity_dockyard = 0.1
+		global_building_slots_factor = 0.20
+		
+		path = {
+			leads_to_tech = concentrated_industry7
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2025
+		
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 5
+				date > "2018.1.9"
+			}
+			
+			modifier = {
+				factor = 20
+				date > "2019.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			concentrated_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
+	concentrated_industry7 = {
+
+		industrial_capacity_factory = 0.3 
+		industrial_capacity_dockyard = 0.2
+		global_building_slots_factor = 0.20
+		
+		path = {
+			leads_to_tech = concentrated_industry8
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2.5
+		start_year = 2027
+		
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 5
+				date > "2018.1.9"
+			}
+			
+			modifier = {
+				factor = 20
+				date > "2019.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			concentrated_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
+	concentrated_industry8 = {
+
+		industrial_capacity_factory = 0.3 
+		industrial_capacity_dockyard = 0.2
+		global_building_slots_factor = 0.20
+		
+		research_cost = 2.5
+		start_year = 2029
+		
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 20 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 5
+				date > "2018.1.9"
+			}
+			
+			modifier = {
+				factor = 20
+				date > "2019.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			concentrated_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
 	dispersed_industry = {
 
-		industrial_capacity_factory = 0.1
-		industrial_capacity_dockyard = 0.1
-		line_change_production_efficiency_factor = 0.1
-		production_factory_start_efficiency_factor = 0.05
-		industry_air_damage_factor = -0.15
-		global_building_slots_factor = 0.2
+		industrial_capacity_factory = 0.05 #Was 0.1
+		industrial_capacity_dockyard = 0.05 #Was 0.1
+		line_change_production_efficiency_factor = 0.05 #Was 0.1
+		industry_air_damage_factor = -0.1 #Was -0.15
+		global_building_slots_factor = 0.1 #Was 0.2
 		
 		path = {
 			leads_to_tech = dispersed_industry2 
@@ -524,6 +1001,7 @@ technologies = {
 		}
 		
 		research_cost = 2
+		start_year = 2015
 		
 		XOR = {
 			concentrated_industry
@@ -531,7 +1009,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 2 }
+			position = { x = 6 y = 6 }
 		}
 		
 		ai_will_do = {
@@ -570,12 +1048,11 @@ technologies = {
 	
 	dispersed_industry2 = {
 
-		industrial_capacity_factory = 0.1
-		industrial_capacity_dockyard = 0.1
-		line_change_production_efficiency_factor = 0.1
-		production_factory_start_efficiency_factor = 0.05
-		industry_air_damage_factor = -0.10
-		global_building_slots_factor = 0.2
+		industrial_capacity_factory = 0.05 #Was 0.1
+		industrial_capacity_dockyard = 0.05 #Was 0.1
+		line_change_production_efficiency_factor = 0.05 #Was 0.1
+		industry_air_damage_factor = -0.1 #Was -0.15
+		global_building_slots_factor = 0.1 #Was 0.2
 		
 		path = {
 			leads_to_tech = dispersed_industry3 
@@ -583,11 +1060,11 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2013
+		start_year = 2017
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 4 }
+			position = { x = 6 y = 8 }
 		}
 		
 		ai_will_do = {
@@ -624,11 +1101,11 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2015
+		start_year = 2019
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 6 }
+			position = { x = 6 y = 10 }
 		}
 		
 		ai_will_do = {
@@ -665,11 +1142,11 @@ technologies = {
 		}
 		
 		research_cost = 2
-		start_year = 2017
+		start_year = 2021
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 8 }
+			position = { x = 6 y = 12 }
 		}
 		
 		ai_will_do = {
@@ -700,13 +1177,138 @@ technologies = {
 		industry_air_damage_factor = -0.10
 		global_building_slots_factor = 0.2
 		
+		path = {
+			leads_to_tech = dispersed_industry6 
+			research_cost_coeff = 1
+		}
 		
 		research_cost = 2
-		start_year = 2019
+		start_year = 2023
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 10 }
+			position = { x = 6 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			dispersed_industry_category
+		}
+		
+		ai_research_weights = {
+			defensive = -1.0
+		}
+	}
+
+	dispersed_industry6 = {
+
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.1
+		line_change_production_efficiency_factor = 0.1
+		production_factory_start_efficiency_factor = 0.05
+		industry_air_damage_factor = -0.10
+		global_building_slots_factor = 0.2
+		
+		path = {
+			leads_to_tech = dispersed_industry7 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2025
+		
+		folder = {
+			name = industry_folder
+			position = { x = 6 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			dispersed_industry_category
+		}
+		
+		ai_research_weights = {
+			defensive = -1.0
+		}
+	}
+
+	dispersed_industry7 = {
+
+		industrial_capacity_factory = 0.2
+		industrial_capacity_dockyard = 0.2
+		line_change_production_efficiency_factor = 0.2
+		production_factory_start_efficiency_factor = 0.1
+		industry_air_damage_factor = -0.2
+		global_building_slots_factor = 0.2
+		
+		path = {
+			leads_to_tech = dispersed_industry8 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2.5
+		start_year = 2027
+		
+		folder = {
+			name = industry_folder
+			position = { x = 6 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			dispersed_industry_category
+		}
+		
+		ai_research_weights = {
+			defensive = -1.0
+		}
+	}
+
+	dispersed_industry8 = {
+
+		industrial_capacity_factory = 0.2
+		industrial_capacity_dockyard = 0.2
+		line_change_production_efficiency_factor = 0.2
+		production_factory_start_efficiency_factor = 0.1
+		industry_air_damage_factor = -0.2
+		global_building_slots_factor = 0.2
+		
+		research_cost = 2.5
+		start_year = 2029
+		
+		folder = {
+			name = industry_folder
+			position = { x = 6 y = 20 }
 		}
 		
 		ai_will_do = {
@@ -1596,8 +2198,8 @@ technologies = {
 	
 	construction1 = {
 		
-		production_speed_buildings_factor = 0.10
-		industry_repair_factor = 0.10
+		production_speed_buildings_factor = 0.05 #Was 0.10
+		industry_repair_factor = 0.05 #Was 0.1
 
 		path = {
 			leads_to_tech = construction2
@@ -1608,8 +2210,9 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		
-		research_cost = 2
-		start_year = 2012
+		research_cost = 1.5
+		start_year = 2010
+
 		categories = {
 			industry
 			construction_tech
@@ -1632,13 +2235,14 @@ technologies = {
 
 	excavation1 = {
 		
-		local_resources_factor = 0.10
+		local_resources_factor = 0.05 #Was 0.10
 		
 		path = {
 			research_cost_coeff = 1
 		}
 		
-		research_cost = 2
+		research_cost = 1.5
+		start_year = 2010
 		
 		categories = {
 			industry
@@ -1682,8 +2286,8 @@ technologies = {
 	
 	construction2 = {
 
-		production_speed_buildings_factor = 0.10
-		industry_repair_factor = 0.10
+		production_speed_buildings_factor = 0.05 #Was 0.10
+		industry_repair_factor = 0.05 #Was 0.1
 		
 		path = {
 			leads_to_tech = construction3 
@@ -1694,8 +2298,8 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		
-		research_cost = 2
-		start_year = 2013
+		research_cost = 1.5
+		start_year = 2012
 		
 		categories = {
 			industry
@@ -1719,14 +2323,14 @@ technologies = {
 
 	excavation2 = {
 		
-		local_resources_factor = 0.10
+		local_resources_factor = 0.05 #Was 0.10
 		
 		path = {
 			research_cost_coeff = 1
 		}
 		
-		research_cost = 2
-		start_year = 2013
+		research_cost = 1.5
+		start_year = 2012
 		
 		categories = {
 			industry
@@ -1771,8 +2375,9 @@ technologies = {
 	
 	construction3 = {
 
-		production_speed_buildings_factor = 0.10
-		industry_repair_factor = 0.10
+		production_speed_buildings_factor = 0.05 #Was 0.10
+		industry_repair_factor = 0.05 #Was 0.1
+
 		path = {
 			leads_to_tech = construction4 
 			research_cost_coeff = 1
@@ -1819,7 +2424,7 @@ technologies = {
 
 	excavation3 = {
 		
-		local_resources_factor = 0.10
+		local_resources_factor = 0.05 #Was 0.10
 		
 		path = {
 			research_cost_coeff = 1
@@ -1870,8 +2475,8 @@ technologies = {
 	
 	construction4 = {
 
-		production_speed_buildings_factor = 0.10
-		industry_repair_factor = 0.10
+		production_speed_buildings_factor = 0.05 #Was 0.10
+		industry_repair_factor = 0.05 #Was 0.1
 
 		on_research_complete = {
 			custom_effect_tooltip = {
@@ -1914,7 +2519,7 @@ technologies = {
 
 	excavation4 = {
 		
-		local_resources_factor = 0.10
+		local_resources_factor = 0.05 #Was 0.10
 		
 		path = {
 			research_cost_coeff = 1
@@ -1968,6 +2573,10 @@ technologies = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 		
+		path = {
+			leads_to_tech = construction6 
+			research_cost_coeff = 1
+		}
 		path = {
 			leads_to_tech = excavation5
 			research_cost_coeff = 1
@@ -2049,6 +2658,448 @@ technologies = {
 		}
 	}
 
+	construction6 = {
+
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+		
+		path = {
+			leads_to_tech = construction7 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation6
+			research_cost_coeff = 1
+		}
+
+		
+		research_cost = 2
+		start_year = 2021
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+	}
+
+
+	excavation6 = {
+		
+		local_resources_factor = 0.10
+		
+		path = {
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2021
+		
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+				factor = 5.0
+				OR = {
+					oil > 0
+					aluminium > 0
+					rubber > 0
+					tungsten > 0
+					steel > 0
+					chromium > 0
+				}
+			}
+			
+			modifier = {
+				factor = 1.5
+				OR = {
+					oil > 8
+					aluminium > 8
+					rubber > 8
+					tungsten > 8
+					steel > 8
+					chromium > 8
+				}
+			}
+		}
+	}
+
+	construction7 = {
+
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+		
+		path = {
+			leads_to_tech = construction8 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation7
+			research_cost_coeff = 1
+		}
+
+		
+		research_cost = 2
+		start_year = 2023
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+	}
+
+
+	excavation7 = {
+		
+		local_resources_factor = 0.10
+		
+		path = {
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2023
+		
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+				factor = 5.0
+				OR = {
+					oil > 0
+					aluminium > 0
+					rubber > 0
+					tungsten > 0
+					steel > 0
+					chromium > 0
+				}
+			}
+			
+			modifier = {
+				factor = 1.5
+				OR = {
+					oil > 8
+					aluminium > 8
+					rubber > 8
+					tungsten > 8
+					steel > 8
+					chromium > 8
+				}
+			}
+		}
+	}
+
+	construction8 = {
+
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+		
+		path = {
+			leads_to_tech = construction9 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation8
+			research_cost_coeff = 1
+		}
+
+		
+		research_cost = 2
+		start_year = 2025
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+	}
+
+	excavation8 = {
+		
+		local_resources_factor = 0.10
+		
+		path = {
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2025
+		
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+				factor = 5.0
+				OR = {
+					oil > 0
+					aluminium > 0
+					rubber > 0
+					tungsten > 0
+					steel > 0
+					chromium > 0
+				}
+			}
+			
+			modifier = {
+				factor = 1.5
+				OR = {
+					oil > 8
+					aluminium > 8
+					rubber > 8
+					tungsten > 8
+					steel > 8
+					chromium > 8
+				}
+			}
+		}
+	}
+
+	construction9 = {
+
+		production_speed_buildings_factor = 0.25
+		industry_repair_factor = 0.25
+		
+		path = {
+			leads_to_tech = construction10 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation9
+			research_cost_coeff = 1
+		}
+
+		
+		research_cost = 2.5
+		start_year = 2027
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+	}
+
+	excavation9 = {
+		
+		local_resources_factor = 0.25
+		
+		path = {
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2.5
+		start_year = 2027
+		
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+				factor = 5.0
+				OR = {
+					oil > 0
+					aluminium > 0
+					rubber > 0
+					tungsten > 0
+					steel > 0
+					chromium > 0
+				}
+			}
+			
+			modifier = {
+				factor = 1.5
+				OR = {
+					oil > 8
+					aluminium > 8
+					rubber > 8
+					tungsten > 8
+					steel > 8
+					chromium > 8
+				}
+			}
+		}
+	}
+
+	construction10 = {
+
+		production_speed_buildings_factor = 0.25
+		industry_repair_factor = 0.25
+		
+		path = {
+			leads_to_tech = excavation10
+			research_cost_coeff = 1
+		}
+
+		
+		research_cost = 2.5
+		start_year = 2027
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "2019.1.1"
+			}
+		}
+	}
+
+	excavation10 = {
+		
+		local_resources_factor = 0.25
+		
+		path = {
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2.5
+		start_year = 2027
+		
+		categories = {
+			industry
+			construction_tech
+			excavation_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+				factor = 5.0
+				OR = {
+					oil > 0
+					aluminium > 0
+					rubber > 0
+					tungsten > 0
+					steel > 0
+					chromium > 0
+				}
+			}
+			
+			modifier = {
+				factor = 1.5
+				OR = {
+					oil > 8
+					aluminium > 8
+					rubber > 8
+					tungsten > 8
+					steel > 8
+					chromium > 8
+				}
+			}
+		}
+	}
 
 	#BFDI Tax tech	
 	taxes1 = {

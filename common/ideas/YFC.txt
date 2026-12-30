@@ -350,8 +350,7 @@ ideas = {
 			picture = YFC_top_hat_prowess 
 			modifier = {
 				supply_consumption_factor = 0.25
-				army_org_factor = 0.1
-				attack_bonus_against_cores = 0.1
+				army_org_factor = 0.15
 			}
 		}
 

@@ -333,7 +333,7 @@ decision_GGR_anarcists_category = {
 		visible = { check_variable = { var_schneehorn_status_2 > 1 } }
 		days_remove = 40
         days_re_enable = 10
-        cost = 75
+        cost = 60
         remove_effect = {
 			custom_effect_tooltip = l_GGR_anarchists_will_be_weakened
 			hidden_effect = {
@@ -659,7 +659,7 @@ decision_GGR_anarcists_category = {
 		visible = { check_variable = { var_snowy_plains_status_2 > 1 } }
 		days_remove = 40
         days_re_enable = 10
-        cost = 75
+        cost = 60
         remove_effect = {
 			custom_effect_tooltip = l_GGR_anarchists_will_be_weakened
 			hidden_effect = {
@@ -985,7 +985,7 @@ decision_GGR_anarcists_category = {
 		visible = { check_variable = { var_snowy_hills_status_2 > 1 } }
 		days_remove = 40
         days_re_enable = 10
-        cost = 75
+        cost = 60
         remove_effect = {
 			custom_effect_tooltip = l_GGR_anarchists_will_be_weakened
 			hidden_effect = {
@@ -1311,7 +1311,7 @@ decision_GGR_anarcists_category = {
 		visible = { check_variable = { var_bottom_snowy_plateau_status_2 > 1 } }
 		days_remove = 40
         days_re_enable = 10
-        cost = 75
+        cost = 60
         remove_effect = {
 			custom_effect_tooltip = l_GGR_anarchists_will_be_weakened
 			hidden_effect = {
