@@ -87,7 +87,7 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
 
         capital_scope = {
 			create_unit = {
-				division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+				division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
 				owner = ROOT
 				count = 14
 			}
@@ -116,25 +116,25 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             }
             136 = {
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 2
                     allow_spawning_on_enemy_provs = yes
@@ -152,25 +152,25 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             add_war_support = 1
             161 = {
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 2
                     allow_spawning_on_enemy_provs = yes
@@ -179,14 +179,14 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             }
             166 = {
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
                     prioritize_location = 11857
                 }
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 2
                     allow_spawning_on_enemy_provs = yes
@@ -195,7 +195,7 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             }
             5 = {
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 2
                     allow_spawning_on_enemy_provs = yes
@@ -204,7 +204,7 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             }
             6 = {
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 1
                     allow_spawning_on_enemy_provs = yes
@@ -213,7 +213,7 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             }
             capital_scope = {
                 create_unit = {
-                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\""}}
+                    division = "name = \"Raised Levy\" division_template = \"Raised Levy\" start_experience_factor = 0.05 force_equipment_variants = { infantry_equipment_old_0 = { owner = \"DAV\"}}"
                     owner = ROOT
                     count = 7
                 }
