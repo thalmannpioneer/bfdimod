@@ -1361,4 +1361,34 @@ spriteTypes = {
 		name = "GFX_decision_cat_BUN_revolt"
 		textureFile = "gfx/interface/decisions/decision_cat_BUN_revolt.dds"
 	}
+	
+	spriteType = {
+		name = "GFX_decision_category_BFDI_postdemo"
+		textureFile = "gfx/interface/decisions/decision_category_BFDI_postdemo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_postdemo_attack_country"
+		textureFile = "gfx/interface/decisions/GFX_decision_postdemo_attack_country.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_postdemo_integrate_state"
+		textureFile = "gfx/interface/decisions/GFX_decision_postdemo_integrate_state.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_postdemo_claim_wasteland"
+		textureFile = "gfx/interface/decisions/GFX_decision_postdemo_claim_wasteland.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_postdemo_sail_across_the_sea"
+		textureFile = "gfx/interface/decisions/GFX_decision_postdemo_sail_across_the_sea.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_postdemo_manpower"
+		textureFile = "gfx/interface/decisions/GFX_decision_postdemo_manpower.dds"
+	}
 }

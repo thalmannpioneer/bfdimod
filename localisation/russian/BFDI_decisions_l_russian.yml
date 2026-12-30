@@ -537,4 +537,9 @@
  other_trade_info_desc: "Вместе с обычным военным снаряжением, можно также импортировать:\n\n§YЕда:§! Дает:\nЕжемес. прирост населения: §G+10%§!\nФактор фабрик народного потребления: §Y-10%§!\nСтабильность: §G+5%§!\nВозвращение потерь: §G+10%§![trade_drug_info] [trade_manpower_info] [trade_spies_info]"
  YFC_stabilization_eastern_core: "§YНационализировать§! §Y[FROM.GetName]§!"
  
- ###TO TRANSLATE###
+ decisions_BFDI_postdemo: "§tОбъединение Гойки§!"
+ postdemo_attack_country: "§tАтаковать§! [FROM.GetName]"
+ postdemo_integrate_state: "§7Интегрировать§! [FROM.GetName]"
+ postdemo_claim_wasteland: "§YЗаявить права на§! [FROM.GetName]"
+ postdemo_sail_across_the_sea: "§3Пересечь море§!"
+ postdemo_manpower: "§RПровести Мобилизацию§!"

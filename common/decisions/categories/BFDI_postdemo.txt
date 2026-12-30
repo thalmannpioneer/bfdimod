@@ -1,0 +1,11 @@
+decisions_BFDI_postdemo = {
+	allowed = {
+		NOT = { tag = EMP }
+	}
+	visible = {
+		has_global_flag = postdemo_open
+	}
+	priority = 200
+	visible_when_empty = yes
+	icon = GFX_decision_category_BFDI_postdemo
+}

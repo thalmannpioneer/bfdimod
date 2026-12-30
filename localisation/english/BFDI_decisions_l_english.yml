@@ -601,3 +601,9 @@
  GPR_reforms: "Start Military Reforms"
  GPR_reforms_done: "give all the cool buffs from said reforms"
 
+ decisions_BFDI_postdemo: "§tGoiky Unification§!"
+ postdemo_attack_country: "§tAttack§! [FROM.GetName]"
+ postdemo_integrate_state: "§7Integrate§! [FROM.GetName]"
+ postdemo_claim_wasteland: "§YClaim§! [FROM.GetName]"
+ postdemo_sail_across_the_sea: "§3Sail Across The Sea§!"
+ postdemo_manpower: "§RProceed with Draft§!"

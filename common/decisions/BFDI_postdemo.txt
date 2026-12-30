@@ -1,0 +1,209 @@
+decisions_BFDI_postdemo = {
+	postdemo_manpower = {
+		icon = GFX_decision_postdemo_manpower
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 40
+				has_manpower < 10000
+			}
+		}
+		cost = 100
+		days_remove = 56
+		days_re_enable = 100
+		modifier = {
+			weekly_manpower = 5000
+			war_support_weekly = 0.02
+		}
+	}
+
+	postdemo_attack_country = {
+		icon = GFX_decision_postdemo_attack_country
+		on_map_mode = map_and_decisions_view
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = l_postdemo_already_justifying
+				NOT = { has_country_flag = postdemo_war_justification }
+			}
+			NOT = { has_non_aggression_pact_with = FROM }
+		}
+		target_array = neighbors_owned
+		target_trigger = {
+			FROM = {
+				NOT = { tag = EMP }
+				NOT = { has_war_with = ROOT }
+				any_home_area_neighbor_country = { tag = ROOT }
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = FROM.capital
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 50
+			modifier = {
+				add = -45
+				has_war = yes
+			}
+			modifier = {
+				add = -40
+				has_manpower < 10000
+			}
+			modifier = {
+				add = -40
+				stockpile_ratio = {
+					archetype = infantry_equipment
+					ratio < 0
+				}
+			}
+		}
+		cost = 25
+		days_remove = 21
+		war_with_target_on_remove = yes
+		complete_effect = {
+			set_country_flag = {
+				flag = postdemo_war_justification
+				days = 21
+				value = 1
+			}
+		}
+		remove_effect = {
+			clr_country_flag = postdemo_war_justification
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+	
+	postdemo_integrate_state = {
+		icon = GFX_decision_postdemo_integrate_state
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		target_array = owned_controlled_states
+		target_trigger = {
+			FROM = {
+				NOT = { is_core_of = ROOT }
+				is_owned_by = ROOT
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = FROM
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 50
+		}
+		cost = 50
+		days_remove = 30
+		remove_effect = {
+			FROM = {
+				add_core_of = ROOT
+			}
+		}
+	}
+	
+	postdemo_claim_wasteland = {
+		icon = GFX_decision_postdemo_claim_wasteland
+		state_target = yes
+		on_map_mode = map_and_decisions_view
+		target_array = EMP.owned_states
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = l_postdemo_already_claiming
+				NOT = { has_country_flag = postdemo_claiming }
+			}
+		}
+		target_trigger = {
+			FROM = {
+				is_owned_by = EMP
+				NOT = { state = 13 }
+				NOT = { state = 181 }
+				any_neighbor_state = {
+					is_owned_by = ROOT
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = FROM
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 30
+			modifier = {
+				add = -20
+				has_war = yes
+			}
+		}
+		cost = 50
+		days_remove = 30
+		cancel_trigger = {
+			FROM = { NOT = { is_owned_by = EMP } }
+		}
+		cancel_effect = {
+			clr_country_flag = postdemo_claiming
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = postdemo_claiming
+				days = 30
+				value = 1
+			}
+		}
+		remove_effect = {
+			clr_country_flag = postdemo_claiming
+			FROM = {
+				transfer_state_to = ROOT
+				add_core_of = ROOT
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	
+	postdemo_sail_across_the_sea = {
+		icon = GFX_decision_postdemo_sail_across_the_sea
+		on_map_mode = map_and_decisions_view
+		allowed = {
+			tag = DAV
+		}
+		available = {
+			168 = {
+				NOT = { is_owned_by = DAV }
+			}
+			NOT = { has_war_with = 168.owner }
+		}
+		visible = {
+			168 = {
+				NOT = { is_owned_by = DAV }
+			}
+			NOT = { has_war_with = 168.owner }
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 168
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 50
+		}
+		cost = 50
+		days_remove = 21
+		remove_effect = {
+			declare_war_on = {
+				target = 168.owner
+				type = annex_everything
+			}
+		}
+	}
+}

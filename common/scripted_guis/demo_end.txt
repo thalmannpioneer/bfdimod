@@ -22,6 +22,7 @@ scripted_gui = {
                     flag = demo_ended
                     value = 0
                 }
+				set_global_flag = postdemo_open
             }
         }
 

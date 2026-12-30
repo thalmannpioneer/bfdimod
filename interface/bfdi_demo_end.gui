@@ -118,6 +118,7 @@ guiTypes = {
             spriteType = GFX_button_261x34
             position = { x = 515 y = 542 }
             text = demo_end_button_text
+			pdx_tooltip = l_demo_end_check_decisions
             font = hoi_18mbs
         }
 
