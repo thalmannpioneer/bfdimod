@@ -433,22 +433,59 @@
  night_vision2_desc: "Early infra-red scopes, although initially intended for use by snipers, had a limited vision range. As both portability and vision improves, these devices can be used by more troops operating at night."
  night_vision3: "Night Vision III" #BFDI
  night_vision3_desc: "Bravo six going dark" #BFDI
- basic_machine_tools: "Basic Machine Tools"
- basic_machine_tools_desc: "A variety of newly developed milling machines can be used in military production, from the small and versatile types available to any machine shop to the large scale, advanced models that push the technological limits."
- improved_machine_tools: "Improved Machine Tools"
+
+ machine_tools_1: "Machine Tools I" #BFDI 
+ machine_tools_1_desc: "tools placeholder" #BFDI 
+ machine_tools_2: "Machine Tools II" #BFDI 
+ machine_tools_2_desc: "tools placeholder" #BFDI 
+ machine_tools_3: "Machine Tools III" #BFDI 
+ machine_tools_3_desc: "tools placeholder" #BFDI 
+ machine_tools_4: "Machine Tools IV" #BFDI 
+ machine_tools_4_desc: "tools placeholder" #BFDI 
+ machine_tools_5: "Machine Tools V" #BFDI 
+ machine_tools_5_desc: "tools placeholder" #BFDI 
+ machine_tools_6: "Machine Tools VI" #BFDI 
+ machine_tools_6_desc: "tools placeholder" #BFDI 
+ flexible_line_1: "Flexible Line I" #BFDI 
+ flexible_line_1_desc: "Flexible Line placeholder" #BFDI 
+ flexible_line_2: "Flexible Line II" #BFDI 
+ flexible_line_2_desc: "Flexible Line placeholder" #BFDI 
+ flexible_line_3: "Flexible Line III" #BFDI 
+ flexible_line_3_desc: "Flexible Line placeholder" #BFDI 
+ streamlined_line_1: "Streamlined Line I" #BFDI 
+ streamlined_line_1_desc: "Streamlined Line placeholder" #BFDI 
+ streamlined_line_2: "Streamlined Line II" #BFDI 
+ streamlined_line_2_desc: "Streamlined Line placeholder" #BFDI 
+ streamlined_line_3: "Streamlined Line III" #BFDI 
+ streamlined_line_3_desc: "Streamlined Line placeholder" #BFDI 
+ machine_tools_7: "Machine Tools VII" #BFDI 
+ machine_tools_7_desc: "tools placeholder" #BFDI 
+
+ basic_machine_tools: "Basic Machine Tools" #Replaced
+ basic_machine_tools_desc: "A variety of newly developed milling machines can be used in military production, from the small and versatile types available to any machine shop to the large scale, advanced models that push the technological limits." 
+ improved_machine_tools: "Improved Machine Tools" #Replaced
  improved_machine_tools_desc: "Turret lathes are proving indispensable for mass production. Ensuring efficient construction and use of the lathes themselves will give us a significant industrial advantage."
- advanced_machine_tools: "Advanced Machine Tools"
+ advanced_machine_tools: "Advanced Machine Tools" #Replaced
  advanced_machine_tools_desc: "Automating machine tools using servomechanisms has been discussed before. Putting these ideas into practice allows making use of other advancements in automation, such as computers."
- assembly_line_production: "Assembly Line Production"
+ assembly_line_production: "Assembly Line Production" #Replaced
  assembly_line_production_desc: "The powered assembly line, already in use in many industries, can change the course of war by allowing an unprecedented avalanche of production."
- flexible_line: "Flexible Line"
+ flexible_line: "Flexible Line" #Replaced
  flexible_line_desc: "As well-oiled a machine as the assembly line may be, it is still manned by humans, which allows for adaptation when needed. We should make use of this in our industrial production."
- streamlined_line: "Streamlined Line"
+ streamlined_line: "Streamlined Line" #Replaced
  streamlined_line_desc: "The standardization and rigid structure of the assembly line are keys to its efficiency and safety. These should be the key aspects to develop in our industrial production."
+
  improved_equipment_conversion: "Pulverized Coal-Firing Boilers"
  improved_equipment_conversion_desc: "By using finely powdered coal to heat our boilers, we can achieve much higher combustion efficiency, resulting in better energy production for our industry."
  advanced_equipment_conversion: "High-Efficiency Turbines"
  advanced_equipment_conversion_desc: "Adopting improved generator designs will allow them to operate at much higher pressures and temperatures, thereby drastically increasing energy efficiency of our coal plants."
+ modern_equipment_conversion: "coal tech" #BFDI
+ modern_equipment_conversion_desc: "coal placeholder." #BFDI
+
+ industry_1: "Base Industry I" #BFDI
+ industry_1_desc: "placeholder" #BFDI
+ industry_2: "Base Industry II" #BFDI
+ industry_2_desc: "placeholder" #BFDI
+
  concentrated_industry: "Concentrated Industry I"
  concentrated_industry_desc: "Focusing our industrial production to a few key sites will allow us to dramatically improve its efficiency.\n\n"
  concentrated_industry2: "Concentrated Industry II"
@@ -459,6 +496,13 @@
  concentrated_industry4_desc: "Keeping the key points in our industry close to each other increases the impact of these concentrated sites."
  concentrated_industry5: "Concentrated Industry V"
  concentrated_industry5_desc: "Major industrial complexes now combine many parts of our industry, minimizing the costs of transports and labor."
+ concentrated_industry6: "Concentrated Industry VI" #BFDI 
+ concentrated_industry6_desc: "industry placeholder." #BFDI 
+ concentrated_industry7: "Concentrated Industry VII" #BFDI 
+ concentrated_industry7_desc: "industry placeholder." #BFDI 
+ concentrated_industry8: "Concentrated Industry VIII" #BFDI 
+ concentrated_industry8_desc: "industry placeholder." #BFDI 
+
  dispersed_industry: "Dispersed Industry I"
  dispersed_industry_desc: "By spreading out our industries, we can ensure that it becomes difficult for the enemy to target in times of war.\n\n"
  dispersed_industry2: "Dispersed Industry II"
@@ -469,6 +513,25 @@
  dispersed_industry4_desc: "Camouflaging and scattering our factories creates a network which is very difficult to completely disrupt."
  dispersed_industry5: "Dispersed Industry V"
  dispersed_industry5_desc: "By having not only our industry, but the infrastructure tying it together operate in secrecy, we can make it even more difficult to destroy through aerial attacks."
+ dispersed_industry6: "Dispersed Industry VI" #BFDI 
+ dispersed_industry6_desc: "industry placeholder." #BFDI 
+ dispersed_industry7: "Dispersed Industry VII" #BFDI 
+ dispersed_industry7_desc: "industry placeholder." #BFDI 
+ dispersed_industry8: "Dispersed Industry VIII" #BFDI 
+ dispersed_industry8_desc: "industry placeholder." #BFDI 
+
+ fuel_silos: "Fuel Storage"
+ fuel_silos_desc: "Mass Storage of fuel requires a complex set of tanks, pipes, and valves to ensure it is both secure and readily available."
+ fuel_refining: "Fuel Refining I"
+ fuel_refining_desc: "Advancements in chemical cracking allow for better yield of light fuels from oil."
+ fuel_refining2: "Fuel Refining II"
+ fuel_refining2_desc: "Better planning of refinery layouts reduce wastage of fuels."
+ fuel_refining3: "Fuel Refining III"
+ fuel_refining3_desc: "Improved reclamation methods allow refining fuel from by-products."
+ fuel_refining4: "Fuel Refining IV"
+ fuel_refining4_desc: "New developments in chemical engineering allow the refining of fuel from new sources."
+ fuel_refining5: "Fuel Refining V"
+ fuel_refining5_desc: "Using new methods and improved layouts in the construction of refineries dramatically increases throughput while reducing wastage."
  synth_oil_experiments: "Synthetic Oil Experiments"
  synth_oil_experiments_desc: "To reduce dependence on oil, processes to manufacture substitutes from other substances and materials can be researched."
  early_refining: "Early Refining"
@@ -489,6 +552,7 @@
  advanced_rubber_processing_desc: "A general purpose synthetic rubber recipe with improved processes such as dodecyl mercaptan polymerization modifiers will allow us to expand synthetic rubber production."
  modern_rubber_processing: "Modern Rubber Processing"
  modern_rubber_processing_desc: "Moving to more optimized polymerization processes will result in lower costs and higher output."
+
  POWERED_BUILDING: "Powered Construction: $VAL|+=%2$"
  POWERED_DOCKYARD: "Powered Dockyard Output: $VAL|+=%2$"
  POWERED_FACTORY: "Powered Factory Output: $VAL|+=%2$"
@@ -502,6 +566,16 @@
  construction4_desc: "A higher degree of mechanization and better routines further improves building construction speeds."
  construction5: "Construction V"
  construction5_desc: "The future of efficient construction will require more extensive planning for individual projects as well as standardized solutions wherever possible."
+ construction6: "Construction VI" #BFDI
+ construction6_desc: "bob the builder placeholder." #BFDI
+ construction7: "Construction VII" #BFDI
+ construction7_desc: "bob the builder placeholder." #BFDI
+ construction8: "Construction VIII" #BFDI
+ construction8_desc: "bob the builder placeholder." #BFDI
+ construction9: "Construction IX" #BFDI
+ construction9_desc: "bob the builder placeholder." #BFDI
+ constructio10: "Construction X" #BFDI
+ construction10_desc: "bob the builder placeholder." #BFDI
  excavation1: "Excavation I"
  excavation1_desc: "Advancements in drilling techniques allows us to excavate resources that were impossible to reach earlier."
  excavation2: "Excavation II"
@@ -512,6 +586,16 @@
  excavation4_desc: "Automation of key processes and advancement within mechanics makes all our resource sites much more efficient."
  excavation5: "Excavation V"
  excavation5_desc: "Advancements in fields such as surface mining gives us a greater yield of resources from our current extraction sites."
+ excavation6: "Excavation VI" #BFDI
+ excavation6_desc: "I yearn for the mines placeholder." #BFDI
+ excavation7: "Excavation VII" #BFDI
+ excavation7_desc: "I yearn for the mines placeholder." #BFDI
+ excavation8: "Excavation VIII" #BFDI
+ excavation8_desc: "I yearn for the mines placeholder." #BFDI
+ excavation9: "Excavation IX" #BFDI
+ excavation9_desc: "I yearn for the mines placeholder." #BFDI
+ excavation10: "Excavation X" #BFDI
+ excavation10_desc: "I yearn for the mines placeholder." #BFDI
 
  taxes1: "Taxes1 placeholder title" #BFDI
  taxes1_desc: "placeholder" #BFDI
@@ -1216,18 +1300,7 @@
  fire_control_methods_2_desc: "Instead of firing over the target and losing track of the impacts behind the enemy ship, shots are deliberately dropped short of the target and the distance between impact and target measured to determine the range."
  fire_control_methods_3: "Shell Dyes"
  fire_control_methods_3_desc: "Adding small color packages to the shells when they are fired colors the impacts around the target and allows multiple ships to engage the same target without being confused by each other's impacts."
- fuel_silos: "Fuel Storage"
- fuel_silos_desc: "Mass Storage of fuel requires a complex set of tanks, pipes, and valves to ensure it is both secure and readily available."
- fuel_refining: "Fuel Refining I"
- fuel_refining_desc: "Advancements in chemical cracking allow for better yield of light fuels from oil."
- fuel_refining2: "Fuel Refining II"
- fuel_refining2_desc: "Better planning of refinery layouts reduce wastage of fuels."
- fuel_refining3: "Fuel Refining III"
- fuel_refining3_desc: "Improved reclamation methods allow refining fuel from by-products."
- fuel_refining4: "Fuel Refining IV"
- fuel_refining4_desc: "New developments in chemical engineering allow the refining of fuel from new sources."
- fuel_refining5: "Fuel Refining V"
- fuel_refining5_desc: "Using new methods and improved layouts in the construction of refineries dramatically increases throughput while reducing wastage."
+
  scout_plane1: "Scout Plane I"
  scout_plane1_desc: "Gathering intelligence on enemy troop movements and providing reports of enemy naval deployments has been the original mission for airplanes since their first deployment in the Great War, and is still an important mission."
  scout_plane2: "Scout Plane II"

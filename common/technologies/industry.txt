@@ -1333,6 +1333,97 @@ technologies = {
 
 	fuel_silos = {
 
+		base_fuel_gain = 2
+		max_fuel = 15
+	
+		path = {
+			leads_to_tech = fuel_silos2 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 1
+		start_year = 2010
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 0 }
+		}
+		
+		categories = {
+			industry
+			synth_resources
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				oil > 10
+			}
+			modifier = {
+				factor = 3
+				oil > 20
+			}	
+			modifier = {
+				factor = 4
+				oil > 30
+			}	
+			
+			modifier = {
+				factor = 2
+				num_of_military_factories > 10
+			}	
+			modifier = {
+				factor = 3
+				num_of_military_factories > 20
+			}	
+			modifier = {
+				factor = 4
+				num_of_military_factories > 30
+			}	
+			modifier = {
+				factor = 4
+				num_of_military_factories > 40
+			}	
+			modifier = {
+				factor = 4
+				num_of_military_factories > 50
+			}	
+
+			modifier = {
+				factor = 2
+				num_of_naval_factories > 10
+			}	
+			modifier = {
+				factor = 3
+				num_of_naval_factories > 20
+			}	
+			modifier = {
+				factor = 4
+				num_of_naval_factories > 30
+			}	
+			modifier = {
+				factor = 4
+				num_of_naval_factories > 40
+			}
+			modifier = {
+				factor = 4
+				num_of_naval_factories > 50
+			}
+			
+			modifier = {
+				factor = 0.2
+				date < "2013.1.1"
+			}
+			modifier = {
+				factor = 0.4
+				date < "2014.1.1"
+			}
+		}
+	}
+
+	fuel_silos2 = {
+
 		enable_building = {
 			building = fuel_silo
 			level = 3
@@ -1347,11 +1438,11 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		
-		research_cost = 1
+		research_cost = 2
 		start_year = 2012
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 0 }
+			position = { x = 1 y = 4 }
 		}
 		
 		categories = {
@@ -1441,7 +1532,7 @@ technologies = {
 		start_year = 2012
 		folder = {
 			name = industry_folder
-			position = { x = 3 y = 2 }
+			position = { x = 3 y = 6 }
 		}
 		
 		categories = {
@@ -1506,7 +1597,7 @@ technologies = {
 		start_year = 2013
 		folder = {
 			name = industry_folder
-			position = { x = 3 y = 4 }
+			position = { x = 3 y = 8 }
 		}
 		
 		categories = {
@@ -1562,7 +1653,7 @@ technologies = {
 		start_year = 2015
 		folder = {
 			name = industry_folder
-			position = { x = 3 y = 6 }
+			position = { x = 3 y = 10 }
 		}
 		
 		categories = {
@@ -1609,7 +1700,7 @@ technologies = {
 		start_year = 2017
 		folder = {
 			name = industry_folder
-			position = { x = 3 y = 8 }
+			position = { x = 3 y = 12 }
 		}
 		
 		categories = {
@@ -1652,7 +1743,7 @@ technologies = {
 		start_year = 2019
 		folder = {
 			name = industry_folder
-			position = { x = 3 y = 10 }
+			position = { x = 3 y = 14 }
 		}
 		
 		categories = {
@@ -1706,7 +1797,7 @@ technologies = {
 		start_year = 2012
 		folder = {
 			name = industry_folder
-			position = { x = 0 y = 2 }
+			position = { x = 0 y = 6 }
 		}
 		
 		categories = {
@@ -1760,7 +1851,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = -1 y = 4 }
+			position = { x = -1 y = 8 }
 		}
 		
 		categories = {
@@ -1820,7 +1911,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = -1 y = 6 }
+			position = { x = -1 y = 10 }
 		}
 		
 		categories = {
@@ -1880,7 +1971,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = -1 y = 8 }
+			position = { x = -1 y = 12 }
 		}
 		
 		categories = {
@@ -1930,7 +2021,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = -1 y = 10 }
+			position = { x = -1 y = 14 }
 		}
 		
 		categories = {
@@ -1983,7 +2074,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 4 }
+			position = { x = 1 y = 8 }
 		}
 		
 		categories = {
@@ -2048,7 +2139,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 6 }
+			position = { x = 1 y = 10 }
 		}
 		
 		categories = {
@@ -2108,7 +2199,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 8 }
+			position = { x = 1 y = 12 }
 		}
 		
 		categories = {
@@ -2163,7 +2254,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 10 }
+			position = { x = 1 y = 14 }
 		}
 		
 		categories = {
