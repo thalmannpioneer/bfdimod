@@ -1,6 +1,8 @@
 ﻿l_english:
 
  #ANY TIG TECH HAS (BFDI) IN COMMENTS!
+ #PLEASE REWORD SOME OLD TECH TO BETTER MATCH TIG
+ #ALSO COME UP WITH SOMETHING BETTER THAN tech I,II,III THAT IS BORING
 
  RESEARCH_BONUSES_TOOLTIP: "Limited technology bonuses we have:"
  RESEARCH_BONUSES_EMPTY_TOOLTIP: "Limited technology bonuses will be listed here."
@@ -520,8 +522,10 @@
  dispersed_industry8: "Dispersed Industry VIII" #BFDI 
  dispersed_industry8_desc: "industry placeholder." #BFDI 
 
- fuel_silos: "Fuel Storage"
- fuel_silos_desc: "Mass Storage of fuel requires a complex set of tanks, pipes, and valves to ensure it is both secure and readily available."
+ fuel_silos: "Fuel something" #BFDI
+ fuel_silos_desc: "fuel placeholder." #BFDI
+ fuel_silos2: "Fuel Storage" #BFDI
+ fuel_silos2_desc: "Mass Storage of fuel requires a complex set of tanks, pipes, and valves to ensure it is both secure and readily available." #BFDI
  fuel_refining: "Fuel Refining I"
  fuel_refining_desc: "Advancements in chemical cracking allow for better yield of light fuels from oil."
  fuel_refining2: "Fuel Refining II"
@@ -532,30 +536,69 @@
  fuel_refining4_desc: "New developments in chemical engineering allow the refining of fuel from new sources."
  fuel_refining5: "Fuel Refining V"
  fuel_refining5_desc: "Using new methods and improved layouts in the construction of refineries dramatically increases throughput while reducing wastage."
+ fuel_refining6: "Fuel Refining VI" #BFDI
+ fuel_refining6_desc: "oil placeholder bla bla." #BFDI
+ fuel_refining7: "Fuel Refining VII" #BFDI
+ fuel_refining7_desc: "oil placeholder bla bla." #BFDI
+ fuel_refining8: "Fuel Refining VIII" #BFDI
+ fuel_refining8_desc: "oil placeholder bla bla." #BFDI
+
  synth_oil_experiments: "Synthetic Oil Experiments"
  synth_oil_experiments_desc: "To reduce dependence on oil, processes to manufacture substitutes from other substances and materials can be researched."
- early_refining: "Early Refining"
+
+ oil_processing_1: "Oil Processing I" #BFDI
+ oil_processing_1_desc: "oil placeholder bla bla." #BFDI
+ oil_processing_2: "Oil Processing II" #BFDI
+ oil_processing_2_desc: "oil placeholder bla bla." #BFDI
+ oil_processing_3: "Oil Processing III" #BFDI
+ oil_processing_3_desc: "oil placeholder bla bla." #BFDI
+ oil_processing_4: "Oil Processing IV" #BFDI
+ oil_processing_4_desc: "oil placeholder bla bla." #BFDI
+ oil_processing_5: "Oil Processing V" #BFDI
+ oil_processing_5_desc: "oil placeholder bla bla." #BFDI
+ oil_processing_6: "Oil Processing VI" #BFDI
+ oil_processing_6_desc: "oil placeholder bla bla." #BFDI
+ oil_processing_7: "Oil Processing VII" #BFDI
+ oil_processing_7_desc: "oil placeholder bla bla." #BFDI
+
+ rubber_processing_1: "Rubber Processing I" #BFDI
+ rubber_processing_1_desc: "tire placeholder bla bla." #BFDI
+ rubber_processing_2: "Rubber Processing II" #BFDI
+ rubber_processing_2_desc: "tire placeholder bla bla." #BFDI
+ rubber_processing_3: "Rubber Processing III" #BFDI
+ rubber_processing_3_desc: "tire placeholder bla bla." #BFDI
+ rubber_processing_4: "Rubber Processing IV" #BFDI
+ rubber_processing_4_desc: "tire placeholder bla bla." #BFDI
+ rubber_processing_5: "Rubber Processing V" #BFDI
+ rubber_processing_5_desc: "tire placeholder bla bla." #BFDI
+ rubber_processing_6: "Rubber Processing VI" #BFDI
+ rubber_processing_6_desc: "tire placeholder bla bla." #BFDI
+ rubber_processing_7: "Rubber Processing VII" #BFDI
+ rubber_processing_7_desc: "tire placeholder bla bla." #BFDI
+
+ early_refining: "Early Refining" #Replaced
  early_refining_desc: "Crude oil can be refined into a number of substances and materials vital to any modern war. Staying ahead in these methods will be necessary to build a modern industry."
- oil_processing: "Oil Processing"
+ oil_processing: "Oil Processing" #Replaced
  oil_processing_desc: "A network of factories for synthetic distillation and refining of oil products is the next step towards ensuring the fuel supply for our nation."
- improved_oil_processing: "Improved Oil Processing"
+ improved_oil_processing: "Improved Oil Processing" #Replaced
  improved_oil_processing_desc: "Moving previously experimental methods for distillation to large-scale operations will allow us to adapt better to available materials and needs."
- advanced_oil_processing: "Advanced Oil Processing"
+ advanced_oil_processing: "Advanced Oil Processing" #Replaced
  advanced_oil_processing_desc: "New experimental purification techniques like hydrotreating can be used in oil manufacturing to greatly improve the final product."
- modern_oil_processing: "Modern Oil Processing"
+ modern_oil_processing: "Modern Oil Processing" #Replaced
  modern_oil_processing_desc: "Our oil refineries can be further improved with new advanced oil processing methods like hydrocracking, alkylation, mercaptan oxidation and isomerization."
- rubber_processing: "Rubber Processing"
+ rubber_processing: "Rubber Processing" #Replaced
  rubber_processing_desc: "Industrial processing of synthetic rubber is needed to reduce our dependency on natural rubber."
- improved_rubber_processing: "Improved Rubber Processing"
+ improved_rubber_processing: "Improved Rubber Processing" #Replaced
  improved_rubber_processing_desc: "Large scale production of synthetic rubber is possible with new processes to accelerate dehydrogenation reactions."
- advanced_rubber_processing: "Advanced Rubber Processing"
+ advanced_rubber_processing: "Advanced Rubber Processing" #Replaced
  advanced_rubber_processing_desc: "A general purpose synthetic rubber recipe with improved processes such as dodecyl mercaptan polymerization modifiers will allow us to expand synthetic rubber production."
- modern_rubber_processing: "Modern Rubber Processing"
+ modern_rubber_processing: "Modern Rubber Processing" #Replaced
  modern_rubber_processing_desc: "Moving to more optimized polymerization processes will result in lower costs and higher output."
 
  POWERED_BUILDING: "Powered Construction: $VAL|+=%2$"
  POWERED_DOCKYARD: "Powered Dockyard Output: $VAL|+=%2$"
  POWERED_FACTORY: "Powered Factory Output: $VAL|+=%2$"
+
  construction1: "Construction I"
  construction1_desc: "Improved methods and materials allow us to construct buildings, both civilian and military, faster."
  construction2: "Construction II"
@@ -576,6 +619,7 @@
  construction9_desc: "bob the builder placeholder." #BFDI
  constructio10: "Construction X" #BFDI
  construction10_desc: "bob the builder placeholder." #BFDI
+
  excavation1: "Excavation I"
  excavation1_desc: "Advancements in drilling techniques allows us to excavate resources that were impossible to reach earlier."
  excavation2: "Excavation II"
@@ -936,7 +980,7 @@
  MASS_ASSAULT_DOCTRINE: "Mass Assault"
 
 
- MASS_ASSAULT_DOCTRINE_DESC: ""Perfect" weapons are overrated, a large number of "good enough" weapons is the path to victory!"
+ MASS_ASSAULT_DOCTRINE_DESC: "\"Perfect\" weapons are overrated, a large number of \"good enough\" weapons is the path to victory!"
  MOBILE_INFANTRY_LABEL: "MOBILE INFANTRY"
  MOBILE_INFANTRY_LABEL_TT: "Improve speed and organization of motorized infantry."
  BLITZKRIEG_LABEL: "BLITZKRIEG"

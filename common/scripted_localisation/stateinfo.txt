@@ -29,6 +29,10 @@ defined_text = {
 		trigger = { var:stateinfo_curr = { state = 15 } }
 		localization_key = l_stateinfo_schneehorn_title
 	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 175 } }
+		localization_key = l_stateinfo_small_goiky_title
+	}
 }
 
 defined_text = {
@@ -61,6 +65,10 @@ defined_text = {
 	text = {
 		trigger = { var:stateinfo_curr = { state = 15 } }
 		localization_key = l_stateinfo_schneehorn_desc
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 175 } }
+		localization_key = l_stateinfo_small_goiky_desc
 	}
 }
 
@@ -95,6 +103,10 @@ defined_text = {
 		trigger = { var:stateinfo_curr = { state = 15 } }
 		localization_key = GFX_stateinfo_schneehorn
 	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 175 } }
+		localization_key = GFX_stateinfo_casland #UPDATE LATER
+	}
 }
 
 defined_text = {
@@ -127,5 +139,9 @@ defined_text = {
 	text = {
 		trigger = { var:stateinfo_curr = { state = 15 } }
 		localization_key = l_stateinfo_schneehorn_imgtext
+	}
+	text = {
+		trigger = { var:stateinfo_curr = { state = 175 } }
+		localization_key = l_stateinfo_small_goiky_imgtext
 	}
 }

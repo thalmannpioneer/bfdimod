@@ -3268,7 +3268,7 @@ guiTypes = {
 
 			containerWindowType = {
 				name = "industry_year_right"
-				position = { x=1700 y=40 } #Was 1500
+				position = { x=1800 y=40 } #Was 1500
 				size = { width = 80 height = 100% }
 				orientation = upper_left
 
@@ -3446,7 +3446,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "industry_subtitle_synthetic_oil"
-					position = { x = 1208 y = 115  }
+					position = { x = 1181 y = 115  }
 					textureFile = ""
 					font = "hoi_22tech"
 					borderSize = {x = 0 y = 4}
@@ -3472,7 +3472,7 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "industry_subtitle_taxes"
-					position = { x = 1450 y = 255  }
+					position = { x = 1485 y = 255  }
 					textureFile = ""
 					font = "hoi_22tech"
 					borderSize = {x = 0 y = 4}
@@ -3517,7 +3517,7 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "taxes1_tree"
-				position = { x = 1540 y = 312 } #X was 1150
+				position = { x = 1575 y = 312 } #X was 1150
 				size = { width =72 height = 650 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
