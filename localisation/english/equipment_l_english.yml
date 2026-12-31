@@ -369,8 +369,8 @@
  artillery_equipment_old_1_desc: "ah yes Trebuchet vs Tiger Tank who wins?"
  artillery_equipment_old_2: "Cannon Artillery"
  artillery_equipment_old_2_desc: "Cannon slop placeholder"
- artillery_equipment_old_3: "Breech Loading Artillery"
- artillery_equipment_old_3_short: "BL Artillery"
+ artillery_equipment_old_3: "Breech-Loaded Artillery"
+ artillery_equipment_old_3_short: "Breech-Load. Artillery"
  artillery_equipment_old_3_desc: "Breech Loading slop placeholder"
 
  artillery_equipment: "Towed Artillery"
@@ -407,41 +407,41 @@
 
  #inf
 
- infantry_equipment_old_0: "Ancient Weapons"
- infantry_equipment_old_0_short: "Spears" #Change to something better 
- infantry_equipment_old_0_desc: "A fucking spear"
+ infantry_equipment_old_0: "Light-Weight Javelins"
+ infantry_equipment_old_0_short: "Elementary Eq." 
+ infantry_equipment_old_0_desc: "A throwing spear, that takes advantage of the wind to move far and fast. Used by infantry, in both long and short ranged situations."
 
- infantry_equipment_old_1: "Musket Weapons"
- infantry_equipment_old_1_short: "Muskets"
- infantry_equipment_old_1_desc: "We learned what a gun is!!!! so peak!!!!!!!!"
+ infantry_equipment_old_1: "Flintlock Pocket Sidearms"
+ infantry_equipment_old_1_short: "Flintlock Weapons"
+ infantry_equipment_old_1_desc: "Gunpowder and polished metal are fashioned into a superior long-ranged weapon, which can fatally injure an object with just one hit. They are kept small, to allow infantry to move quickly during the vulnurable, lengthy reloading phase."
 
- infantry_equipment_old_2: "Muzzleloader Weapons"
- infantry_equipment_old_2_short: "Muzzleloaders"
- infantry_equipment_old_2_desc: "Better guns slop"
+ infantry_equipment_old_2: "Caplock Rifled Longarms"
+ infantry_equipment_old_2_short: "Caplock Weapons"
+ infantry_equipment_old_2_desc: "A hammer and cap system is used, making both reloading and firing easier, faster, and more reliable. Fashioning the inside of our barrels with spiralling grooves, in a process called rifling, lets ammunition fire faster and farther."
 
  infantry_equipment: "Infantry Equipment"
  infantry_equipment_short: "Infantry Eq."
  infantry_equipment_desc: "Personal and crew served weapons for infantry as well as the various other bits of kit a soldier needs."
 
- infantry_equipment_0: "Bolt Action Weapons"
- infantry_equipment_0_short: "Bolt Actions"
- infantry_equipment_0_desc: "Basic infantryman equipment developed before and during the Great War." #Update later
+ infantry_equipment_0: "Bolt-Action Repeating Rifles"
+ infantry_equipment_0_short: "Bolt-Action Weapons"
+ infantry_equipment_0_desc: "Using rotating systems inside of our guns allows up to ten bullets to be used in rapid succession, without reloading. Infantry equiped with these rifles become far more efficient combatants."
 
- infantry_equipment_1: "Semi Auto Weapons"
- infantry_equipment_1_short: "Semi Autos"
- infantry_equipment_1_desc: "Personal and crew served weapons for infantry as well as the various other bits of kit a soldier needs."  #Update later
+ infantry_equipment_1: "Magazine-Fed Semi-Automatic Rifles"
+ infantry_equipment_1_short: "Semi-Auto. Weapons"
+ infantry_equipment_1_desc: "Excess energy used in firing a bullet now automatically puts itself to loading the next bullet. This, coupled with the usage of detatchable magazines, further streamlines the reloading and firing processes."
 
- infantry_equipment_2: "SMG Weapons"
- infantry_equipment_2_short: "SMGs"
- infantry_equipment_2_desc: "Personal and crew served weapons for infantry as well as the various other bits of kit a soldier needs. Modernized to include a great number of sub-machineguns and anti-tank rifles." #Update later
+ infantry_equipment_2: "Sub-Machine Guns"
+ infantry_equipment_2_short: "Automatic Weapons"
+ infantry_equipment_2_desc: "Mechanical advancements allow for guns to fire repeatedly and rapidly, without lifting from the trigger after it is pressed. Its complex mechanisms force it to remain small, due to the large amount firepower necessary to produce its signature automatic fire."
 
- infantry_equipment_3: "Assault Weapons"
- infantry_equipment_3_short: "ARs"
- infantry_equipment_3_desc: "Personal and crew served weapons for infantry as well as the various other bits of kit a soldier needs. Further modernized to include personal Assault Rifles and anti-tank rockets." #Update later
+ infantry_equipment_3: "Select-Fire Intermediate-Cartridged Rifles"
+ infantry_equipment_3_short: "Assault Weapons"
+ infantry_equipment_3_desc: "The firepower of the Sub-Machine Gun has melded with the range and accuracy of previous rifles, giving way to the Assault Weapon. These guns are manufactured to switch between different triggering styles: Semi-Automatic, Automatic, and Burst. This feature lets them to the constantly changing conditions of the battlefield, and give infantry more freedom in combat style."
 
- infantry_equipment_new_0: "Modern Weapons"
- infantry_equipment_new_0_short: "Modern Guns"
- infantry_equipment_new_0_desc: "gasp"
+ infantry_equipment_new_0: "Match Grade Far-Ranged Assault Rifles"
+ infantry_equipment_new_0_short: "Modern Weapons"
+ infantry_equipment_new_0_desc: "Years of firearm advancement have led to the creation of this assault rifle. Its longer range, faster firing, greater reliability, and cheap yet effective sights are all qualities unmatched by any other standard service infantry equipment. It manages all of these improvements, while being significantly lighter in weight than even some older pistol models. It is, unquestionably, the perfect firearm."
 
  gw_armored_car_equipment: "Inter-War Armored Car"
  gw_armored_car_equipment_desc: "Where previous armored cars were simple commercial models with thin steel plating, this model was designed from the ground up to carry armor and light armament."

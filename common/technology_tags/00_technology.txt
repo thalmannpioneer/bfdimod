@@ -164,6 +164,17 @@ technology_folders = {
 	}
 	artillery_folder = {
 		ledger = army
+		available = {
+			NOT = {
+				has_dlc = "No Step Back"
+			}
+		}
+	}
+	nsb_artillery_folder = {
+		ledger = army
+		available = {
+			has_dlc = "No Step Back"
+		}
 	}
 	naval_folder = {
 		available = {
