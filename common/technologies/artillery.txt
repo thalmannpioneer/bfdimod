@@ -3,7 +3,8 @@ technologies = {
 	@anti_tank = -14
 	@center = -6
 	@artillery = -9
-	@truck = 4
+	@truck = 2
+	@tank = -3
 
 	@1996 = -2
 	@2000 = -1
@@ -129,6 +130,11 @@ technologies = {
 
 		path = {
 			leads_to_tech = gw_artillery
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = gwtank
 			research_cost_coeff = 1
 		}
 
@@ -855,7 +861,7 @@ technologies = {
     tech_trucks = {
 
         path = {
-            leads_to_tech = motorised_infantry
+            leads_to_tech = petrol_engine
             research_cost_coeff = 1
         }
 
@@ -878,14 +884,14 @@ technologies = {
         }
 
         research_cost = 1.5
-        start_year = 2005
+        start_year = 1996
         folder = {
             name = artillery_folder 
-            position = { x = @truck y = @2000 }
+            position = { x = @truck y = @1996 }
         }
         folder = {
             name = nsb_artillery_folder 
-            position = { x = @truck y = @2000 }
+            position = { x = @truck y = @1996 }
         }
 
         categories = {
@@ -1026,6 +1032,8 @@ technologies = {
 
     armored_car1 = {
 
+		#XOR = { mechanised_infantry2 }
+
         enable_subunits = {
             armored_car
         }
@@ -1034,16 +1042,17 @@ technologies = {
             gw_armored_car_equipment
         }
         allow_branch = { has_dlc = "La Resistance" }
+		force_use_small_tech_layout = yes
 
         research_cost = 2
         start_year = 2018
         folder = {
             name = artillery_folder
-            position = { x = 5 y = @2018 }
+            position = { x = 3 y = @2018 }
         }
         folder = {
             name = nsb_artillery_folder
-            position = { x = 5 y = @2018 }
+            position = { x = 3 y = @2018 }
         }
 
         categories = {
@@ -1392,17 +1401,19 @@ technologies = {
         enable_equipments = {
             mechanized_equipment_2
         }
+        allow_branch = { has_dlc = "La Resistance" }
+		force_use_small_tech_layout = yes
 
         research_cost = 2
         start_year = 2018
-        folder = {
-            name = artillery_folder
-            position = { x = 3 y = @2018 }
-        }
-        folder = {
-            name = nsb_artillery_folder
-            position = { x = 3 y = @2018 }
-        }
+		folder = {
+			name = artillery_folder
+			position = { x = 1 y = @2018 }
+		}
+		folder = {
+			name = nsb_artillery_folder
+			position = { x = 1 y = @2018 }
+		}
 
         categories = {
             motorized_equipment
@@ -2298,6 +2309,2113 @@ technologies = {
 		special_project_specialization = { specialization_land }
 	}
 
+	
+
+	###### BFDI TANK STUFF!!! ######
+	petrol_engine = {
+
+        path = {
+            leads_to_tech = motorised_infantry
+            research_cost_coeff = 1
+			ignore_for_layout = no
+        }
+        path = {
+            leads_to_tech = petrol_engine2
+            research_cost_coeff = 1
+			ignore_for_layout = no
+        }
+        path = {
+            leads_to_tech = gwtank
+            research_cost_coeff = 1
+			ignore_for_layout = yes
+        }
+
+		research_cost = 1
+		start_year = 2005
+
+		folder = {
+			name = artillery_folder
+			position = { x = @truck y = @2005 }
+		}
+		categories = {
+			armor
+		}
+	}
+
+	petrol_engine2 = {
+
+        path = {
+            leads_to_tech = petrol_engine3
+            research_cost_coeff = 1
+        }
+
+		research_cost = 1
+		start_year = 2014
+
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = @2012 }
+		}
+		categories = {
+			armor
+		}
+	}
+
+	petrol_engine3 = {
+
+        path = {
+            leads_to_tech = electric_engine
+            research_cost_coeff = 1
+        }
+
+		research_cost = 1
+		start_year = 2017
+
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = @2015 }
+		}
+		categories = {
+			armor
+		}
+	}
+
+	electric_engine = {
+
+		research_cost = 1
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = @2018 }
+		}
+		categories = {
+			armor
+		}
+	}
+
+	bfdi_armor = {
+		path = {
+			leads_to_tech = bfdi_armor2
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = @center y = @2015 }
+		}
+
+		folder = {
+			name = artillery_folder
+			position = { x = 8 y = @2015 }
+		}
+		
+		categories = {
+			armor
+		}
+	}
+
+	bfdi_armor2 = {
+		path = {
+			leads_to_tech = bfdi_armor3
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = 8 y = @2018 }
+		}
+		categories = {
+			armor
+		}
+	}
+
+	bfdi_armor3 = { #ZDUBBZ PUN THAL DONT FORGET. MAKE THIS LEAD TO A SPECIAL PROJECT. YOYLEMETAL ARMOR
+		research_cost = 1
+		start_year = 2020
+
+		folder = {
+			name = artillery_folder
+			position = { x = 8 y = @2022 }
+		}
+		categories = {
+			armor
+		}
+	}
+
+
+
+	gwtank = { #Leichttraktor
+		dependencies = { bfdi_armor = 1 }
+		enable_equipments = {
+			gw_tank_equipment
+
+		}
+		enable_subunits = {
+			light_armor
+
+		}
+		on_research_complete_limit = {
+			NOT = {	has_template_containing_unit = light_armor }
+			NOT = {	has_template_containing_unit = heavy_armor }
+			NOT = {	has_template_containing_unit = medium_armor }
+		}
+		on_research_complete = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_tech = motorised_infantry
+					}
+
+					load_oob = "unlock_tanks_mot"
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = motorised_infantry }
+					}
+
+					load_oob = "unlock_tanks"
+				}
+			}
+
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+	
+		path = {
+			leads_to_tech = basic_light_tank
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1994
+		folder = {
+			name = artillery_folder
+			position = { x = @tank y = @2015 }
+		}
+		folder = {
+			name = armour_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+                factor = 3
+                tag = GGR
+                NOT = {country_exists = FFT}
+            }
+
+			modifier = {
+				factor = 1.2
+				date > "2013.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2014.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2015.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+
+	basic_light_tank = { #Panzer I
+
+		enable_equipments = {
+			light_tank_equipment_1 
+		}
+		enable_subunits = {
+			light_armor
+		}
+
+		on_research_complete_limit = {
+			NOT = {	has_template_containing_unit = light_armor }
+			NOT = {	has_template_containing_unit = heavy_armor }
+			NOT = {	has_template_containing_unit = medium_armor }
+		}
+		on_research_complete = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_tech = motorised_infantry
+					}
+
+					load_oob = "unlock_tanks_mot"
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = motorised_infantry }
+					}
+
+					load_oob = "unlock_tanks"
+				}
+			}
+
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+		
+		path = {
+			leads_to_tech = improved_light_tank
+			research_cost_coeff = 1
+		}
+		
+		path = {
+			leads_to_tech = basic_medium_tank
+			research_cost_coeff = 1
+		}
+	
+		path = {
+			leads_to_tech = basic_heavy_tank
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2018
+		folder = {
+			name = artillery_folder
+			position = { x = @tank y = @2018 }
+		}
+		folder = {
+			name = armour_folder
+			position = { x = -4 y = 2 }
+		}
+		
+		sub_technologies = {
+			basic_light_td
+			basic_light_art
+			basic_light_spaa
+		}
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+
+			modifier = {
+                factor = 3
+                tag = GGR
+                NOT = {country_exists = FFT}
+            }
+			
+			modifier = {
+				factor = 1.1
+				date > "2013.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2014.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2015.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}	
+	
+	basic_light_td = {
+
+		enable_equipments = {
+			light_tank_destroyer_equipment_1
+		}
+		enable_subunits = {
+			light_tank_destroyer_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2018
+		
+		ai_will_do = {
+			base = 0.5
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_light_art = {
+
+		enable_equipments = {
+			light_tank_artillery_equipment_1
+		}
+		enable_subunits = {
+			light_sp_artillery_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2018
+		
+		ai_will_do = {
+			base = 0.25
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_light_spaa = {
+
+		enable_equipments = {
+			light_tank_aa_equipment_1
+		}
+		enable_subunits = {
+			light_sp_anti_air_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2018
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+improved_light_tank = { #Panzer I
+		enable_equipments = {
+			light_tank_equipment_2 
+		}
+		
+		path = {
+			leads_to_tech = advanced_light_tank
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = amphibious_tank
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2024
+		
+		folder = {
+			name = artillery_folder
+			position = { x = @tank y = @2024 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = -4 y = 4 }
+		}
+		
+		sub_technologies = {
+			improved_light_td
+			improved_light_art
+			improved_light_spaa
+		}
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+
+			modifier = {
+				tag = GGR
+				factor = 3
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2013.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2014.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2015.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_light_td = {
+
+		enable_equipments = {
+			light_tank_destroyer_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2024
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_light_art = {
+
+		enable_equipments = {
+			light_tank_artillery_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2024
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_light_spaa = {
+
+		enable_equipments = {
+			light_tank_aa_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2024
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+
+
+advanced_light_tank = { #Leopard
+
+		enable_equipments = {
+			light_tank_equipment_3 
+		}	
+		
+		research_cost = 2
+		start_year = 2030
+		folder = {
+			name = artillery_folder
+			position = { x = @tank y = @2030 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = -4 y = 8 }
+		}
+		
+		sub_technologies = {
+			advanced_light_td
+			advanced_light_art
+			advanced_light_spaa
+		}
+		
+		ai_will_do = {
+			base = 0.5
+			modifier = {
+				is_major = no
+				factor = 2
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2019.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_light_td = {
+
+		enable_equipments = {
+			light_tank_destroyer_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2030
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_light_art = {
+
+		enable_equipments = {
+			light_tank_artillery_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2030
+	
+		ai_will_do = {
+			base = 0.1
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_light_spaa = {
+
+		enable_equipments = {
+			light_tank_aa_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2030
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_light_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+
+	basic_medium_tank = { #Panzer III
+
+		enable_equipments = {
+			medium_tank_equipment_1 
+		}
+
+		enable_subunits = {
+			medium_armor
+		}
+		
+		path = {
+			leads_to_tech = improved_medium_tank 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2015
+		folder = {
+			name = artillery_folder
+			position = { x = 1 y = @2022 }
+		}
+
+		folder = {
+			name = armour_folder
+			position = { x = 0 y = 6 }
+		}
+		
+		sub_technologies = {
+			basic_medium_td
+			basic_medium_art
+			basic_medium_spaa
+		}
+		
+		ai_will_do = {
+			base = 2
+			
+			modifier = {
+				tag = GER
+				factor = 1.5
+			}
+			modifier = {
+				factor = 1.1
+				date > "2016.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2017.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+			
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_medium_td = {
+
+		enable_equipments = {
+			medium_tank_destroyer_equipment_1
+		}
+
+		enable_subunits = {
+			medium_tank_destroyer_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2015
+
+		
+		ai_will_do = {
+			base = 0
+				
+			modifier = {
+				factor = 1.1
+				date > "2016.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2017.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_medium_art = {
+
+		enable_equipments = {
+			medium_tank_artillery_equipment_1
+		}
+
+		enable_subunits = {
+			medium_sp_artillery_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2015
+		
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = improved_medium_art
+					can_research = improved_medium_art
+					is_researching_technology = improved_medium_tank
+				}
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2016.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2017.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_medium_spaa = {
+
+		enable_equipments = {
+			medium_tank_aa_equipment_1
+		}
+
+		enable_subunits = {
+			medium_sp_anti_air_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2015
+		
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = improved_medium_spaa
+					can_research = improved_medium_spaa
+					is_researching_technology = improved_medium_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+improved_medium_tank = { #Panzer IV
+
+		enable_equipments = {
+			medium_tank_equipment_2 
+		}
+		
+		path = {
+			leads_to_tech = advanced_medium_tank 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2026
+		
+		folder = {
+			name = artillery_folder
+			position = { x = 1 y = @2026 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = 0 y = 8 }
+		}
+		
+		sub_technologies = {
+			improved_medium_td
+			improved_medium_art
+			improved_medium_spaa
+		}
+		
+		ai_will_do = {
+			base = 3
+			
+			modifier = {
+				date < "2017.1.1"
+				factor = 0.3
+			}
+			modifier = {
+				factor = 2
+				tag = GGR
+			}
+					
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2019.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_medium_td = {
+
+		enable_equipments = {
+			medium_tank_destroyer_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2026
+
+		ai_will_do = {
+			base = 0
+			
+			modifier = {
+				has_template_containing_unit = medium_tank_destroyer_brigade
+				factor = 3
+			}
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = advanced_medium_td
+					can_research = advanced_medium_td
+					is_researching_technology = advanced_medium_tank
+				}
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2019.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_medium_art = {
+
+		enable_equipments = {
+			medium_tank_artillery_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2026
+		
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = advanced_medium_art
+					can_research = advanced_medium_art
+					is_researching_technology = advanced_medium_tank
+				}
+			}
+			modifier = {
+				has_template_containing_unit = medium_sp_artillery_brigade
+				factor = 3
+			}
+			modifier = {
+				factor = 1.1
+				date > "2018.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2019.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_medium_spaa = {
+
+		enable_equipments = {
+			medium_tank_aa_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2026
+		
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = advanced_medium_spaa
+					can_research = advanced_medium_spaa
+					is_researching_technology = advanced_medium_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+		advanced_medium_tank = { #Panther
+
+		enable_equipments = {
+			medium_tank_equipment_3 
+		}
+		
+		path = {
+			leads_to_tech = main_battle_tank 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = advanced_heavy_tank 
+			research_cost_coeff = 0.9
+		}
+		
+		research_cost = 2
+		start_year = 2030
+		folder = {
+			name = artillery_folder
+			position = { x = 1 y = @2030 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		sub_technologies = {
+			advanced_medium_td
+			advanced_medium_art
+			advanced_medium_spaa
+		}
+		
+
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 1.2
+				date > "2020.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2021.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2022.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_medium_td = {
+
+		enable_equipments = {
+			medium_tank_destroyer_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2030
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = modern_td
+					can_research = modern_td
+					is_researching_technology = main_battle_tank
+				}
+			}
+			modifier = {
+				has_template_containing_unit = medium_tank_destroyer_brigade
+				factor = 3
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2021.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2022.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_medium_art = {
+
+		enable_equipments = {
+			medium_tank_artillery_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2030
+		
+		ai_will_do = {
+			base = 1
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = modern_art
+					can_research = modern_art
+					is_researching_technology = main_battle_tank
+				}
+			}
+			modifier = {
+				has_template_containing_unit = medium_sp_artillery_brigade
+				factor = 3
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2021.1.1"
+			}
+			
+			modifier = {
+				factor = 1.1
+				date > "2022.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_medium_spaa = {
+
+		enable_equipments = {
+			medium_tank_aa_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2030
+		
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = modern_spaa
+					can_research = modern_spaa
+					is_researching_technology = main_battle_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+	basic_heavy_tank = { #Grosstraktor
+
+		enable_equipments = {
+			heavy_tank_equipment_1 
+		}
+
+		enable_subunits = {
+			heavy_armor
+		}
+
+		on_research_complete_limit = {
+			NOT = {	has_template_containing_unit = light_armor }
+			NOT = {	has_template_containing_unit = heavy_armor }
+			NOT = {	has_template_containing_unit = medium_armor }
+		}
+		on_research_complete = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_tech = motorised_infantry
+					}
+
+					load_oob = "unlock_tanks_mot"
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = motorised_infantry }
+					}
+
+					load_oob = "unlock_tanks"
+				}
+			}
+
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+		
+		path = {
+			leads_to_tech = improved_heavy_tank
+			research_cost_coeff = 1
+		}
+		
+		path = {
+			leads_to_tech = super_heavy_tank 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 2022
+		
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = @2022 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = 4 y = 2 }
+		}
+		
+		sub_technologies = {
+			basic_heavy_td
+			basic_heavy_art
+			basic_heavy_spaa
+		}
+		
+		ai_will_do = {
+			base = 0.8
+			
+			modifier = {
+				factor = 1.2
+				date > "2013.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2014.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2015.1.1"
+			}
+
+			modifier = {
+				factor = 0
+				OR = {
+					can_research = improved_heavy_tank
+					has_tech = improved_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_heavy_td = {
+
+		enable_equipments = {
+			heavy_tank_destroyer_equipment_1
+		}
+
+		enable_subunits = {
+			heavy_tank_destroyer_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2022
+
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = improved_heavy_td
+					can_research = improved_heavy_td
+					is_researching_technology = improved_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	basic_heavy_art = {
+
+		enable_equipments = {
+			heavy_tank_artillery_equipment_1
+		}
+
+		enable_subunits = {
+			heavy_sp_artillery_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2022
+		
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = improved_heavy_art
+					can_research = improved_heavy_art
+					is_researching_technology = improved_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+	
+	basic_heavy_spaa = {
+
+		enable_equipments = {
+			heavy_tank_aa_equipment_1
+		}
+		enable_subunits = {
+			heavy_sp_anti_air_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2022
+		
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = improved_heavy_spaa
+					can_research = improved_heavy_spaa
+					is_researching_technology = improved_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_heavy_tank = { #Tiger
+
+		enable_equipments = {
+			heavy_tank_equipment_2 
+		}
+		
+		path = {
+			leads_to_tech = advanced_heavy_tank 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = improved_medium_tank 
+			research_cost_coeff = 0.9
+		}
+		
+		research_cost = 2.5
+		start_year = 2017
+		
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = @2026 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = 4 y = 8 }
+		}
+		
+		sub_technologies = {
+			improved_heavy_td
+			improved_heavy_art
+			improved_heavy_spaa
+		}
+		
+		ai_will_do = {
+			base = 0.8
+
+			modifier = {
+				factor = 1.2
+				date > "2018.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2019.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2020.1.1"
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					can_research = advanced_heavy_tank
+					has_tech = advanced_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_heavy_td = {
+
+		enable_equipments = {
+			heavy_tank_destroyer_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2026
+		
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = advanced_heavy_td
+					can_research = advanced_heavy_td
+					is_researching_technology = advanced_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	improved_heavy_art = {
+
+		enable_equipments = {
+			heavy_tank_artillery_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2026
+		
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = advanced_heavy_art
+					can_research = advanced_heavy_art
+					is_researching_technology = advanced_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+	
+	improved_heavy_spaa = {
+
+		enable_equipments = {
+			heavy_tank_aa_equipment_2
+		}
+	
+		research_cost = 0.5
+		start_year = 2026
+		
+		ai_will_do = {
+			base = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = advanced_heavy_spaa
+					can_research = advanced_heavy_spaa
+					is_researching_technology = advanced_heavy_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_heavy_tank = { #King Tiger
+
+		enable_equipments = {
+			heavy_tank_equipment_3 
+		}
+		
+		path = {
+			leads_to_tech = main_battle_tank 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = advanced_medium_tank 
+			research_cost_coeff = 0.9
+		}
+		
+		research_cost = 2.5
+		start_year = 2030
+		
+		folder = {
+			name = artillery_folder
+			position = { x = 5 y = @2030 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = 4 y = 10 }
+		}
+		
+		sub_technologies = {
+			advanced_heavy_td
+			advanced_heavy_art
+			advanced_heavy_spaa
+		}
+		
+		ai_will_do = {
+			base = 0.8
+			
+			modifier = {
+				factor = 1.2
+				date > "2020.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2021.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "2022.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_heavy_td = {
+
+		enable_equipments = {
+			heavy_tank_destroyer_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2019
+		
+		ai_will_do = {
+			factor = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = modern_td
+					can_research = modern_td
+					is_researching_technology = main_battle_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_heavy_art = {
+
+		enable_equipments = {
+			heavy_tank_artillery_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2019
+		
+		ai_will_do = {
+			factor = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = modern_art
+					can_research = modern_art
+					is_researching_technology = main_battle_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	advanced_heavy_spaa = {
+
+		enable_equipments = {
+			heavy_tank_aa_equipment_3
+		}
+	
+		research_cost = 0.5
+		start_year = 2019
+		
+		ai_will_do = {
+			factor = 0
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = modern_spaa
+					can_research = modern_spaa
+					is_researching_technology = main_battle_tank
+				}
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+	main_battle_tank = { #E-50
+
+		enable_equipments = {
+			modern_tank_equipment_1
+		}	
+		enable_subunits = {
+			modern_armor
+		}
+		
+		research_cost = 2.5
+		start_year = 2032
+		
+		folder = {
+			name = artillery_folder
+			position = { x = 3 y = @2032 }
+		}
+		
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 12 }
+		}
+		
+		sub_technologies = {
+			modern_td
+			modern_art
+			modern_spaa
+		}
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 2
+				date > "2022.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "2023.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "2024.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	modern_td = {
+
+		enable_equipments = {
+			modern_tank_destroyer_equipment_1
+		}
+
+		enable_subunits = {
+			modern_tank_destroyer_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2032
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 2
+				date > "2022.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "2023.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "2024.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	modern_art = {
+
+		enable_equipments = {
+			modern_tank_artillery_equipment_1
+		}
+
+		enable_subunits = {
+			modern_sp_artillery_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2032
+		
+		ai_will_do = {
+			base = 1
+			
+			modifier = {
+				factor = 2
+				date > "2022.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "2023.1.1"
+			}
+			
+			modifier = {
+				factor = 2
+				date > "2024.1.1"
+			}
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	modern_spaa = {
+
+		enable_equipments = {
+			modern_tank_aa_equipment_1
+		}
+
+		enable_subunits = {
+			modern_sp_anti_air_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2032
+		
+		ai_will_do = {
+			base = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+
+
+		super_heavy_tank = { #Maus
+
+		path = {
+			leads_to_tech = sp_armored_lc_high_impact_obliterator_cannon_tech
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = sp_armored_lc_naval_engine_conversion_tech
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = sp_armored_lc_transmission_improvements_tech
+			research_cost_coeff = 1
+		}
+
+		path = {
+			leads_to_tech = sp_armored_lc_specialized_field_manuals_tech
+			research_cost_coeff = 1
+		}
+
+		enable_equipments = {
+			super_heavy_tank_equipment_1
+		}
+
+		enable_subunits = {
+			super_heavy_armor
+		}
+
+		on_research_complete = {
+			if = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_land_land_cruiser	
+				}
+			}
+		}
+	
+		research_cost = 3
+		start_year = 2028
+		folder = {
+			name = artillery_folder
+			position = { x = 10 y = @2026 }
+		}
+		folder = {
+			name = armour_folder
+			position = { x = 9 y = 8 }
+		}
+		
+		sub_technologies = {
+			super_heavy_td
+			super_heavy_art
+			super_heavy_spaa
+		}
+		
+		ai_will_do = {
+			factor = 0 # Hitler cries on the inside o7
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+	
+	super_heavy_td = {
+
+		enable_equipments = {
+			super_heavy_tank_destroyer_equipment_1
+		}
+
+		enable_subunits = {
+			super_heavy_tank_destroyer_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2019
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	super_heavy_art = {
+
+		enable_equipments = {
+			super_heavy_tank_artillery_equipment_1
+		}
+
+		enable_subunits = {
+			super_heavy_sp_artillery_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2019
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+	super_heavy_spaa = {
+
+		enable_equipments = {
+			super_heavy_tank_aa_equipment_1
+		}
+		enable_subunits = {
+			super_heavy_sp_anti_air_brigade
+		}
+	
+		research_cost = 0.5
+		start_year = 2019
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_heavy_armor_and_modules
+		}
+
+		special_project_specialization = { specialization_land }
+	}
+	
+
+
+
+
+
 	SWE_bofors_antitank_gun = {
 
 		research_cost = 1
@@ -2362,6 +4480,335 @@ technologies = {
 
 
 	### SPECIAL PROJECTS ###
+
+
+		sp_armored_lc_naval_engine_conversion_tech = {
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_land_land_cruiser
+			}
+		}
+
+		path = {
+			leads_to_tech = sp_armored_lc_weapon_fire_control_tech
+			research_cost_coeff = 1
+		}
+
+		is_special_project_tech = yes
+
+		land_cruiser = {
+			maximum_speed  = 0.05
+			supply_consumption  = -0.02
+		}
+
+		super_heavy_armor = {
+			maximum_speed  = 0.05
+			supply_consumption  = -0.02
+		}
+
+		research_cost = 1
+		start_year = 2030
+
+		folder = {
+			name = artillery_folder
+			position = { x = 8 y = @2030 }
+		}
+		
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 7 y = @1943 }
+		}
+
+		folder = {
+			name = armour_folder
+			position = { x = 7 y = @1943 }
+		}
+
+		show_effect_as_desc = yes
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2021.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	sp_armored_lc_transmission_improvements_tech = {
+		allow_branch = {
+			 has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_land_land_cruiser
+			}
+		}
+
+		path = {
+			leads_to_tech = sp_armored_lc_weapon_fire_control_tech
+			research_cost_coeff = 1
+		}
+
+		is_special_project_tech = yes
+
+		land_cruiser = {
+			reliability = 0.05
+			supply_consumption = -0.02
+
+			forest = {
+				movement = 0.2
+			}
+			hills = {
+				movement = 0.2
+			}
+			mountain = 	{
+				movement = 0.2
+			}
+			jungle = {
+				movement = 0.2
+			}
+		}
+
+		super_heavy_armor = {
+			reliability = 0.05
+			supply_consumption = -0.02
+
+			forest = {
+				movement = 0.2
+			}
+			hills = {
+				movement = 0.2
+			}
+			mountain = 	{
+				movement = 0.2
+			}
+			jungle = {
+				movement = 0.2
+			}
+		}
+
+		research_cost = 1
+		start_year = 2030
+
+		folder = {
+			name = artillery_folder
+			position = { x = 10 y = @2030 }
+		}
+		
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 9 y = @1943 }
+		}
+
+		folder = {
+			name = armour_folder
+			position = { x = 9 y = @1943 }
+		}
+
+		show_effect_as_desc = yes
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2021.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	sp_armored_lc_specialized_field_manuals_tech = {
+		allow_branch = {
+			has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_land_land_cruiser
+			}
+		}
+
+		path = {
+			leads_to_tech = sp_armored_lc_weapon_fire_control_tech
+			research_cost_coeff = 1
+		}
+
+		is_special_project_tech = yes
+
+		land_cruiser = {
+			entrenchment = 0.05
+			max_strength = 0.05
+			max_organisation = 10
+		}
+
+		research_cost = 1
+		start_year = 2030
+
+		folder = {
+			name = artillery_folder
+			position = { x = 12 y = @2030 }
+		}
+		
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 11 y = @1943 }
+		}
+
+		folder = {
+			name = armour_folder
+			position = { x = 11 y = @1943 }
+		}
+
+		show_effect_as_desc = yes
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2021.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	sp_armored_lc_weapon_fire_control_tech = {
+		allow_branch = {
+			has_dlc = "Gotterdammerung"
+		}
+
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_land_land_cruiser
+			}
+		}
+
+		is_special_project_tech = yes
+
+		land_cruiser = {
+			breakthrough = 0.1
+			defense = 0.1
+		}
+
+		research_cost = 1
+		start_year = 2021
+
+		folder = {
+			name = artillery_folder
+			position = { x = 10 y = @2032 }
+		}
+		
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 9 y = @1945 }
+		}
+
+		folder = {
+			name = armour_folder
+			position = { x = 9 y = @1945 }
+		}
+
+		show_effect_as_desc = yes
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2020.1.1"
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2021.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_heavy_armor
+			mio_cat_tech_heavy_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
 
 	sp_artillery_rocket_assisted_projectiles_tech = {
 

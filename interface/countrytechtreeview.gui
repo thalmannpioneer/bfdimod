@@ -1259,7 +1259,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x=0 y=0 }
 				size = {
-					width = 2000 height = 1375
+					width = 2275 height = 1525
 					min = { width = 100%% height = 100%% }
 				}
 				clipping = no
@@ -1338,7 +1338,7 @@ guiTypes = {
 
 				containerWindowType = {
 					name = "artillery_year_left"
-					position = { x = 70 y = -90 }
+					position = { x = 70 y = 50 }
 					size = { width = 130 height = 0 }
 					orientation = upper_left
 
@@ -1462,7 +1462,7 @@ guiTypes = {
 
 				containerWindowType = {
 					name = "artillery_year_right"
-					position = { x = -100 y = -90 }
+					position = { x = -100 y = 50 }
 					size = { width = 130 height = 100% }
 					orientation = upper_right
 
@@ -1583,11 +1583,12 @@ guiTypes = {
 						Orientation = "UPPER_LEFT"
 					}
 				}
+			
 			}
 
 			gridboxtype = {
 				name = "trebuchet_tree"
-				position = { x = 520 y = 172 }
+				position = { x = 520 y = 312 }
 				size = { width = 80% height = 80% }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -1595,7 +1596,15 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "tech_trucks_tree"
-				position = { x = 380 y = 172 }
+				position = { x = 520 y = 312 }
+				size = { width = 80% height = 80% }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+
+			gridboxtype = {
+				name = "bfdi_armor_tree"
+				position = { x = 520 y = 312 }
 				size = { width = 80% height = 80% }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -1621,7 +1630,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x=0 y=0 }
 				size = {
-					width = 2000 height = 1375
+					width = 2000 height = 1425
 					min = { width = 100%% height = 100%% }
 				}
 				clipping = no
@@ -1700,7 +1709,7 @@ guiTypes = {
 
 				containerWindowType = {
 					name = "artillery_year_left"
-					position = { x = 70 y = -90 }
+					position = { x = 70 y = 50 }
 					size = { width = 130 height = 0 }
 					orientation = upper_left
 
@@ -1824,7 +1833,7 @@ guiTypes = {
 
 				containerWindowType = {
 					name = "artillery_year_right"
-					position = { x = -100 y = -90 }
+					position = { x = -100 y = 50 }
 					size = { width = 130 height = 100% }
 					orientation = upper_right
 
@@ -5414,6 +5423,65 @@ guiTypes = {
 			name = "special_project_specialization_list"
 		}
 
+		
+		containerWindowType = {
+			name = "sub_technology_slot_0"
+			position = { x=181 y=1 }
+			size = { width = 35 height = 26 }
+			clipping = no
+
+			background = {
+				name = "Background"
+				spriteType ="GFX_subtechnology_unavailable_item_bg"
+			}
+
+			iconType = {
+				name = "picture"
+				position = { x=1 y=2 }
+				spriteType = "GFX_subtech_td"
+				alwaystransparent = yes
+			}
+		}
+
+		containerWindowType = {
+			name = "sub_technology_slot_1"
+			position = { x=181 y=28 }
+			size = { width = 35 height = 26 }
+			clipping = no
+
+			background = {
+				name = "Background"
+				spriteType ="GFX_subtechnology_unavailable_item_bg"
+			}
+
+			iconType = {
+				name = "picture"
+				position = { x=1 y=2 }
+				spriteType = "GFX_subtech_art"
+				alwaystransparent = yes
+			}
+		}
+
+		containerWindowType = {
+			name = "sub_technology_slot_2"
+			position = { x=181 y=56 }
+			size = { width = 35 height = 26 }
+			clipping = no
+
+			background = {
+				name = "Background"
+				spriteType ="GFX_subtechnology_unavailable_item_bg"
+			}
+
+			iconType = {
+				name = "picture"
+				position = { x=1 y=2 }
+				spriteType = "GFX_subtech_aa"
+				alwaystransparent = yes
+			}
+		}
+
+
 		instantTextBoxType = {
 			name = "Name"
 			position = { x = 3 y = -1 }
@@ -5475,6 +5543,8 @@ guiTypes = {
 			# contains special_project_specialization
 			name = "special_project_specialization_list"
 		}
+
+		
 
 		iconType = {
 			name = "Icon"
