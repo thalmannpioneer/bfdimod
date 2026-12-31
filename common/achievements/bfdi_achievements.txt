@@ -1,0 +1,243 @@
+unique_id = troubles_in_goiky_2763
+
+goiky_united = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		NOT = { tag = GOI }
+		custom_trigger_tooltip = {
+			tooltip = l_bfdi_achievements_controls_mainland_goiky
+			controls_state = 177
+			controls_state = 167
+			controls_state = 11
+			controls_state = 173
+			controls_state = 174
+			controls_state = 182
+			controls_state = 12
+			controls_state = 186
+			controls_state = 188
+			controls_state = 190
+			controls_state = 195
+			controls_state = 191
+			controls_state = 194
+			controls_state = 199
+			controls_state = 185
+			controls_state = 200
+			controls_state = 189
+			controls_state = 184
+			controls_state = 216
+			controls_state = 232
+			controls_state = 230
+			controls_state = 228
+			controls_state = 225
+			controls_state = 226
+			controls_state = 192
+			controls_state = 231
+			controls_state = 227
+			controls_state = 196
+			controls_state = 215
+			controls_state = 201
+			controls_state = 214
+			controls_state = 210
+			controls_state = 202
+			controls_state = 83
+			controls_state = 90
+			controls_state = 145
+			controls_state = 28
+			controls_state = 203
+			controls_state = 193
+			controls_state = 204
+			controls_state = 207
+			controls_state = 205
+			controls_state = 8
+			controls_state = 206
+			controls_state = 10
+			controls_state = 158
+			controls_state = 82
+			controls_state = 75
+			controls_state = 209
+			controls_state = 89
+			controls_state = 77
+			controls_state = 94
+			controls_state = 85
+			controls_state = 212
+			controls_state = 217
+			controls_state = 218
+			controls_state = 220
+			controls_state = 222
+			controls_state = 224
+			controls_state = 178
+			controls_state = 223
+			controls_state = 221
+			controls_state = 219
+			controls_state = 208
+			controls_state = 211
+			controls_state = 213
+			controls_state = 175
+			controls_state = 183
+			controls_state = 197
+			controls_state = 198
+			controls_state = 14
+			controls_state = 169
+			controls_state = 172
+			controls_state = 33
+			controls_state = 16
+			controls_state = 143
+			controls_state = 15
+			controls_state = 24
+		}
+	}
+}
+
+loadsamoney = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		tag = YFC
+		has_country_leader = {
+			character = YFC_yellow_face
+			ruling_only = yes
+		}
+		custom_trigger_tooltip = {
+			tooltip = l_bfdi_achievements_has_10_million
+			check_variable = {
+				var = money_amount
+				value = 100
+				compare = greater_than_or_equals
+			}
+		}
+	}
+}
+
+secret = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+	}
+	happened = {
+		custom_trigger_tooltip = {
+			tooltip = l_bfdi_achievements_secret
+			tag = LSS
+		}
+	}
+}
+
+to_the_stars = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		tag = GTR
+		custom_trigger_tooltip = {
+			tooltip = l_bfdi_achievements_successful_launch
+			has_country_flag = GTR_space_program_success
+		}
+	}
+}
+
+grassy_revenge = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		tag = SMG
+		owns_state = 169
+	}
+}
+
+break_the_shackles = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		tag = BUN
+		has_cosmetic_tag = BUN_revolt
+		has_war = no
+		custom_trigger_tooltip = {
+			tooltip = l_bfdi_achievements_owns_bunch
+			owns_state = 217
+			owns_state = 218
+			owns_state = 85
+			owns_state = 212
+		}
+	}
+}
+
+ah_seriously = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		NOT = { tag = DAV }
+		owns_state = 166
+	}
+}
+
+molotov_ribbontrope = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	happened = {
+		OR = {
+			AND = {
+				tag = WGF
+				has_non_aggression_pact_with = GGR
+			}
+			AND = {
+				tag = GGR
+				has_non_aggression_pact_with = WGF
+			}
+		}
+	}
+}
+
+yoylecake = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	
+	happened = {
+		tag = GFG
+		has_country_leader = {
+			character = GFG_pillow
+			ruling_only = yes
+		}
+		controls_province = 5212
+		controls_province = 51
+		controls_province = 1267
+		controls_province = 4388
+	}
+}
+
+escape_bankruptcy = {
+	possible = {
+		difficulty > 1
+        has_any_custom_difficulty_setting = no
+        game_rules_allow_achievements = yes
+	}
+	
+	happened = {
+		custom_trigger_tooltip = {
+			tooltip = l_bfdi_achievements_escaped_bankruptcy
+			has_cosmetic_tag = escaped_bankruptcy
+		}
+	}
+}

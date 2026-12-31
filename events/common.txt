@@ -53,6 +53,7 @@ country_event = {
     option = {
         name = common_event.2.a
         remove_ideas = idea_common_bankruptcy
+		set_country_flag = escaped_bankruptcy
     }
 }
 
