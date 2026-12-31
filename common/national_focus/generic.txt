@@ -26,14 +26,28 @@ focus_tree = {
 	initial_show_position = { focus = generic_focus_industry }
 
 	focus = {
-		id = generic_focus_industry
+		id = generic_focus_stabilization
 		x = 5
 		y = 0
+		icon = GFX_focus_generic
+		available = { hidden_trigger = { NOT = { has_global_flag = focus_take_prevention } } }
+		cost = 5
+
+		completion_reward = {
+			#give stability and a bit of political power. if nation's templates are locked, unlock them
+		}
+	}
+
+	focus = {
+		id = generic_focus_industry
+		relative_position_id = generic_focus_stabilization
+		x = 0
+		y = 1
 		icon = GFX_focus_generic_industry_3
 		
 		available = { hidden_trigger = { NOT = { has_global_flag = focus_take_prevention } } }
 		
-		cost = 15
+		cost = 5
 		
 		ai_will_do = {
 			base = 5
@@ -75,13 +89,14 @@ focus_tree = {
 	
 	focus = {
 		id = generic_focus_army
-		x = 5
-		y = 1
+		relative_position_id = generic_focus_stabilization
+		x = 0
+		y = 2
 		icon = GFX_focus_chi_army_reform
 		
 		prerequisite = { focus = generic_focus_industry }
 		
-		cost = 15
+		cost = 5
 		
 		ai_will_do = {
 			base = 5
@@ -142,13 +157,14 @@ focus_tree = {
 	
 	focus = {
 		id = generic_focus_researches
-		x = 5
-		y = 2
+		relative_position_id = generic_focus_stabilization
+		x = 0
+		y = 3
 		icon = GFX_focus_research
 		
 		prerequisite = { focus = generic_focus_army }
 		
-		cost = 15
+		cost = 5
 		
 		ai_will_do = {
 			base = 5
