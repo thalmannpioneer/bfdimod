@@ -53,6 +53,7 @@ units = {
             ship = { name = "HMAS Goiky" pride_of_the_fleet = yes definition = light_cruiser start_experience_factor = 0.25 equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SOS version_name = "Cruiser" } } }
 			ship = { name = "HMAS Plunge I" definition = light_cruiser start_experience_factor = 0.1 equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SOS version_name = "Cruiser" } }	}
             ship = { name = "HMAS Plunge II" definition = light_cruiser start_experience_factor = 0.1 equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SOS version_name = "Cruiser" } }	}
+            ship = { name = "HMAS Casland" definition = light_cruiser start_experience_factor = 0.1 equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SOS version_name = "Cruiser" } }	}
 			ship = { name = "HMAS Pitfalls" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
             ship = { name = "HMAS Snowball" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
             ship = { name = "HMAS Tooth" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
@@ -75,6 +76,12 @@ units = {
             ship = { name = "HMAS Hurtful" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
             ship = { name = "HMAS Nightmare II" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
             ship = { name = "HMAS Glider" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
+            ship = { name = "HMAS Wanno" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
+            ship = { name = "HMAS Digger" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
+            ship = { name = "HMAS Nightmare III" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
+            ship = { name = "HMAS Zeeky Boogy Doog" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
+            ship = { name = "HMAS Van" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
+            ship = { name = "HMAS FIVE E" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOS version_name = "Destroyer" } } }
 		}				
 	}
 }

@@ -44,13 +44,13 @@ units = {
         name = "Royal David Navy"
         naval_base = 11899 # East Davidland 11861 as backup
         task_force = {
-            name = "David Fleet"
+            name = "David Fleet I"
             location = 11899 # East Davidland 11861 as backup
 
-            ship = { name = "HMAS Davidland" pride_of_the_fleet = yes definition = battleship start_experience_factor = 0.25 equipment = { ship_hull_heavy_1 = { amount = 1 owner = DAV version_name = "Big Placeholder Class" } } }
-            ship = { name = "HMAS Entown" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = DAV version_name = "IV Fracturam Second Edition" } } }
-            ship = { name = "HMAS Longbridge" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = DAV version_name = "IV Fracturam Second Edition" } } }
-            ship = { name = "HMAS Quane" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = DAV version_name = "IV Fracturam Second Edition" } } }
+            ship = { name = "HMAS Davidland" pride_of_the_fleet = yes definition = battleship start_experience_factor = 0.35 equipment = { ship_hull_heavy_1 = { amount = 1 owner = DAV version_name = "Davidland Class" } } }
+            ship = { name = "HMAS Davidland II" definition = battleship start_experience_factor = 0.15 equipment = { ship_hull_heavy_1 = { amount = 1 owner = DAV version_name = "Davidland Class" } } }
+            ship = { name = "HMAS Entown" definition = destroyer start_experience_factor = 0.05 equipment = { ship_hull_light_2 = { amount = 1 owner = DAV version_name = "IV Fracturam Second Edition" } } }
+            ship = { name = "HMAS Longbridge" definition = destroyer start_experience_factor = 0.05 equipment = { ship_hull_light_2 = { amount = 1 owner = DAV version_name = "IV Fracturam Second Edition" } } }
             ship = { name = "HMAS Apalla" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
             ship = { name = "HMAS Erdinia" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
             ship = { name = "HMAS Wicontra" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
@@ -59,6 +59,22 @@ units = {
             ship = { name = "HMAS Compoño" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
             ship = { name = "HMAS Naryn" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
             ship = { name = "HMAS Seesea" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+        }
+
+        task_force = {
+            name = "David Fleet II"
+            location = 4391
+
+            ship = { name = "HMAS Davidland III" definition = battleship start_experience_factor = 0.15 equipment = { ship_hull_heavy_1 = { amount = 1 owner = DAV version_name = "Davidland Class" } } }
+            ship = { name = "HMAS Quane" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = DAV version_name = "IV Fracturam Second Edition" } } }
+            ship = { name = "HMAS Pácala" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS Shimmer" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS Seriously" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS D-man" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS Ruiz" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS Sunset" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS NazzBliss" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
+            ship = { name = "HMAS Durability" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DAV version_name = "IV Fracturam First Edition" } } }
         }
     }
 

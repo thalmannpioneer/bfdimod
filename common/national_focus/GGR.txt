@@ -1214,7 +1214,7 @@ focus_tree = {
 			modifier = {
 				add = 10
 				num_divisions > 17
-				has_equipment = {infantry_equipment > 1500} #Have an alright stockpile before attacking
+				has_equipment = {infantry_equipment > 2500} #Have an alright stockpile before attacking
 			}
 			modifier = {
 				add = 10

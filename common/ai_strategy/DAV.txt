@@ -10,6 +10,7 @@ DAV_stop_invade = {
 	}
 	enable = {
 		longest_war_length < 8
+		has_civil_war = no
 	}
 	abort_when_not_enabled = yes
 
@@ -38,7 +39,6 @@ DAV_invade_TBT = {
 	enable = {
 		has_war_with = TBT
 		longest_war_length > 8
-		has_civil_war = no
 	}
 	abort_when_not_enabled = yes
 
@@ -91,7 +91,6 @@ DAV_invade_WGF = {
 	enable = {
 		has_war_with = WGF
 		longest_war_length > 8
-		has_civil_war = no
 	}
 	abort_when_not_enabled = yes
 
@@ -134,48 +133,6 @@ DAV_invade_WGF = {
 	ai_strategy = {
 		type = naval_invasion_dominance_weight
 		value = 50
-	}
-}
-
-DAV_invade_DAV = {
-    #...
-	allowed = {
-		original_tag = DAV
-	}
-	enable = {
-		has_civil_war = yes
-	}
-	abort_when_not_enabled = yes
-
-	ai_strategy = {
-		type = ignore_army_incompetence
-		value = 25
-	}
-	ai_strategy = {
-		type = garrison
-		value = -25
-	}
-
-	ai_strategy = {
-		type = research_weight_factor
-		id = mtg_landing_craft
-		value = 2000
-	}
-
-	ai_strategy = {
-		type = area_priority
-		id = goiky_navy
-		value = 2000
-	}
-
-	ai_strategy = {
-		type = naval_invasion_focus
-		value = 2000
-	}
-
-	ai_strategy = {
-		type = naval_invasion_dominance_weight
-		value = 2000
 	}
 }
 

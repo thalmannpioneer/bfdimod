@@ -226,6 +226,90 @@ music = {
     }
 }
 
+music = {
+    song = "movement_proposition_MMCT" #Early war
+    chance = {
+        base = 1
+        modifier = { factor = 1.5 has_war = yes }
+        modifier = { factor = 0 has_war = no }
+        modifier = { factor = 2 longest_war_length < 6 }
+    }
+}
+
+music = {
+    song = "the_cannery_MMCT" #War
+    chance = {
+        base = 1
+        modifier = { factor = 1.5 has_war = yes }
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "hitman_MMCT" #High surrender for either
+    chance = {
+        base = 1
+        modifier = { factor = 1 has_war = yes }  
+        modifier = { factor = 2 all_enemy_country = {surrender_progress > 0.65}}
+        modifier = { factor = 2 surrender_progress > 0.65}
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "alchemists_tower_MMCT" #high tension for early war
+    chance = {
+        base = 1
+        modifier = { factor = 1.2 has_war = yes }
+        modifier = { factor = 2 longest_war_length < 6 }
+        modifier = { factor = 0 threat < 0.15 }
+        modifier = { factor = 1.1 threat > 0.25 }
+        modifier = { factor = 2 threat > 0.5 }
+    }
+}
+
+music = {
+    song = "killers_MMCT" #some surrender progress
+    chance = {
+        base = 1
+        modifier = { factor = 1.2 has_war = yes }
+        modifier = { factor = 1.5 surrender_progress > 0}
+        modifier = { factor = 1.5 surrender_progress > 0.25}
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "rising_MMCT" #long war
+    chance = {
+        base = 1
+        modifier = { factor = 1.2 has_war = yes }
+        modifier = { factor = 1.5 longest_war_length > 12 }
+        modifier = { factor = 2 longest_war_length > 24 }
+        modifier = { factor = 1.1 threat > 0.25 }
+    }
+}
+
+music = {
+    song = "black_vortex_MMCT" #early war
+    chance = {
+        base = 1
+        modifier = { factor = 1.2 has_war = yes }
+        modifier = { factor = 2 longest_war_length < 6 }
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "volatile_reaction_MMCT" #early war/war
+    chance = {
+        base = 1
+        modifier = { factor = 1.5 has_war = yes }
+        modifier = { factor = 2 longest_war_length < 6 }
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
 #YOYLECAKE Michael
 
 music = {

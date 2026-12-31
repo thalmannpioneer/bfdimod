@@ -37,7 +37,7 @@ decisions_BFDI_postdemo = {
 		days_remove = 56
 		days_re_enable = 100
 		modifier = {
-			ai_desired_divisions_factor = 1
+			ai_desired_divisions_factor = 2
 			weekly_manpower = 5000
 			war_support_weekly = 0.02
 		}
@@ -52,7 +52,15 @@ decisions_BFDI_postdemo = {
 				add_manpower = 10000
 				add_equipment_to_stockpile = {
 					type = infantry_equipment
-					amount = 1500
+					amount = 2000
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 250
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 250
 				}
 			}
 		}
@@ -177,12 +185,20 @@ decisions_BFDI_postdemo = {
 				FROM = {surrender_progress > 0.5}
 			}
 			modifier = {
+				add = -100
+				is_puppet = yes
+			}
+			modifier = {
 				add = -40
 				has_manpower < 10000
 			}
 			modifier = {
 				add = -25
 				has_guaranteed = FROM
+			}
+			modifier = {
+				add = -30
+				date < 2018.1.01
 			}
 			modifier = {
 				add = -40
@@ -230,6 +246,7 @@ decisions_BFDI_postdemo = {
 				limit = {is_ai = yes}
 				random = {
 					chance = 35
+					add_threat = 3.5 
 					declare_war_on = {
 						target = FROM
 						type = annex_everything
@@ -237,6 +254,7 @@ decisions_BFDI_postdemo = {
 				}
 			}
 			ELSE = {
+				add_threat = 3.5
 				declare_war_on = {
 					target = FROM
 					type = annex_everything

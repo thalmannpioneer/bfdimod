@@ -7,6 +7,14 @@ characters = {
 			desc = DAV_king_david_desc
 		}
 	}
+	DAV_true_king_david = {
+		name = DAV_true_king_david
+		portraits = { civilian = { large = GFX_DAV_king_david_fake } }
+		country_leader = {
+			ideology = emperor_fascism
+			desc = DAV_true_king_david_desc
+		}
+	}
 	DAV_lewis = {
 		name = DAV_lewis
 		portraits = { 

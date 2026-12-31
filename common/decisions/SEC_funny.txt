@@ -31,6 +31,7 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 
 			start_border_war = {
 				change_state_after_war = no
+				army_experience = 10
 				attacker = {
 					state = 187
 					num_provinces = 2
@@ -77,7 +78,11 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 		days_re_enable = 120
 
 		remove_effect = {
-			add_manpower = 6000
+			add_manpower = 6500
+			add_equipment_to_stockpile = {
+                type = infantry_equipment_old_0
+                amount = 1500
+            }
 			hidden_effect = {
 				NRR = {add_manpower = 2000}
 			}

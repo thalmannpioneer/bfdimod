@@ -101,11 +101,7 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             limit = {tag = DAV}
             add_popularity = {
                 ideology = fascism
-                popularity = -0.5
-            }
-            add_popularity = {
-                ideology = communism
-                popularity = -0.5
+                popularity = -1
             }
             capital_scope = {
                 create_unit = {
@@ -143,10 +139,6 @@ country_event = { #For my civilwar bullshit nonsense that I make at 2am
             }
         }
         ELSE = {
-            add_popularity = {
-                ideology = fascism
-                popularity = 0.51
-            }
             add_offsite_building = { type = arms_factory level = 1 }
             add_stability = -0.5
             add_war_support = 1
@@ -236,10 +228,10 @@ country_event = {
 
         start_civil_war = {
 
-            ideology = communism
+            ideology = fascism
             size = 0.5
             capital = 148
-            navy_ratio = 0.1
+            navy_ratio = 0.6
             states = {
                 148 137 140 135 136
             }

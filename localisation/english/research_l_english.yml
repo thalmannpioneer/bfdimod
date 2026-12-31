@@ -657,13 +657,23 @@
  excavation_tech: "Excavation Technologies"
  electronic_mechanical_engineering: "Electronic Mechanical Engineering"
  electronic_mechanical_engineering_desc: "We live in an age when electrical machines can no longer only warm and light us, but help us think and communicate. Electronics will be key to military intelligence in the coming century."
+
+ radio_1: "Radio I" #BFDI
+ radio_1_desc: "Radio placeholder" #BFDI
+ radio_2: "Radio II" #BFDI
+ radio_2_desc: "Radio placeholder" #BFDI
+ radio_3: "Radio III" #BFDI
+ radio_3_desc: "Radio placeholder" #BFDI
+ radio_4: "Radio IV" #BFDI
+ radio_4_desc: "Radio placeholder" #BFDI
+
  radio: "Radio"
  radio_desc: "Adopting the inventions of amateur radio operators and extending the use of FM radio will reduce radio interference and allow us to find new uses for radio technology."
  improved_radio: "Improved Radio"
  improved_radio_desc: "Improvements in signal strength has allowed Radios to be broadcasted further than before."
-
  advanced_radio: "Advanced Radio"
  advanced_radio_desc: "Advancements in Radio technology has increased the range of radios, and even made some of them small enough to be carried. Some call it the Walkie-Talkie"
+
  radio_detection: "Radar"
  radio_detection_sp_2_tt: "$coordination_bonus$: §G+2%§!\n$MODIFIER_STATIC_ANTI_AIR_HIT_CHANCE_FACTOR$: §G+20%§!"
  radio_detection_desc: "The development of RADAR, Radio Detection and Ranging, allows using radio waves to detect physical objects. Research is highly secretive, considering the impact these inventions could have on locating units."
@@ -678,6 +688,9 @@
  phased_array_desc: "Unlike traditional radar that relies on mechanical rotation phased arrays use electronics to steer the beam, allowing it to perform multiple functions simultaneously, such as tracking multiple targets."
  monopulse_radar: "Monopulse Radar"
  monopulse_radar_desc: "With Monopulse Radar we can determine the direction of a target by comparing signals from several antennas, improving detection."
+ modern_radar: "Modern Rader" #BFDI
+ modern_radar_desc: "rader placeholder" #BFDI
+
  mechanical_computing: "Mechanical Computing"
  mechanical_computing_desc: "Constructing machines capable of advanced differential analysis will radically change what sort of machine-assisted calculations can be made."
  computing_machine: "Computing Machine"
@@ -686,6 +699,39 @@
  improved_computing_machine_desc: "Electronic digital computers can now be made which are programmable. Although still expensive and large, these machines allow for intelligence analysis far beyond human capacity."
  advanced_computing_machine: "Advanced Computing Machine"
  advanced_computing_machine_desc: "Beginning to work on computers capable of storing programs and making use of transistors will put us on the path to a Digital Revolution where these machines may be used in nearly any field."
+
+ computing_1: "Computing I" #BFDI
+ computing_1_desc: "beep boop placeholder" #BFDI
+ computing_2: "Computing II" #BFDI
+ computing_2_desc: "beep boop placeholder" #BFDI
+ computing_3: "Computing III" #BFDI
+ computing_3_desc: "beep boop placeholder" #BFDI
+ computing_4: "Computing IV" #BFDI
+ computing_4_desc: "beep boop placeholder" #BFDI
+ computing_5: "Computing V" #BFDI
+ computing_5_desc: "beep boop placeholder" #BFDI
+ computing_6: "Computing VI" #BFDI
+ computing_6_desc: "beep boop placeholder" #BFDI
+
+ basic_fortification_tech: "Basic Fortification"
+ basic_fortification_tech_desc: "By using stronger materials and metal reinforcements within the structures, we can construct larger fortifications without having to worry about them collapsing."
+ land_fort_tech_1: "Land Forts I" #BFDI
+ land_fort_tech_1_desc: "By making better use of the land surrounding our fortifications, and incorporating new technology to boot, we can strengthen our existing structures and expand them even further."
+ land_fort_tech_2: "Land Forts II" #BFDI
+ land_fort_tech_2_desc: "By learning from past mistakes and reinforcing not only the structure itself, but also its base foundations, we will be able to construct much larger fortifications, that will be able to hold off even the most seasoned enemies."
+ land_fort_tech_3: "Land Forts III" #BFDI
+ land_fort_tech_3_desc: "fortnite placeholder" #BFDI
+ land_fort_tech_4: "Land Forts IV" #BFDI
+ land_fort_tech_4_desc: "fortnite placeholder" #BFDI
+ coastal_fort_tech_1: "Coastal Fortifications I" #BFDI
+ coastal_fort_tech_1_desc: "By making better use of the land surrounding our coastal fortifications, and incorporating new technology to boot, we can strengthen our existing structures and expand them even further." #BFDI
+ coastal_fort_tech_2: "Coastal Fortifications II" #BFDI
+ coastal_fort_tech_2_desc: "By building our bunkers and fortifications further into the cliff-sides and hills, we can construct even larger complexes that have the ability to repel even the greatest of naval invasion forces." #BFDI
+ coastal_fort_tech_3: "Coastal Fortifications III" #BFDI
+ coastal_fort_tech_3_desc: "D day fort" #BFDI
+ coastal_fort_tech_4: "Coastal Fortifications IV" #BFDI
+ coastal_fort_tech_4_desc: "D day fort" #BFDI
+
  basic_encryption: "Encryption - Polyalphabetical Ciphers"
  basic_encryption_desc: "With new methods of communication comes new risks for interception. Rotor cipher machines can be used to allow for rapid, complex encryption."
  improved_encryption: "Encryption - Cyclic Permutations"
@@ -1497,17 +1543,6 @@
  mio_cat_tech_all_motorized_mechanized: "All Motorized and Mechanized Technologies"
  militia_tech: "Militias"
  TOA_jungle_pioneers_support_tech: "Jungle Pioneers"
-
- basic_fortification_tech: "Basic Fortification"
- basic_fortification_tech_desc: "By using stronger materials and metal reinforcements within the structures, we can construct larger fortifications without having to worry about them collapsing."
- land_fort_tech_1: "Improved Land Forts"
- land_fort_tech_1_desc: "By making better use of the land surrounding our fortifications, and incorporating new technology to boot, we can strengthen our existing structures and expand them even further."
- land_fort_tech_2: "Advanced Land Forts"
- land_fort_tech_2_desc: "By learning from past mistakes and reinforcing not only the structure itself, but also its base foundations, we will be able to construct much larger fortifications, that will be able to hold off even the most seasoned enemies."
- coastal_fort_tech_1: "Improved Coastal Fortifications"
- coastal_fort_tech_1_desc: "By making better use of the land surrounding our coastal fortifications, and incorporating new technology to boot, we can strengthen our existing structures and expand them even further."
- coastal_fort_tech_2: "Advanced Coastal Fortifications"
- coastal_fort_tech_2_desc: "By building our bunkers and fortifications further into the cliff-sides and hills, we can construct even larger complexes that have the ability to repel even the greatest of naval invasion forces."
 
  sp_rockets_improved_guidance: "Improved Guidance"
  sp_rockets_improved_guidance_desc: "Better guidance systems for rockets, will allow us to send our flying bombs further, making them an even bigger threat to our enemies. By improving the guidance systems for smaller rockets, our rocket artillery will be able to improve their aim as well."
