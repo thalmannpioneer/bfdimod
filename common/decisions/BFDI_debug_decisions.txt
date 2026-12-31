@@ -127,28 +127,17 @@ decisions_BFDI_debug = {
             hidden_effect = {
                 add_timed_idea = {
                     idea = idea_debug_battle_royale
-                    days = 600
-                }
-                GOI = {
-                    create_faction = "United Goiky"
+                    days = 360
                 }
                 every_other_country = {
-                    country_lock_all_division_template = no
-                    limit = {
-                        NOT = {
-                            tag = EMP
-                            tag = GOI
-                            has_war = yes
-                            is_in_faction = yes
-                        }
-                    }
-                    set_major = yes
-                    GOI = {
-                        add_to_faction = PREV
-                    }
                     declare_war_on = {
                         target = ROOT
                         type = annex_everything
+                    }
+                    country_lock_all_division_template = no
+                    set_major = yes
+                    set_rule = {
+                        can_create_factions = yes
                     }
                 }
                 GOI = {leave_faction = yes}

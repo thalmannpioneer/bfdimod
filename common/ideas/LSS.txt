@@ -7,19 +7,19 @@ ideas = {
 				conscription = -0.05
 				max_command_power = 100
 				land_mastery_gain_factor = 0.5
-				army_org = 20
-				army_morale_factor = 0.5
-				initiative_factor = 0.5
+				army_org = 15
+				army_morale_factor = 0.35
+				initiative_factor = 0.35
 				experience_loss_factor = -0.75
 				recon_factor = 0.4
 				required_garrison_factor = -0.85
 				army_fuel_capacity_factor = 1
-				army_strength_factor = 0.25
-				army_attack_factor = 0.2
-				army_defence_factor  = 0.5
+				army_strength_factor = 0.15
+				army_attack_factor = 0.05
+				army_defence_factor  = 0.35
 				army_attack_speed_factor = 0.15
 				ai_focus_aggressive_factor = 5
-				casualty_trickleback = 0.5
+				casualty_trickleback = 0.4
 				land_night_attack = 0.65
 			}
 		}
