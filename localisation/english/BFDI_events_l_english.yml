@@ -2053,12 +2053,15 @@
  
  bfdinews.3.t: "Battle for Socialism"
  bfdinews.3.desc: "'Battle for Socialism' is an object show that was recently launched at the NGRF Captial for the purpose of propaganda work with the population. Unlike BFDI, this show promotes the ideas of cooperation, the participants do not compete with each other, but, on the contrary, cooperate in order to achieve the goal and resist the reactionaries."
- bfdinews.3.a: "Interesting."
+ bfdinews.3.a: "Another kind of battle?"
+ bfdinews.3.b: "They shall see our progress!"
+ bfdinews.3.c: "Disgusting..."
  
  bfdinews.4.t: "Revolutionary Manifesto"
  bfdinews.4.desc: "In the new work 'Revolutionary Manifesto', the ideologists of the North Goiky Revolutionary Front announced the 'inevitable export of the revolution and its spread to the whole of Goiky'. Neighboring NGRF regimes have already regarded this as a threat and are preparing their militias."
  bfdinews.4.a: "Firey has come far."
  bfdinews.4.b: "Reactionaries tremble in fear!"
+ bfdinews.4.c: "Mobilize Everything!"
  
  bfdinews.5.t: "North Goiky expedition!"
  bfdinews.5.desc: "Good morning, dear listeners! Interesting news came from North-Goikyland: A group of pioneering expeditioners of two hundred objects set sail from there and went to North Goiky straight across the canal. Their goal is to explore the coastal regions of the continent. That's all we know for now, but we'll keep an eye on this interesting research."
@@ -2067,14 +2070,23 @@
  bfdinews.6.t: "Proclamation of a Socialist Republic"
  bfdinews.6.desc: "Important News: A few weeks after the defeat of the Military District and after the Red Army had established control over the Cary Peninsula, Firey announced the creation of the Goiky Socialist Republic. This is a new page in the history of Northern Goiky and a new stage in the advancement of the 'all-goikean revolution'. Will the new republic fail or will it successfully spread its influence throughout the continent?"
  bfdinews.6.a: "To the future."
+ bfdinews.6.b: "Concerning..."
+ bfdinews.6.c: "Coiny?"
+ bfdinews.6.d: "We must prepare!"
  
  bfdinews.7.t: "Collapse of the Snowy Plateau!"
  bfdinews.7.desc: "Interesting news came from the Snowy Plains: The local dictatorship couldn't withstand the blows of the resistance and collapsed into fragments and self-proclaimed governments. Most likely, this will entail a serious blow to the entire cultural and national identity of the Snowy Plateau objects. In any case, our editors continue to follow developments."
  bfdinews.7.a: "Dark times."
+ bfdinews.7.b: "Great Victory."
+ bfdinews.7.c: "Money to be made..."
+ bfdinews.7.d: "All is not yet lost!"
  
  bfdinews.8.t: "Invasion of the Snowy Forest!"
  bfdinews.8.desc: "The atmosphere in the Snowy Plateau had been heating up for several years, and now: the Reich Army crossed the border of the Snowy Forest with the aim of clearing it of Anarchists. So far the details are not clear, but most likely the war will be difficult and prolonged for both sides."
  bfdinews.8.a: "Freedom and Order collide."
+ bfdinews.8.b: "Cursh the Invaders!"
+ bfdinews.8.c: "Cursh the Anarchists!"
+ bfdinews.8.c: "Hope they shall win..."
  
  bfdinews.9.t: "The anarchists of the Snowy Plateau are defeated!"
  bfdinews.9.desc: "Breaking news: The Reich's armed forces have recently completed clearing the Snowy Forest of anarchist forces, and although they still have combat-ready units, they are unlikely to ever be able to recover. Although the anarchist objects claim they will continue to resist for many years to come, they have been defeated for now."
@@ -2092,8 +2104,9 @@
  
  bfdinews.11.t: "Proclamation of the Goiky Republic!"
  bfdinews.11.desc: "A few hours ago, in Casland, the cabinet head approved the constitution of the Goiky Republic. The interim government has been in crisis for a long time, but it appears to be coming to an end and stability is once again being established in the center of Goiky. But for now, nothing else can be said. We will monitor developments."
- bfdinews.11.a: "Long live united Goiky!"
+ bfdinews.11.a: "Long live a united Goiky!"
  bfdinews.11.b: "Stability comes to Casland."
+ bfdinews.11.c: "Unfortunate outcome."
  
  bfdinews.12.t: "Collapse of the provisional government!"
  bfdinews.12.desc: "Disturbing news comes from Casland. As a result of the conflict in the cabinet, the congress of objects of the Transitional Government of Goiky collapsed and ceased its work, and the outskirts of the state were occupied by military formations of factions. This is likely the end of the short-lived truce between the parties."
@@ -2108,6 +2121,7 @@
  bfdinews.14.desc: "News from Casland: Yesterday the building of the Recommended Characters Council caught fire. The government cabinet immediately blamed the Toilers Front cell for the arson, and a member of the local Communist Party with a party card was detained on the spot. The investigation is ongoing and we will monitor developments."
  bfdinews.14.a: "Provocation!"
  bfdinews.14.b: "We'll see."
+ bfdinews.14.c: "All according to plan."
  
  bfdinews.15.t: "Civil war hits Casland"
  bfdinews.15.desc: "According to several eyewitness reports, the Provisional Government, which resided over the capital of Old Goiky, Casland, has all but retreated from the area. Its many factions have broken off, declaring their own separate, sovereign states, all claiming to be the true successor to Old Goiky. Additionally, these factions have declared states of war, though, violence between the factions had been going on since the assassination of Clock. It's hard to say what the outcome of this situation may be, but what we do know is that Casland, and the surrounding areas, are not safe. We predict large refugee populations migrating to nearby states, and urge all of Goiky to aid these groups as they see fit."
@@ -2165,6 +2179,8 @@
  bfdinews.25.t: "Declaration of the Greeny Plains Federation!"
  bfdinews.25.desc: "This morning our correspondent from Casland brought the important news about the results of the Democratic Congress: the governments of Greenport and Casland are uniting into an equal democratic union! This significantly changes the balance of power in the entire region, and perhaps the Federation will spread to other countries."
  bfdinews.25.a: "Objects are united, again."
+ bfdinews.25.b: "Still a flawed system."
+ bfdinews.25.c: "Goiky will be united!"
 
  bfdinews.26.t: "Conflict in the South!"
  bfdinews.26.desc: "Reports have flooded in that forces under the Yellow Face Corporation have crossed the de facto border between themselves and Eraser's Bunch and entered the lands controlled by the bandits! A correspondent from the corporation has reported that \"the socialist bandits\" will be removed from the lands in \"ideological clensing operations\" in the interests of \"international capital.\" We are also getting reports that the Numismatian Senate has began debating on whether or not they should get involved. For now, it's unclear who will win, but it is believed that the unorganized bandits will end up lyosing in a protracted war; if they move swiftly, however, the bandits have the chance to gain the upper hand."
@@ -2194,6 +2210,7 @@
  bfdinews.31.t: "Meteorite In Goiky!"
  bfdinews.31.desc: "Last night, a bright white comet was spotted over the Greeny Plains, which, according to eyewitnesses, landed somewhere near the city of Announcergrad. As far as we know, no one was injured, but the shockwave damaged some local infrastructure. The composition and origins of the meteorite are both still unknown, though rumors suggest it consists of a very rare material. We will continue to follow the events surrounding this incident."
  bfdinews.31.a: "The Symbol of Hope."
+ bfdinews.31.b: "Investegate it!"
 
  bfdinews.32.t: "Testing of the New Bomb!"
  bfdinews.32.desc: "Breaking news is coming in from all over the Greeny Plains: it appears the government of the \"Technocratic Republic\" has tested a new type of weapon. The blast wave reached the borders of Casland, and the flash in the sky was visible even from Centrogoiky. If this is truly a new type of weapon, it will turn the entire situation in Goiky upside down: a bomb of such power would likely be capable of wiping out entire cities!\nOur editorial team is very concerned about such news and will continue to monitor developments."

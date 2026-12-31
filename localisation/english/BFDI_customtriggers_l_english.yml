@@ -47,12 +47,17 @@
  decision_cost_ie_500_pp_50_blocked: "£infantry_equipment_text_icon §R500§!  £pol_power  §R50§!"
  decision_cost_ie_200_pp_20: "£infantry_equipment_text_icon §Y200§!  £pol_power  §Y20§!"
  decision_cost_ie_200_pp_20_blocked: "£infantry_equipment_text_icon §R200§!  £pol_power  §R20§!"
+
  decision_cost_ie_2000: "£infantry_equipment_text_icon §Y2000§!"
  decision_cost_ie_2000_blocked: "£infantry_equipment_text_icon §R2000§!"
  decision_cost_ie_1000: "£infantry_equipment_text_icon §Y1000§!"
  decision_cost_ie_1000_blocked: "£infantry_equipment_text_icon §R1000§!"
+ decision_cost_ie_400: "£infantry_equipment_text_icon §Y400§!"
+ decision_cost_ie_400_blocked: "£infantry_equipment_text_icon §R400§!"
  decision_cost_ie_200: "£infantry_equipment_text_icon §Y200§!"
  decision_cost_ie_200_blocked: "£infantry_equipment_text_icon §R200§!"
+
+
  decisions_cost_mp_250: "£manpower_texticon §Y250§!"
  decisions_cost_mp_250_blocked: "£manpower_texticon §R250§!"
  decisions_cost_mp_1000: "£manpower_texticon §Y1000§!"

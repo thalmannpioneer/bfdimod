@@ -35,6 +35,11 @@ categories =  {
 		ai_terrain_importance_factor = 5.0
 		match_value = 5
 		sound_type = forest
+		buildings_max_level = {
+			bunker = 3
+			coastal_bunker = 5
+		}
+
 
 		units = {
 			attack = -0.15
@@ -57,6 +62,11 @@ categories =  {
 		ai_terrain_importance_factor = 3.0
 		match_value = 2
 		sound_type = desert
+		buildings_max_level = {
+			bunker = 4
+			coastal_bunker = 5
+		}
+
 
 		units = {
 			attack = -0.25
@@ -79,6 +89,11 @@ categories =  {
 		ai_terrain_importance_factor = 10.0
 		match_value = 10
 		sound_type = desert
+		buildings_max_level = {
+			bunker = 3
+			coastal_bunker = 5
+		}
+
 
 		units = {
 			attack = -0.5
@@ -100,6 +115,12 @@ categories =  {
 		combat_support_width = 35
 		match_value = 0.5
 		sound_type = plains
+
+		buildings_max_level = {
+			bunker = 4
+			coastal_bunker = 5
+		}
+
 	}
 	
 	urban = {
@@ -110,6 +131,11 @@ categories =  {
 		combat_support_width = 40
 		match_value = 4
 		sound_type = plains
+
+		buildings_max_level = {
+			bunker = 4
+			coastal_bunker = 5
+		}
 
 		units = {
 			attack = -0.3
@@ -132,6 +158,11 @@ categories =  {
 		ai_terrain_importance_factor = 6.0
 		match_value = 6
 		sound_type = forest
+
+		buildings_max_level = {
+			bunker = 2
+			coastal_bunker = 5
+		}
 
 		units = {
 			attack = -0.3
@@ -158,6 +189,11 @@ categories =  {
 		match_value = 8
 		sound_type = forest
 
+		buildings_max_level = {
+			bunker = 2
+			coastal_bunker = 5
+		}
+
 		units = {
 			attack = -0.4
 			#movement = -0.4
@@ -180,6 +216,11 @@ categories =  {
 		match_value = 8
 		sound_type = desert
 		
+		buildings_max_level = {
+			bunker = 3
+			coastal_bunker = 5
+		}
+
 		sickness_chance = 1.0
 		
 		supply_flow_penalty_factor = 0.14

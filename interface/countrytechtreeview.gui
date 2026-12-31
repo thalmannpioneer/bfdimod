@@ -608,7 +608,7 @@ guiTypes = {
 				format = "LEFT"
 			}
 			gridboxtype = {
-				name = "radio_tree"
+				name = "radio_1_tree"
 				position = { x= 100 y=300 }
 				slotsize = { width=70 height= 70 }
 				format = "LEFT"
@@ -3727,32 +3727,6 @@ guiTypes = {
 					Orientation = "UPPER_LEFT"
 				}
 
-#				instantTextBoxType = {
-#					name = "wonderweapon_year3"
-#					position = { x = 0 y = 260 }
-#					textureFile = ""
-#					font = "hoi_36header"
-#					borderSize = {x = 0 y = 4}
-#					text = "1935"
-#					maxWidth = 130
-#					maxHeight = 32
-#					format = left
-#					Orientation = "UPPER_LEFT"
-#				}
-
-#				instantTextBoxType = {
-#					name = "wonderweapon_year4"
-#					position = { x = 0 y = 380 }
-#					textureFile = ""
-#					font = "hoi_36header"
-#					borderSize = {x = 0 y = 4}
-#					text = "2012"
-#					maxWidth = 130
-#					maxHeight = 32
-#					format = left
-#					Orientation = "UPPER_LEFT"
-#				}
-
 				instantTextBoxType = {
 					name = "wonderweapon_year5"
 					position = { x = -20 y = 500 }
@@ -3772,7 +3746,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2015"
+					text = "2016"
 					maxWidth = 130
 					maxHeight = 32
 					format = left
@@ -3785,7 +3759,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2016"
+					text = "2018"
 					maxWidth = 130
 					maxHeight = 32
 					format = left
@@ -3798,7 +3772,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2017"
+					text = "2020"
 					maxWidth = 130
 					maxHeight = 32
 					format = left
@@ -3811,7 +3785,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2018"
+					text = "2022"
 					maxWidth = 130
 					maxHeight = 32
 					format = left
@@ -3824,7 +3798,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2019"
+					text = "2024"
 					maxWidth = 130
 					maxHeight = 32
 					format = left
@@ -3837,7 +3811,7 @@ guiTypes = {
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2020"
+					text = "2026"
 					maxWidth = 130
 					maxHeight = 32
 					format = left
@@ -3846,11 +3820,24 @@ guiTypes = {
 
 				instantTextBoxType = {
 					name = "wonderweapon_year12"
-					position = { x = 0 y = 1340 }
+					position = { x = -20 y = 1340 }
 					textureFile = ""
 					font = "hoi_36header"
 					borderSize = {x = 0 y = 4}
-					text = "2021"
+					text = "2028"
+					maxWidth = 130
+					maxHeight = 32
+					format = left
+					Orientation = "UPPER_LEFT"
+				}
+
+				instantTextBoxType = {
+					name = "wonderweapon_year13"
+					position = { x = -20 y = 1480 }
+					textureFile = ""
+					font = "hoi_36header"
+					borderSize = {x = 0 y = 4}
+					text = "2030"
 					maxWidth = 130
 					maxHeight = 32
 					format = left

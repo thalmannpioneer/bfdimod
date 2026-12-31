@@ -167,7 +167,7 @@ decision_GGR_anarcists_category = {
 			modifier = {
 				add = 30
 				has_equipment = {
-					infantry_equipment > 1000
+					infantry_equipment > 650
 				}
 			}
 		}
@@ -187,15 +187,15 @@ decision_GGR_anarcists_category = {
         days_re_enable = 10
         custom_cost_trigger = {
 			has_equipment = {
-				infantry_equipment > 499
+				infantry_equipment > 399
 			}
 		}
-		custom_cost_text = decision_cost_ie_500
+		custom_cost_text = decision_cost_ie_400
         complete_effect = {
             hidden_effect = {
                 add_equipment_to_stockpile = {
 					type = infantry_equipment
-					amount = -500
+					amount = -400
 				}
             }
 		}
@@ -493,7 +493,7 @@ decision_GGR_anarcists_category = {
 			modifier = {
 				add = 30
 				has_equipment = {
-					infantry_equipment > 1000
+					infantry_equipment > 650
 				}
 			}
 		}
@@ -513,15 +513,15 @@ decision_GGR_anarcists_category = {
         days_re_enable = 10
         custom_cost_trigger = {
 			has_equipment = {
-				infantry_equipment > 499
+				infantry_equipment > 399
 			}
 		}
-		custom_cost_text = decision_cost_ie_500
+		custom_cost_text = decision_cost_ie_400
         complete_effect = {
             hidden_effect = {
                 add_equipment_to_stockpile = {
 					type = infantry_equipment
-					amount = -500
+					amount = -400
 				}
             }
 		}
@@ -819,7 +819,7 @@ decision_GGR_anarcists_category = {
 			modifier = {
 				add = 30
 				has_equipment = {
-					infantry_equipment > 1000
+					infantry_equipment > 650
 				}
 			}
 		}
@@ -839,15 +839,15 @@ decision_GGR_anarcists_category = {
         days_re_enable = 10
         custom_cost_trigger = {
 			has_equipment = {
-				infantry_equipment > 499
+				infantry_equipment > 399
 			}
 		}
-		custom_cost_text = decision_cost_ie_500
+		custom_cost_text = decision_cost_ie_400
 		complete_effect = {
             hidden_effect = {
                 add_equipment_to_stockpile = {
 					type = infantry_equipment
-					amount = -500
+					amount = -400
 				}
             }
 		}
@@ -1145,7 +1145,7 @@ decision_GGR_anarcists_category = {
 			modifier = {
 				add = 30
 				has_equipment = {
-					infantry_equipment > 1000
+					infantry_equipment > 650
 				}
 			}
 		}
@@ -1165,15 +1165,15 @@ decision_GGR_anarcists_category = {
         days_re_enable = 10
         custom_cost_trigger = {
 			has_equipment = {
-				infantry_equipment > 499
+				infantry_equipment > 399
 			}
 		}
-		custom_cost_text = decision_cost_ie_500
+		custom_cost_text = decision_cost_ie_400
         complete_effect = {
             hidden_effect = {
                 add_equipment_to_stockpile = {
 					type = infantry_equipment
-					amount = -500
+					amount = -400
 				}
             }
 		}

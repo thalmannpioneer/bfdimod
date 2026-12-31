@@ -16,14 +16,14 @@ technologies = {
 	electronic_mechanical_engineering = {
 
 		# small boost to research speed
-		research_speed_factor = 0.03
+		research_speed_factor = 0.05
 		
 		path = {
-			leads_to_tech = radio 
+			leads_to_tech = radio_1 
 			research_cost_coeff = 1
 		}
 		path = {
-			leads_to_tech = mechanical_computing 
+			leads_to_tech = computing_1 
 			research_cost_coeff = 1
 		}
 
@@ -70,14 +70,14 @@ technologies = {
 
 	}
 	
-	radio = {
+	radio_1 = {
 
 		# units with radios can more efficiently join combats when there is room
 		land_reinforce_rate = 0.02
 		coordination_bonus = 0.02
 		
 		path = {
-			leads_to_tech = improved_radio 
+			leads_to_tech = radio_2 
 			research_cost_coeff = 1
 		}
 		
@@ -122,14 +122,14 @@ technologies = {
 		special_project_specialization = { specialization_air }
 	}
 
-	improved_radio = {
+	radio_2 = {
 
 		# units with radios can more efficiently join combats when there is room
 		land_reinforce_rate = 0.02
 		coordination_bonus = 0.02
 		
 		path = {
-			leads_to_tech = advanced_radio 
+			leads_to_tech = radio_3 
 			research_cost_coeff = 1
 		}
 		
@@ -170,13 +170,18 @@ technologies = {
 		special_project_specialization = { specialization_air }
 	}
 
-	advanced_radio = {
+	radio_3 = {
 
 		# units with radios can more efficiently join combats when there is room
 		land_reinforce_rate = 0.01
 		coordination_bonus = 0.02
 		
-		start_year = 2017
+		path = {
+			leads_to_tech = radio_4 
+			research_cost_coeff = 1
+		}
+
+		start_year = 2020
 		
 		research_cost = 2
 		
@@ -214,6 +219,50 @@ technologies = {
 		special_project_specialization = { specialization_air }
 	}
 	
+	radio_4 = {
+
+		# units with radios can more efficiently join combats when there is room
+		land_reinforce_rate = 0.02
+		coordination_bonus = 0.04
+		
+		start_year = 2026
+		
+		research_cost = 2.5
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radio y = 18 }
+		}
+		
+		enable_equipment_modules = { 
+			tank_radio_3
+			lc_radio_3 #Module for Land Cruiser
+		}
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 6
+				has_war = yes
+			}
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				factor = 5
+				date > "2015.8.1"
+			}
+		}
+		
+		categories = {
+			electronics
+		}
+
+		special_project_specialization = { specialization_air }
+	}
+
 	radio_detection = {
 		allow = {
 	 		ROOT = {
@@ -306,52 +355,6 @@ technologies = {
 		}
 	}
 	
-	#improved_cavity_magnatron = {
-#
-	#	# radar boost in air/sea combat depends on radar level
-	#	enable_building = {
-	#		building = radar_station
-	#		level = 3
-	#	}
-	#	coordination_bonus = 0.01
-	#	enable_equipment_modules = { 
-	#		ship_radar_2
-	#	}
-#
-	#	path = {
-	#		leads_to_tech = centimetric_radar 
-	#		research_cost_coeff = 1
-	#	}
-	#	
-	#	research_cost = 1.25
-	#	start_year = 2015
-	#	
-	#	folder = {
-	#		name = electronics_folder
-	#		position = { x = 0 y = 8 }
-	#	}
-	#	
-	#	ai_will_do = {
-	#		factor = 1
-	#		modifier = {
-	#			OR = {
-	#				tag = ENG
-	#				tag = USA
-	#			}
-	#			factor = 5
-	#		}
-	#		modifier = {
-	#			date < "1939.1.1"
-	#			factor = 0.5
-	#		}
-	#	}
-	#	
-	#	categories = {
-	#		electronics
-	#		radar_tech
-	#	}
-	#}
-	
 	centimetric_radar = {
 
 		allow = {
@@ -380,7 +383,7 @@ technologies = {
 		}
 		
 		research_cost = 1.25
-		start_year = 2016
+		start_year = 2018
 		
 		folder = {
 			name = electronics_folder
@@ -433,11 +436,11 @@ technologies = {
 		}
 		
 		research_cost = 1.25
-		start_year = 2017
+		start_year = 2022
 		
 		folder = {
 			name = electronics_folder
-			position = { x = @radar y = 12 }
+			position = { x = @radar y = 14 }
 		}
 		
 		ai_will_do = {
@@ -480,12 +483,17 @@ technologies = {
 		
 		static_anti_air_hit_chance_factor = 0.2
 		
-		research_cost = 1.25
-		start_year = 2018
+		path = {
+			leads_to_tech = modern_radar 
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 2026
 		
 		folder = {
 			name = electronics_folder
-			position = { x = @radar y = 14 }
+			position = { x = @radar y = 18 }
 		}
 		
 		ai_will_do = {
@@ -502,13 +510,53 @@ technologies = {
 		}
 	}
 	
-	mechanical_computing = {
+	modern_radar = {
+		is_special_project_tech = yes
+		# radar boost in air/sea combat depends on radar level
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_air_radar
+			}
+		}
+		enable_building = {
+			building = radar_station
+			level = 8
+		}
+		coordination_bonus = 0.02
+
+		special_project_specialization = { specialization_air specialization_nuclear }
+		
+		static_anti_air_hit_chance_factor = 0.35
+		
+		research_cost = 2.5
+		start_year = 2030
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @radar y = 22 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				tag = GTR
+				factor = 5
+			}
+		}
+		
+		categories = {
+			electronics
+			radar_tech
+		}
+	}
+
+	computing_1 = {
 
 		# small boost to research speed
-		research_speed_factor = 0.04
+		research_speed_factor = 0.06
 		
 		path = {
-			leads_to_tech = computing_machine 
+			leads_to_tech = computing_2 
 			research_cost_coeff = 1
 		}
 
@@ -539,13 +587,13 @@ technologies = {
 
 	}
 	
-	computing_machine = {
+	computing_2 = {
 
 		# small boost to research speed
-		research_speed_factor = 0.05
+		research_speed_factor = 0.07
 		
 		path = {
-			leads_to_tech = improved_computing_machine 
+			leads_to_tech = computing_3 
 			research_cost_coeff = 1
 		}
 		path = {
@@ -591,16 +639,16 @@ technologies = {
 		special_project_specialization = { specialization_nuclear }
 	}
 	
-	improved_computing_machine = {
+	computing_3 = {
 
 		# small boost to research speed
-		research_speed_factor = 0.08
+		research_speed_factor = 0.1
 		enable_equipment_modules = {
 			stabilizer
 			bomb_sights_2
 		}
 		path = {
-			leads_to_tech = advanced_computing_machine 
+			leads_to_tech = computing_4 
 			research_cost_coeff = 1
 		}
 		path = {
@@ -618,7 +666,7 @@ technologies = {
 		}
 		
 		research_cost = 2.5
-		start_year = 2016
+		start_year = 2018
 		
 		folder = {
 			name = electronics_folder
@@ -653,11 +701,15 @@ technologies = {
 		special_project_specialization = { specialization_nuclear }
 	}
 	
-	advanced_computing_machine = {
+	computing_4 = {
 
 		# small boost to research speed
-		research_speed_factor = 0.08
+		research_speed_factor = 0.1
 		
+		path = {
+			leads_to_tech = computing_5 
+			research_cost_coeff = 1
+		}
 		path = {
 			leads_to_tech = advanced_encryption 
 			research_cost_coeff = 1
@@ -668,7 +720,7 @@ technologies = {
 		}
 		
 		research_cost = 2.5
-		start_year = 2018
+		start_year = 2022
 		
 		folder = {
 			name = electronics_folder
@@ -698,6 +750,100 @@ technologies = {
 		special_project_specialization = { specialization_nuclear }
 	}
 	
+	computing_5 = {
+
+		# small boost to research speed
+		research_speed_factor = 0.15
+		
+		path = {
+			leads_to_tech = computing_6 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = advanced_encryption 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = advanced_decryption 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 3
+		start_year = 2026
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @computing y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 3
+				date > "2018.1.6"
+			}
+			
+			modifier = {
+				factor = 3
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+			decryption_tech
+			computing_tech
+		}
+		special_project_specialization = { specialization_nuclear }
+	}
+
+	computing_6 = {
+
+		# small boost to research speed
+		research_speed_factor = 0.15
+		
+		path = {
+			leads_to_tech = advanced_encryption 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = advanced_decryption 
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 3.5
+		start_year = 2030
+		
+		folder = {
+			name = electronics_folder
+			position = { x = @computing y = 22 }
+		}
+		
+		ai_will_do = {
+			factor = 3
+			
+			modifier = {
+				factor = 3
+				date > "2018.1.6"
+			}
+			
+			modifier = {
+				factor = 3
+				date > "2019.1.1"
+			}
+		}
+		
+		categories = {
+			electronics
+			encryption_tech
+			decryption_tech
+			computing_tech
+		}
+		special_project_specialization = { specialization_nuclear }
+	}
+
 	basic_encryption = {
 
 		# encryption 1
@@ -1147,8 +1293,13 @@ technologies = {
 
 		bunker_max_level_terrain_limit = 1
 		
+		path = {
+			leads_to_tech = land_fort_tech_3 
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.5
-		start_year = 2016
+		start_year = 2018
 		folder = {
 			name = electronics_folder
 			position = { x = 0 y = 10 }
@@ -1165,6 +1316,51 @@ technologies = {
 
 	}
 
+
+	land_fort_tech_3 = {
+
+		bunker_max_level_terrain_limit = 1
+		
+		path = {
+			leads_to_tech = land_fort_tech_4 
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 2022
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+	}
+
+	land_fort_tech_4 = {
+
+		bunker_max_level_terrain_limit = 2
+		
+		research_cost = 2.5
+		start_year = 2026
+		folder = {
+			name = electronics_folder
+			position = { x = 0 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+	}
 
 	coastal_fort_tech_1 = {
 
@@ -1196,10 +1392,15 @@ technologies = {
 
 	coastal_fort_tech_2 = {
 
-		coastal_bunker_max_level_terrain_limit = 2
+		path = {
+			leads_to_tech = coastal_fort_tech_3
+			research_cost_coeff = 1
+		}
+
+		coastal_bunker_max_level_terrain_limit = 1
 		
 		research_cost = 1.5
-		start_year = 2016
+		start_year = 2018
 		folder = {
 			name = electronics_folder
 			position = { x = 2 y = 10 }
@@ -1212,12 +1413,52 @@ technologies = {
 		categories = {
 			cat_fortification
 		}
-		
-
 	}
 
+	coastal_fort_tech_3 = {
 
+		path = {
+			leads_to_tech = coastal_fort_tech_4 
+			research_cost_coeff = 1
+		}
 
+		coastal_bunker_max_level_terrain_limit = 2
+		
+		research_cost = 1.5
+		start_year = 2022
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+	}
+
+	coastal_fort_tech_4 = {
+
+		coastal_bunker_max_level_terrain_limit = 3
+		
+		research_cost = 2.5
+		start_year = 2026
+		folder = {
+			name = electronics_folder
+			position = { x = 2 y = 18 }
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		categories = {
+			cat_fortification
+		}
+	}
 
 ###   ##   ##  # # ### ### ###  #   # 
 #  # #  # #  # # # #    #  #  #  # #  

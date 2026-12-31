@@ -101,7 +101,7 @@ focus_tree = {
 		completion_reward = {
 			add_timed_idea = {
 				idea = idea_GSR_revolutionary_spirit
-				days = 90
+				days = 120
 			}
 			add_war_support = 0.05
 		}
@@ -153,7 +153,7 @@ focus_tree = {
 		completion_reward = {
 			add_timed_idea = {
 				idea = idea_GSR_tireless_work
-				days = 60
+				days = 90
 			}
 		}
 	}

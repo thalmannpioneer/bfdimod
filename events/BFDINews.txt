@@ -40,6 +40,28 @@ news_event = {
 
     option = {
         name = bfdinews.3.a
+        trigger = {
+            NOT = {
+                tag = WGF
+                tag = YFC
+                tag = CRN
+            }
+        }
+    }
+    option = {
+        name = bfdinews.3.b
+        trigger = {
+            tag = WGF
+        }
+    }
+    option = {
+        name = bfdinews.3.c
+        trigger = {
+            OR = {
+                tag = YFC
+                tag = CRN
+            }
+        }
     }
 }
 
@@ -54,12 +76,28 @@ news_event = {
 
     option = {
         name = bfdinews.4.a
-        trigger = { NOT = { tag = WGF } }
+        trigger = { 
+            NOT = { 
+                tag = WGF 
+                tag = GMD 
+                tag = DPZ
+            } 
+        }
     }
 
     option = {
         name = bfdinews.4.b
         trigger = { tag = WGF }
+    }
+
+    option = {
+        name = bfdinews.4.c
+        trigger = { 
+            OR = {
+                tag = GMD 
+                tag = DPZ
+            }   
+        }
     }
 }
 
@@ -92,6 +130,11 @@ news_event = {
 
     option = {
         name = bfdinews.6.a
+
+        trigger = { 
+            tag = WGF
+        }
+
         if = {
             limit = { 
                 original_tag = WGF
@@ -100,6 +143,42 @@ news_event = {
             set_variable = { var_demo_end = 1 }
             set_global_flag = demo_ended
             hidden_effect = { play_song = "demo_end" }
+        }
+    }
+
+    option = {
+        name = bfdinews.6.b
+
+        trigger = { 
+            NOT = {
+                tag = WGF
+                tag = TBT
+                tag = DPZ
+                tag = NRR
+                tag = SEC
+            }
+            
+        }
+    }
+
+    option = {
+        name = bfdinews.6.c
+
+        trigger = { 
+            tag = SOS
+        }
+    }
+
+    option = {
+        name = bfdinews.6.d
+
+        trigger = { 
+            OR = {
+                tag = TBT
+                tag = DPZ
+                tag = NRR
+                tag = SEC
+            }
         }
     }
 }
@@ -115,6 +194,51 @@ news_event = {
 
     option = {
         name = bfdinews.7.a
+
+        trigger = { 
+            NOT = {
+                tag = WGF
+                tag = GSR
+                tag = FFT
+                tag = YFC
+                tag = CRN
+                tag = BUN
+                tag = SMG
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.7.b
+
+        trigger = { 
+            OR = {
+                tag = WGF
+                tag = GSR
+                tag = FFT
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.7.c
+
+        trigger = { 
+            OR = {
+                tag = YFC
+                tag = CRN
+                tag = BUN
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.7.d
+
+        trigger = { 
+            tag = SMG
+        }
+
         if = {
             limit = { 
                 SMG = { is_ai = no } 
@@ -142,6 +266,45 @@ news_event = {
 
     option = {
         name = bfdinews.8.a
+
+        trigger = { 
+            NOT = {
+                has_government = communism
+                has_government = fascism
+                has_government = radical_thoughts
+                tag = GGR
+                tag = FFT
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.8.b
+
+        trigger = { 
+            tag = FFT
+        }
+    }
+
+    option = {
+        name = bfdinews.8.c
+
+        trigger = { 
+            tag = GGR
+        }
+    }
+
+    option = {
+        name = bfdinews.8.d
+
+        trigger = { 
+            OR = {
+                has_government = communism
+                has_government = fascism
+                has_government = radical_thoughts
+            }
+            
+        }
     }
 }
 
@@ -267,7 +430,22 @@ news_event = {
     option = {
         name = bfdinews.11.b
         trigger = {
-            NOT = { tag = GPG }
+            NOT = { 
+                tag = GPG 
+                tag = GPR
+                tag = WGF
+                tag = GGR
+            }
+        }
+    }
+    option = {
+        name = bfdinews.11.b
+        trigger = {
+            OR = {
+                tag = GPR
+                tag = WGF
+                tag = GGR
+            }
         }
     }
 }
@@ -329,7 +507,18 @@ news_event = {
     }
     option = {
         name = bfdinews.14.b
-        trigger = { NOT = { has_government = communism } }
+        trigger = { 
+            NOT = { 
+                has_government = communism 
+                tag = GPG
+            } 
+        }
+    }
+    option = {
+        name = bfdinews.14.b
+        trigger = { 
+            tag = GPG
+        }
     }
 }
 
@@ -673,6 +862,36 @@ news_event = {
 
     option = {
         name = bfdinews.25.a
+
+        trigger = {
+            NOT = {
+                has_government = fascism
+                has_government = communism
+                has_government = neutrality
+                tag = GDR
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.25.b
+
+        trigger = {
+            OR = {
+                has_government = fascism
+                has_government = communism
+                has_government = neutrality
+            }
+        }
+    }
+
+    option = {
+        name = bfdinews.25.c
+
+        trigger = {
+            tag = GDR
+        }
+
         if = {
             limit = {
                 original_tag = GDR
@@ -821,6 +1040,15 @@ news_event = {
 
     option = {
         name = bfdinews.31.a
+        trigger = {
+            NOT = {tag = GTR}
+        }
+    }
+    option = {
+        name = bfdinews.31.b
+        trigger = {
+            tag = GTR
+        }
     }
 }
 
@@ -1291,6 +1519,7 @@ news_event = {
         trigger = {
             TAG = GPR
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1299,6 +1528,7 @@ news_event = {
             controls_province = 1891
             NOT = {TAG = GPR}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1367,6 +1597,7 @@ news_event = {
         trigger = {
             TAG = BUN
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1375,6 +1606,7 @@ news_event = {
             controls_province = 5679
             NOT = {TAG = BUN}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1418,6 +1650,7 @@ news_event = {
         trigger = {
             TAG = WGF
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1426,6 +1659,7 @@ news_event = {
             controls_province = 2533
             NOT = {TAG = WGF}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1469,6 +1703,7 @@ news_event = {
         trigger = {
             TAG = GMD
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1477,6 +1712,7 @@ news_event = {
             controls_province = 5824
             NOT = {TAG = GMD}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1520,6 +1756,7 @@ news_event = {
         trigger = {
             TAG = FFT
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1541,6 +1778,7 @@ news_event = {
             }
             set_province_name = { id = 711 name = VICTORY_POINTS_711_RUNIS }
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1584,6 +1822,7 @@ news_event = {
         trigger = {
             TAG = AGG
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1592,6 +1831,7 @@ news_event = {
             controls_province = 11304
             NOT = {TAG = AGG}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1635,6 +1875,7 @@ news_event = {
         trigger = {
             TAG = SGD
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1643,6 +1884,7 @@ news_event = {
             controls_province = 3110
             NOT = {TAG = SGD}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1691,6 +1933,7 @@ news_event = {
         trigger = {
             TAG = GPG
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1699,6 +1942,7 @@ news_event = {
             controls_province = 1061
             NOT = {TAG = GPG}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1747,6 +1991,7 @@ news_event = {
         trigger = {
             TAG = GSR
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1755,6 +2000,7 @@ news_event = {
             controls_province = 1061
             NOT = {TAG = GSR}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1803,6 +2049,7 @@ news_event = {
         trigger = {
             TAG = GFG
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1811,6 +2058,7 @@ news_event = {
             controls_province = 1061
             NOT = {TAG = GFG}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1859,6 +2107,7 @@ news_event = {
         trigger = {
             TAG = GDR
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1867,6 +2116,7 @@ news_event = {
             controls_province = 1061
             NOT = {TAG = GDR}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -1910,6 +2160,7 @@ news_event = {
         trigger = {
             TAG = YFC
         }
+        add_war_support = -0.05
         custom_effect_tooltip = l_money_lose_1M
 		subtract_from_variable = { money_amount = 10 }
     }
@@ -1920,6 +2171,7 @@ news_event = {
             controls_province = 166
             NOT = {TAG = YFC}
         }
+        add_war_support = 0.05
         custom_effect_tooltip = l_money_gain_1M
 		add_to_variable = { money_amount = 10 }
     }
@@ -1965,6 +2217,7 @@ news_event = {
         trigger = {
             TAG = GTR
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -1973,6 +2226,7 @@ news_event = {
             controls_province = 2737
             NOT = {TAG = GTR}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -2019,6 +2273,7 @@ news_event = {
         trigger = {
             TAG = GTR
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -2027,6 +2282,7 @@ news_event = {
             controls_province = 3545
             NOT = {TAG = GTR}
         }
+        add_war_support = 0.05
     }
 }
 
@@ -2070,6 +2326,7 @@ news_event = {
         trigger = {
             TAG = GGR
         }
+        add_war_support = -0.05
     }
 
     option = {
@@ -2078,5 +2335,6 @@ news_event = {
             controls_province = 4731
             NOT = {TAG = GGR}
         }
+        add_war_support = 0.05
     }
 }
