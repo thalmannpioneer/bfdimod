@@ -509,6 +509,22 @@
  GDR_event.18.desc: ":wave:"
  GDR_event.18.a: "Welcome!"
  
+ GDR_event.19.t: "Failed to capture Barf Bag" #ZDubbz, DOES NOT MEAN CHARACTER LIVES JUST THAT THEY FAILED TO FIND THEM. If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.19.desc: "idk we lost here placeholder"
+ GDR_event.19.a: "bro..."
+
+ GDR_event.20.t: "We captured Barf Bag" #ZDubbz, CHARACTER IS TAKEN ALIVE. If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.20.desc: "ladies and gentlemen we got them"
+ GDR_event.20.a: "cool!"
+
+ GDR_event.21.t: "We killed Barf Bag" #ZDubbz, THEY ACCIDENTALLY KILL THE CHARACTER (every side wants to capture rather than kill, exuctions come later and are more proper). If you want to make descs for each side (good luck to you) then update it otherwise write it so all sides fit
+ GDR_event.21.desc: "idk we lost here placeholder"
+ GDR_event.21.a: "oops..." #I might add options for different sides idk yet
+
+ GDR_event.22.t: "Barf Bag joins us" #ZDubbz, placeholder for GPR since GPR has no content
+ GDR_event.22.desc: ":wave:"
+ GDR_event.22.a: "Welcome!"
+
  #GSR
  GSR_event.1.t: "Liberation of the mines"
  GSR_event.1.desc: "The workers at one of the iron mines cheered as they listened to Ruby's speech. Finally, they were freed from 12 hours of slavery in the caves. 'But this is not the end!' - Ruby exclaimed. Objects must continue to fight to maintain their gains."

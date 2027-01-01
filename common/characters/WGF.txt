@@ -28,6 +28,16 @@ characters = {
 		}
 	}
 	
+	WGF_cross_peen_hammer = {
+		name = WGF_cross_peen_hammer
+		portraits = { 
+			army = { 
+				large = GFX_WGF_cross_peen_hammer
+				small = GFX_idea_WGF_cross_peen_hammer
+			} 
+		}
+	}
+
 	WGF_fsb = {
 		name = WGF_fsb
 		portraits = { civilian = { small = GFX_idea_WGF_fsb } }

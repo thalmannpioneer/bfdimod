@@ -34,6 +34,10 @@ spriteTypes = {
 		texturefile = gfx/interface/ideas/idea_WGF_firey.dds
 	}
 	spriteType = {
+		name = GFX_idea_WGF_cross_peen_hammer
+		texturefile = gfx/interface/ideas/idea_WGF_cross_peen_hammer.dds
+	}
+	spriteType = {
 		name = GFX_idea_WGF_peoples_object_show
 		texturefile = gfx/interface/ideas/idea_WGF_peoples_object_show.dds
 	}

@@ -307,6 +307,13 @@ casland_character_fates = {
             random_days = 30
             random_hours = 100
         }
+        country_event = { #Barf Bag
+            id = GDR_hidden_event.2
+            days = 25
+            hours = 12
+            random_days = 30
+            random_hours = 100
+        }
     }
 }
 

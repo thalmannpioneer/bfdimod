@@ -21,6 +21,11 @@ spriteTypes = {
 	}
 	
 	spriteType = {
+		name = "GFX_WGF_cross_peen_hammer"
+		texturefile = "gfx/leaders/WGF/WGF_cross_peen_hammer.dds"
+	}
+
+	spriteType = {
 		name = "GFX_DPZ_tv"
 		texturefile = "gfx/leaders/DPZ/DPZ_tv.dds"
 	}

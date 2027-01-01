@@ -418,6 +418,15 @@ focus_tree = {
 
         completion_reward = {
             add_war_support = 0.05
+            add_corps_commander_role = {
+                character = WGF_cross_peen_hammer
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+				traits = { cavalry_officer politically_connected trained }
+            }
             IF = {
 				limit = {
 					has_dlc = "By Blood Alone"

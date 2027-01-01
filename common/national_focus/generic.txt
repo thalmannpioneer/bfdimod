@@ -177,8 +177,18 @@ focus_tree = {
 			}
 			add_tech_bonus = {
 				bonus = 0.5
-				uses = 3
+				uses = 5
 				category = industry
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = infantry_weapons
 			}
 		}
 	}

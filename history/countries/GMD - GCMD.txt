@@ -47,8 +47,10 @@ recruit_character = GMD_coiny
 recruit_character = GMD_dinar
 recruit_character = GMD_joke_cary
 
+add_manpower = 5000
+
 add_equipment_to_stockpile = {
 	type = infantry_equipment
-	amount = 2000
+	amount = 2500
     producer = GOI
 }
