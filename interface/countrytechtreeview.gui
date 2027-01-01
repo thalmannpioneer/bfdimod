@@ -1277,6 +1277,17 @@ guiTypes = {
 				}
 
 				containerWindowType = {
+					name = "tiled_research_bg"
+					position = { x=750 y=562 }
+					size = { width = 475 height = 140 }
+					clipping = no
+					background = {
+					name = "Background"
+						quadTextureSprite ="GFX_tiled_research_bg"
+					}
+				}
+
+				containerWindowType = {
 					name = "artillery_subtitles"
 					position = { x = 35 y = 50 }
 					size = { width = 600 height = 80% }
@@ -1630,7 +1641,7 @@ guiTypes = {
 				name = "techtree_stripes"
 				position = { x=0 y=0 }
 				size = {
-					width = 2000 height = 1425
+					width = 2350 height = 1525
 					min = { width = 100%% height = 100%% }
 				}
 				clipping = no
@@ -1645,6 +1656,18 @@ guiTypes = {
 					spriteType = "GFX_artillery_techtree_bg"
 					position = { x=0 y=0 }
 					alwaystransparent = yes
+				}
+
+				containerWindowType = {
+					name = "tiled_research_bg"
+					position = { x=750 y=562 }
+					size = { width = 475 height = 140 }
+					clipping = no
+
+					background = {
+						name = "Background"
+						quadTextureSprite ="GFX_tiled_research_bg"
+					}
 				}
 
 				containerWindowType = {
@@ -1958,7 +1981,7 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "trebuchet_tree"
-				position = { x = 520 y = 172 }
+				position = { x = 520 y = 312 }
 				size = { width = 80% height = 80% }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
@@ -1966,7 +1989,15 @@ guiTypes = {
 
 			gridboxtype = {
 				name = "tech_trucks_tree"
-				position = { x = 380 y = 172 }
+				position = { x = 520 y = 312 }
+				size = { width = 80% height = 80% }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+
+			gridboxtype = {
+				name = "armor_tech_1_tree"
+				position = { x = 520 y = 312 }
 				size = { width = 80% height = 80% }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
