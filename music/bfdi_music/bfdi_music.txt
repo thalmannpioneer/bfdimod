@@ -310,6 +310,56 @@ music = {
     }
 }
 
+music = {
+    song = "ghostpocalypse_MMCT" #war
+    chance = {
+        base = 1
+        modifier = { factor = 1.5 has_war = yes }
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "decisions_MMCT" #war
+    chance = {
+        base = 1
+        modifier = { factor = 1.5 has_war = yes }
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "five_armies_MMCT" #war
+    chance = {
+        base = 1
+        modifier = { factor = 1.5 has_war = yes }
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "hero_down_MMCT" #>50 surrender 
+    chance = {
+        base = 1
+        modifier = { factor = 1.1 has_war = yes }
+        modifier = { factor = 0.1 surrender_progress < 0.5}
+        modifier = { factor = 2.5 surrender_progress > 0.5}
+        modifier = { factor = 0.5 surrender_progress > 0.75}
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
+music = {
+    song = "final_count_MMCT" #>75 surrender 
+    chance = {
+        base = 1
+        modifier = { factor = 1 has_war = yes }
+        modifier = { factor = 0.1 surrender_progress < 0.75}
+        modifier = { factor = 3 surrender_progress > 0.75}
+        modifier = { factor = 0 has_war = no }
+    }
+}
+
 #YOYLECAKE Michael
 
 music = {
@@ -369,6 +419,25 @@ music = {
             tag = GTR
             has_cosmetic_tag = GTR_collapse
         }
+    }
+}
+
+music = {
+    song = "bfdi_intro_80s_remix_MMCT" #Peaceful
+    chance = {
+        base = 1
+        modifier = { factor = 0 has_war = yes }
+        modifier = { factor = 0 threat > 0.15 }
+    }
+}
+
+music = {
+    song = "itty_bitty_8_bit_80s_remix_MMCT" #Peaceful
+    chance = {
+        base = 1
+        modifier = { factor = 0 has_war = yes }
+        modifier = { factor = 0 threat > 0.15 }
+        modifier = { factor = 1.25 threat < 0.15 }
     }
 }
 

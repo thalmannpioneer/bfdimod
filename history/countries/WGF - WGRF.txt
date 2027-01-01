@@ -63,8 +63,8 @@ set_variable = { var_WGF_operation_is_ready = 1 }
 country_event = {
 	id = WGF_event.10
 	days = 222
-	random_days = 20
-	random_hours = 12
+	random_days = 30
+	random_hours = 30
 }
 
 

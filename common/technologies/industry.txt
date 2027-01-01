@@ -2904,8 +2904,8 @@ technologies = {
 	
 	construction4 = {
 
-		production_speed_buildings_factor = 0.05 #Was 0.10
-		industry_repair_factor = 0.05 #Was 0.1
+		production_speed_buildings_factor = 0.1 
+		industry_repair_factor = 0.1 
 
 		on_research_complete = {
 			custom_effect_tooltip = {
@@ -2948,7 +2948,7 @@ technologies = {
 
 	excavation4 = {
 		
-		local_resources_factor = 0.05 #Was 0.10
+		local_resources_factor = 0.1 
 		
 		path = {
 			research_cost_coeff = 1

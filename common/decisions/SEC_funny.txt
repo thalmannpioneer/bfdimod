@@ -15,23 +15,24 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 			has_war = yes
         }
 
-		cost = 25
+		cost = 10
 
 		fire_only_once = no
 		days_remove = 10
-		days_re_enable = 60
+		days_re_enable = 65
 
 		remove_effect = {
 			170 = {
 				damage_building = {
  					type = infrastructure
-  					damage = 1
+  					damage = 2
 				}
 			}
 
+			army_experience = 10
+
 			start_border_war = {
 				change_state_after_war = no
-				army_experience = 10
 				attacker = {
 					state = 187
 					num_provinces = 2
@@ -54,7 +55,7 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 				}
 				IF = {
 					limit = {NRR = {is_ai = yes}}
-					NRR = {add_manpower = 2000}
+					NRR = {add_manpower = 4000}
 				}
 			}
         }
@@ -64,27 +65,70 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 		}
 	}
 
+    SEC_attack_state = {
+        icon = GFX_decision_FIN_stop_motti_tactics
+        state_target = yes
+        targets = { state = 170 171 188 203 28 145 90 202 210 201 185 189 187 216 215 }
+        on_map_mode = map_only
+
+        visible = {
+            NOT = {controls_state = FROM}
+            FROM = {
+                controller = {
+                    NOT = {tag = EMP}
+                    NOT = {is_guaranteed_by = ROOT}
+                    NOT = {is_ally_with = ROOT}
+                    NOT = {has_non_aggression_pact_with = ROOT}
+                    NOT = {is_puppet_of = ROOT}
+                }
+            }  
+        }
+
+        fire_only_once = no
+        days_remove = 14
+        cost = 25
+        days_re_enable = 360
+
+        remove_effect = {
+			army_experience = 2
+            FROM = {
+                damage_building = {
+                    type = infrastructure
+                    damage = 1
+                }
+            }
+        }
+
+        ai_will_do = {
+            base = 0
+            modifier = {
+                add = 15
+                has_political_power > 150
+            }
+        }
+    }
+
 	SEC_hire = {
 		icon = GFX_decision_generic_belgian_colonial_helmet
         
 		visible = {
-			date < 2017.6.01
+			date < 2020.1.01
 		}
 
-		cost = 75
+		cost = 60
 
 		fire_only_once = no
-		days_remove = 90
+		days_remove = 80
 		days_re_enable = 120
 
 		remove_effect = {
-			add_manpower = 6500
+			add_manpower = 7500
 			add_equipment_to_stockpile = {
                 type = infantry_equipment_old_0
                 amount = 1500
             }
 			hidden_effect = {
-				NRR = {add_manpower = 2000}
+				NRR = {add_manpower = 2500}
 			}
         }
 
@@ -96,8 +140,12 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 	SEC_attack = {
 		icon = GFX_decision_generic_ignite_civil_war
         
+		visible = {
+			country_exists = NRR
+		}
+
 		available = {
-			date > 2016.6.01
+			date > 2016.1.01
 			has_border_war = no
 		}
 
@@ -114,8 +162,16 @@ decision_SEC_funny_category = { #gulp (Also before you ask if it triggering 3 ti
 			}
 			hidden_effect = {
 				NRR = {
-					add_manpower = 10000
+					add_manpower = 20000
 					add_war_support = 0.25
+				}
+				IF = {
+					limit = {is_ai = yes}
+					add_manpower = 10000
+					add_equipment_to_stockpile = {
+						type = infantry_equipment_old_0
+						amount = 750
+					}
 				}
 			}
         }

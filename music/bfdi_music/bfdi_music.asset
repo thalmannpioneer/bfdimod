@@ -91,7 +91,37 @@ music = { #Kevin MacLeod
 
 music = { #Kevin MacLeod
 	name = "volatile_reaction_MMCT"
-	file = "volatile_reaction"
+	file = "volatile_reaction.ogg"
+	volume = 1
+}
+
+music = { #Kevin MacLeod
+	name = "ghostpocalypse_MMCT"
+	file = "ghostpocalypse.ogg"
+	volume = 1
+}
+
+music = { #Kevin MacLeod
+	name = "decisions_MMCT"
+	file = "decisions.ogg"
+	volume = 1
+}
+
+music = { #Kevin MacLeod
+	name = "five_armies_MMCT"
+	file = "five_armies.ogg"
+	volume = 1
+}
+
+music = { #Kevin MacLeod
+	name = "hero_down_MMCT"
+	file = "hero_down.ogg"
+	volume = 1
+}
+
+music = { #Kevin MacLeod
+	name = "final_count_MMCT"
+	file = "final_count.ogg"
 	volume = 1
 }
 
@@ -147,6 +177,18 @@ music = { #PS3tronic
 	name = "idfb_theme_80s_remix_MMCT"
 	file = "idfb_theme_80s_remix.ogg"
 	volume = 2
+}
+
+music = { #PS3tronic
+	name = "bfdi_intro_80s_remix_MMCT"
+	file = "bfdi_intro_80s_remix.ogg"
+	volume = 1
+}
+
+music = { #PS3tronic
+	name = "itty_bitty_8_bit_80s_remix_MMCT"
+	file = "itty_bitty_8_bit_80s_remix.ogg"
+	volume = 1
 }
 
 music = { #???
