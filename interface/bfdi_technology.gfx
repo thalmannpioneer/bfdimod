@@ -248,6 +248,21 @@ spriteTypes = {
 		name = "GFX_tech_field_hospital7_medium"
 		texturefile = "gfx/interface/technologies/tech_field_hospital7.dds"
 	}
+	
+	spriteType = {
+		name = "GFX_tech_maintenance_company5_medium"
+		texturefile = "gfx/interface/technologies/tech_maintenance_company5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_maintenance_company6_medium"
+		texturefile = "gfx/interface/technologies/tech_maintenance_company6.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_tech_maintenance_company7_medium"
+		texturefile = "gfx/interface/technologies/tech_maintenance_company7.dds"
+	}
 
     spriteType = {
         name = GFX_taxes1_medium
@@ -278,4 +293,149 @@ spriteTypes = {
         name = GFX_taxes_total1_medium
         texturefile = gfx/interface/technologies/totaltax.dds
     }
+	
+	spriteType = {
+        name = GFX_radio_1_medium
+        texturefile = gfx/interface/technologies/radio.dds
+    }
+
+    spriteType = {
+        name = GFX_radio_2_medium
+        texturefile = gfx/interface/technologies/radio2.dds
+    }
+
+    spriteType = {
+        name = GFX_radio_3_medium
+        texturefile = gfx/interface/technologies/radio3.dds
+    }
+	
+	spriteType = {
+        name = GFX_radio_4_medium
+        texturefile = gfx/interface/technologies/radio4.dds
+    }
+	
+	spriteType = {
+        name = GFX_computing_1_medium
+        texturefile = gfx/interface/technologies/computing.dds
+    }
+
+    spriteType = {
+        name = GFX_computing_2_medium
+        texturefile = gfx/interface/technologies/computing2.dds
+    }
+
+    spriteType = {
+        name = GFX_computing_3_medium
+        texturefile = gfx/interface/technologies/computing3.dds
+    }
+	
+	spriteType = {
+        name = GFX_computing_4_medium
+        texturefile = gfx/interface/technologies/computing4.dds
+    }
+	
+	spriteType = {
+        name = GFX_computing_5_medium
+        texturefile = gfx/interface/technologies/computing5.dds
+    }
+	
+	spriteType = {
+        name = GFX_computing_6_medium
+        texturefile = gfx/interface/technologies/computing6.dds
+    }
+	
+	spriteType = {
+		name = GFX_modern_radar_medium
+		texturefile = gfx/interface/technologies/modern_radar.dds
+	}
+	
+	spriteType = {
+        name = GFX_land_fort_tech_3_medium
+        texturefile = gfx/interface/technologies/fort_3.dds
+    }
+	
+	spriteType = {
+		name = GFX_land_fort_tech_4_medium
+		texturefile = gfx/interface/technologies/fort_4.dds
+	}
+	
+	spriteType = {
+        name = GFX_coastal_fort_tech_3_medium
+        texturefile = gfx/interface/technologies/coastal_fort_3.dds
+    }
+	
+	spriteType = {
+		name = GFX_coastal_fort_tech_4_medium
+		texturefile = gfx/interface/technologies/coastal_fort_4.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_1_medium
+		texturefile = gfx/interface/technologies/tools1.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_2_medium
+		texturefile = gfx/interface/technologies/tools2.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_3_medium
+		texturefile = gfx/interface/technologies/tools3.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_4_medium
+		texturefile = gfx/interface/technologies/tools4.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_5_medium
+		texturefile = gfx/interface/technologies/tools5.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_6_medium
+		texturefile = gfx/interface/technologies/tools6.dds
+	}
+	
+	spriteType = {
+		name = GFX_machine_tools_7_medium
+		texturefile = gfx/interface/technologies/tools7.dds
+	}
+	
+	spriteType = {
+		name = GFX_flexible_line_1_medium
+		texturefile = gfx/interface/technologies/flexible1.dds
+	}
+	
+	spriteType = {
+		name = GFX_flexible_line_2_medium
+		texturefile = gfx/interface/technologies/flexible2.dds
+	}
+	
+	spriteType = {
+		name = GFX_flexible_line_3_medium
+		texturefile = gfx/interface/technologies/flexible3.dds
+	}
+	
+	spriteType = {
+		name = GFX_streamlined_line_1_medium
+		texturefile = gfx/interface/technologies/streamlined1.dds
+	}
+	
+	spriteType = {
+		name = GFX_streamlined_line_2_medium
+		texturefile = gfx/interface/technologies/streamlined2.dds
+	}
+	
+	spriteType = {
+		name = GFX_streamlined_line_3_medium
+		texturefile = gfx/interface/technologies/streamlined3.dds
+	}
+	
+	spriteType = {
+		name = GFX_modern_equipment_conversion_medium
+		texturefile = gfx/interface/technologies/coal_efficiency3.dds
+	}
 }   
