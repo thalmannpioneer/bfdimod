@@ -138,6 +138,11 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
+		path = {
+			leads_to_tech = gwtank_chassis
+			research_cost_coeff = 1
+		}
+
 		research_cost = 1.5
 		start_year = 2012
 
@@ -864,6 +869,10 @@ technologies = {
             leads_to_tech = petrol_engine
             research_cost_coeff = 1
         }
+        path = {
+            leads_to_tech = engine_tech_1
+            research_cost_coeff = 1
+        }
 
         enable_subunits = {
             mot_anti_tank_brigade
@@ -966,7 +975,7 @@ technologies = {
 
         folder = {
             name = support_folder
-            position = { x = @truck y = @2015 }
+            position = { x = 9 y = 8 }
         }
 
         sub_technologies = {
@@ -2451,7 +2460,11 @@ technologies = {
 
 
 	gwtank = { #Leichttraktor
-		dependencies = { bfdi_armor = 1 }
+		dependencies = { 
+			bfdi_armor = yes 
+			petrol_engine = yes 
+			breech_artillery = yes 
+		}
 		enable_equipments = {
 			gw_tank_equipment
 
@@ -4484,7 +4497,7 @@ improved_medium_tank = { #Panzer IV
 
 		sp_armored_lc_naval_engine_conversion_tech = {
 		allow_branch = {
-			 has_dlc = "Gotterdammerung"
+			has_dlc = "Gotterdammerung"
 		}
 
 		allow = {
@@ -4515,6 +4528,11 @@ improved_medium_tank = { #Panzer IV
 
 		folder = {
 			name = artillery_folder
+			position = { x = 8 y = @2030 }
+		}
+
+		folder = {
+			name = nsb_artillery_folder
 			position = { x = 8 y = @2030 }
 		}
 		
@@ -4622,6 +4640,11 @@ improved_medium_tank = { #Panzer IV
 			name = artillery_folder
 			position = { x = 10 y = @2030 }
 		}
+
+		folder = {
+			name = nsb_artillery_folder
+			position = { x = 10 y = @2030 }
+		}
 		
 		folder = {
 			name = nsb_armour_folder
@@ -4697,6 +4720,11 @@ improved_medium_tank = { #Panzer IV
 			name = artillery_folder
 			position = { x = 12 y = @2030 }
 		}
+
+		folder = {
+			name = nsb_artillery_folder
+			position = { x = 12 y = @2030 }
+		}
 		
 		folder = {
 			name = nsb_armour_folder
@@ -4764,6 +4792,11 @@ improved_medium_tank = { #Panzer IV
 
 		folder = {
 			name = artillery_folder
+			position = { x = 10 y = @2032 }
+		}
+
+		folder = {
+			name = nsb_artillery_folder
 			position = { x = 10 y = @2032 }
 		}
 		
