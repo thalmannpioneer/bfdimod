@@ -156,6 +156,25 @@ BFDI_air = {
     }
 }
 
+BFDI_demo_army = {
+    #Build a big force
+    enable = {
+		has_global_flag = postdemo_open
+		has_war = no
+        has_army_size = {
+            size < 35
+        }
+    }
+	abort_when_not_enabled = yes
+
+    ai_strategy = {
+        type = build_army
+        id = infantry
+        value = 2000
+    }
+}
+
+
 default_unit_production = {
 	# If adding country-unique ones, bear in mind that they STACK unless excluding countries in the enable
 	enable = {

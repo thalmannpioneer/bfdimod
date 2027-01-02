@@ -652,6 +652,18 @@ on_actions = {
                     set_global_flag = cap_eraser
                 }
             }
+
+            ROOT = { #Give states to real controller
+                every_owned_state = {
+                    IF = {
+                        limit = {
+                            NOT = {controller = {tag = ROOT}}
+                        }
+                        transfer_state_to = controller
+                    }
+                }
+            }
+
             FROM = {
                 annex_country = {
                     target = ROOT

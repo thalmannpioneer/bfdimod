@@ -41,4 +41,8 @@ spriteTypes = {
 		name = "GFX_stateinfo_schneehorn"
 		texturefile = "gfx/interface/stateinfo/states/schneehorn.dds"
 	}
+	spriteType = {
+		name = "GFX_stateinfo_small_goiky"
+		texturefile = "gfx/interface/stateinfo/states/small_goiky.dds"
+	}
 }

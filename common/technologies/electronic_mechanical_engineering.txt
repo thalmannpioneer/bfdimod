@@ -234,11 +234,6 @@ technologies = {
 			position = { x = @radio y = 18 }
 		}
 		
-		enable_equipment_modules = { 
-			tank_radio_3
-			lc_radio_3 #Module for Land Cruiser
-		}
-		
 		ai_will_do = {
 			factor = 3
 			

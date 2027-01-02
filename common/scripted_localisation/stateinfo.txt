@@ -105,7 +105,7 @@ defined_text = {
 	}
 	text = {
 		trigger = { var:stateinfo_curr = { state = 175 } }
-		localization_key = GFX_stateinfo_casland #UPDATE LATER
+		localization_key = GFX_stateinfo_small_goiky
 	}
 }
 

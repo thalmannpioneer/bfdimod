@@ -33,6 +33,11 @@ decision_GTR_project_1_category = {
                 limit = { check_variable = { var_GTR_weekly_progress_stage1 < 0 } }
                 set_variable = { var_GTR_weekly_progress_stage1 = 0 }
             }
+            if = {
+                limit = { has_country_flag = GTR_ai_die }
+                set_variable = {var_GTR_progressbar_stage1 = 0}
+                set_variable = {var_GTR_weekly_progress_stage1 = 0}
+            }
         }
         available = { always = no }
         selectable_mission = no
@@ -56,6 +61,11 @@ decision_GTR_project_1_category = {
                 limit = { check_variable = { var_GTR_weekly_progress_stage2 < 0 } }
                 set_variable = { var_GTR_weekly_progress_stage2 = 0 }
             }
+            if = {
+                limit = { has_country_flag = GTR_ai_die }
+                set_variable = {var_GTR_progressbar_stage2 = 0}
+                set_variable = {var_GTR_weekly_progress_stage2 = 0}
+            }
         }
         available = { always = no }
         selectable_mission = no
@@ -77,6 +87,11 @@ decision_GTR_project_1_category = {
             if = {
                 limit = { check_variable = { var_GTR_weekly_progress_stage3 < 0 } }
                 set_variable = { var_GTR_weekly_progress_stage3 = 0 }
+            }
+            if = {
+                limit = { has_country_flag = GTR_ai_die }
+                set_variable = {var_GTR_progressbar_stage3 = 0}
+                set_variable = {var_GTR_weekly_progress_stage3 = 0}
             }
         }
         available = { always = no }

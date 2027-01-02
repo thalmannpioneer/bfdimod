@@ -726,6 +726,8 @@ focus_tree = {
 		
 		completion_reward = {
 			add_political_power = -50
+			custom_effect_tooltip = l_money_lose_300K
+        	subtract_from_variable = { money_amount = 3 }
 			add_days_mission_timeout = {
 				mission = GPG_mission_deal_with_toilers_front
 				days = 60
@@ -872,10 +874,20 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 650
-				producer = GFG
+			IF = {
+				limit = {is_ai = yes}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 1500
+					producer = GFG
+				}
+			}
+			ELSE = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 650
+					producer = GFG
+				}
 			}
 			add_days_mission_timeout = {
 				mission = GPG_mission_deal_with_iron_hand

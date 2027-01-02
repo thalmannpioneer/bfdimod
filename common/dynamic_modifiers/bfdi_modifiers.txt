@@ -55,8 +55,8 @@ idea_GGR_snowy_vexels = {
     icon = GFX_idea_GGR_snowy_vexels
 
     production_speed_buildings_factor = 0.1
-    production_factory_efficiency_gain_factor = 0.1
-    consumer_goods_factor = -0.05
+    production_factory_efficiency_gain_factor = 0.15
+    consumer_goods_factor = -0.1
     political_power_cost = var_GGR_vexels_pc
 }
 

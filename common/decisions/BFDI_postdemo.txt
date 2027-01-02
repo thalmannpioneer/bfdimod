@@ -35,11 +35,11 @@ decisions_BFDI_postdemo = {
 		}
 		cost = 100
 		days_remove = 56
-		days_re_enable = 100
+		days_re_enable = 120
 		modifier = {
 			ai_desired_divisions_factor = 2
 			weekly_manpower = 5000
-			war_support_weekly = 0.02
+			war_support_weekly = 0.005
 		}
 
 		remove_effect = {
@@ -246,7 +246,7 @@ decisions_BFDI_postdemo = {
 				limit = {is_ai = yes}
 				random = {
 					chance = 35
-					add_threat = 3.5 
+					add_threat = 4 
 					declare_war_on = {
 						target = FROM
 						type = annex_everything
@@ -254,7 +254,7 @@ decisions_BFDI_postdemo = {
 				}
 			}
 			ELSE = {
-				add_threat = 3.5
+				add_threat = 4
 				declare_war_on = {
 					target = FROM
 					type = annex_everything
@@ -396,6 +396,18 @@ decisions_BFDI_postdemo = {
 		}
 		ai_will_do = {
 			base = 50
+			modifier = {
+				add = -100
+				has_civil_war = yes
+			}
+			modifier = {
+				add = -100
+				date < 2018.06.01
+			}
+			modifier = { #Just go for it
+				add = 1000
+				date > 2022.01.01
+			}
 		}
 		cost = 50
 		days_remove = 21

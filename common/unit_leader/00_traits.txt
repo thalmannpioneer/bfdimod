@@ -3663,7 +3663,7 @@ leader_traits = {
         attack_skill_factor = 1
 
         modifier = {
-            equipment_capture_factor = 0.02
+            equipment_capture = 0.02
             out_of_supply_factor = -0.1
         }
 

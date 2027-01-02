@@ -766,6 +766,16 @@ economy_decisions = {
 				add = 5
 			}
 			modifier = {
+				check_variable = { money_amount > 40 }
+				has_navy_experience < 5
+				add = 5
+			}
+			modifier = {
+				check_variable = { money_amount > 40 }
+				has_air_experience < 5
+				add = 5
+			}
+			modifier = {
 				has_war = yes
 				add = 100
 			}
@@ -775,6 +785,8 @@ economy_decisions = {
 			subtract_from_variable = { money_amount = 25 }
 			hidden_effect = {add_political_power = -35}
 			army_experience = 40
+			navy_experience = 10
+			air_experience = 10
 		}
 	}
 

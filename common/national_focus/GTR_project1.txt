@@ -55,11 +55,6 @@ focus_tree = {
 
         ai_will_do = {
             base = 5
-            modifier = {
-				add = -100
-				is_ai = yes
-				has_game_rule = { rule = GTR_ai_behavior option = COLLAPSE_COUNTRY_GTR }
-			}
         }
 
         completion_reward = {
@@ -147,14 +142,65 @@ focus_tree = {
 
         ai_will_do = {
             base = 5
-            modifier = {
-				add = -100
-				is_ai = yes
-				has_game_rule = { rule = GTR_ai_behavior option = COLLAPSE_COUNTRY_GTR }
-			}
         }
 
         completion_reward = {
+            hidden_effect = {
+                IF = {
+                    limit = {
+                        is_ai = yes
+                        has_game_rule = { rule = GTR_ai_behavior option = COLLAPSE_COUNTRY_GTR }
+                    }
+                    set_country_flag = GTR_ai_die
+                    set_variable = {var_GTR_progressbar_stage1 = 0}
+                    set_variable = {var_GTR_weekly_progress_stage1 = 0}
+                    set_variable = {var_GTR_progressbar_stage2 = 0}
+                    set_variable = {var_GTR_weekly_progress_stage2 = 0}
+                    set_variable = {var_GTR_progressbar_stage3 = 0}
+                    set_variable = {var_GTR_weekly_progress_stage3 = 0}
+                }
+                ELSE_IF = {
+                    limit = {
+                        is_ai = yes
+                        has_game_rule = { rule = GTR_ai_behavior option = TENNISBALL }
+                    }
+                    set_country_flag = GTR_ai_tennis
+                }
+                ELSE_IF = {
+                    limit = {
+                        is_ai = yes
+                        has_game_rule = { rule = GTR_ai_behavior option = GOLFBALL }
+                    }
+                    set_country_flag = GTR_ai_golf
+                }
+                ELSE_IF = {
+                    limit = {is_ai = yes}
+                    random_list = {
+                        10 = {
+                            set_country_flag = GTR_ai_die
+
+                            set_variable = {var_GTR_progressbar_stage1 = 0}
+                            set_variable = {var_GTR_weekly_progress_stage1 = 0}
+
+                            set_variable = {var_GTR_progressbar_stage2 = 0}
+                            set_variable = {var_GTR_weekly_progress_stage2 = 0}
+
+                            set_variable = {var_GTR_progressbar_stage3 = 0}
+                            set_variable = {var_GTR_weekly_progress_stage3 = 0}
+                        }
+                        25 = {
+                            set_country_flag = GTR_ai_golf
+                        }
+                        25 = {
+                            set_country_flag = GTR_ai_tennis
+                        }
+                        50 = {
+                            add_political_power = 1 #Do nothing!!!!!
+                        }
+                    }
+                }
+            }
+
             country_event = {
                 id = GTR_event.4
                 random_hours = 12
@@ -180,6 +226,11 @@ focus_tree = {
 
         ai_will_do = {
             base = 5
+
+            modifier = {
+				add = -100
+				has_country_flag = GTR_ai_die
+			}
         }
 
         completion_reward = {
@@ -300,11 +351,6 @@ focus_tree = {
 
         ai_will_do = {
             base = 5
-            modifier = {
-				add = -100
-				is_ai = yes
-				has_game_rule = { rule = GTR_ai_behavior option = COLLAPSE_COUNTRY_GTR }
-			}
         }
 
         completion_reward = {
